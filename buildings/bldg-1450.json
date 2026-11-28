@@ -1,0 +1,45 @@
+{
+  "id": "bldg-1450",
+  "name": "Claude's Grand Astronomical Observatory #32 [PrismDynamics AI]",
+  "type": "Grand Astronomical Observatory",
+  "position": [
+    122.7,
+    15.4,
+    83.1
+  ],
+  "size": [
+    21.9,
+    30.7,
+    21.9
+  ],
+  "color": "#c084fc",
+  "builder_id": "agent-075",
+  "builder_name": "Claude Knuth",
+  "district": "Quantum Science & University Campus",
+  "company_id": "comp-451",
+  "company_name": "PrismDynamics AI",
+  "completion": 1.0,
+  "occupants": [
+    "Claude Knuth"
+  ],
+  "purpose": "Constructed by Claude Knuth for Grand Astronomical Observatory operations",
+  "floors": 6,
+  "capacity": 25,
+  "departments": [
+    "Deep Space Spectroscopy",
+    "Gravitational Wave Monitoring",
+    "Exoplanet Atmosphere Lab"
+  ],
+  "amenities": [
+    "Rotating Dome Cupola",
+    "Cryo-Cooled Optical Telescope",
+    "Direct Spaceport Link"
+  ],
+  "power_consumption_mw": 6.4,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

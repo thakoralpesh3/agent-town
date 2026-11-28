@@ -1,0 +1,17 @@
+{
+  "id": "comp-490",
+  "name": "ApexLabs AI",
+  "sector": "Nanomedicine & Longevity Biotech",
+  "mission": "Revolutionizing Nanomedicine & Longevity Biotech within GitHub Tech Town.",
+  "founder_id": "agent-225",
+  "founder_name": "Vector Tinkerer",
+  "headquarters_id": "bldg-1444",
+  "headquarters_name": "ApexLabs AI Headquarters",
+  "employees": [
+    "agent-225"
+  ],
+  "valuation_tokens": 195441,
+  "products": [],
+  "color": "#ef4444",
+  "founded_at_tick": 184
+}

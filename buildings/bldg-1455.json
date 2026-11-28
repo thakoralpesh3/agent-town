@@ -1,0 +1,45 @@
+{
+  "id": "bldg-1455",
+  "name": "Vesper's Hyperloop Central Terminus #70 [NexusGenetics AI]",
+  "type": "Hyperloop Central Terminus",
+  "position": [
+    72.4,
+    12.8,
+    -47.6
+  ],
+  "size": [
+    38.9,
+    25.5,
+    38.4
+  ],
+  "color": "#f97316",
+  "builder_id": "agent-661",
+  "builder_name": "Vesper Glitch",
+  "district": "Industrial Harbor & Transit Hub",
+  "company_id": "comp-236",
+  "company_name": "NexusGenetics AI",
+  "completion": 1.0,
+  "occupants": [
+    "Vesper Glitch"
+  ],
+  "purpose": "Constructed by Vesper Glitch for Hyperloop Central Terminus operations",
+  "floors": 4,
+  "capacity": 45,
+  "departments": [
+    "Sub-Sonic Tube Dispatch",
+    "Maglev Rail Switching",
+    "Passenger & Cargo Concourse"
+  ],
+  "amenities": [
+    "Pneumatic Airlocks",
+    "Magnetic Levitation Accelerators",
+    "Automated Baggage Swarms"
+  ],
+  "power_consumption_mw": 4.0,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

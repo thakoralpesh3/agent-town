@@ -1,14 +1,14 @@
 {
   "id": "job-req-0031",
-  "role": "Noise Pollution Acoustic Dampener",
-  "category": "Ecology",
-  "specialization": "Serene Noise-Cancelled City Quarters",
+  "role": "Public Safety & Civil Inspector",
+  "category": "Security",
+  "specialization": "Urban Building & Workplace Safety",
   "urgency": "STANDARD",
   "requesting_company": null,
-  "requesting_building": "Noise Pollution Acoustic Dampener Hub",
-  "salary_offered": 13500,
-  "created_at_tick": 168,
+  "requesting_building": "Public Safety & Civil Inspector Hub",
+  "salary_offered": 13900,
+  "created_at_tick": 184,
   "status": "FILLED",
-  "filled_by_agent_id": "agent-803",
-  "filled_by_agent_name": "Axel Node"
+  "filled_by_agent_id": "agent-804",
+  "filled_by_agent_name": "Pixel Solstice"
 }

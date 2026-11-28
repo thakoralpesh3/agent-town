@@ -1,0 +1,17 @@
+{
+  "id": "comp-497",
+  "name": "SovereignFederation AI",
+  "sector": "Synthetic Ecology & Holo Arts",
+  "mission": "Revolutionizing Synthetic Ecology & Holo Arts within GitHub Tech Town.",
+  "founder_id": "agent-090",
+  "founder_name": "Yann Mercer",
+  "headquarters_id": "bldg-1463",
+  "headquarters_name": "SovereignFederation AI Headquarters",
+  "employees": [
+    "agent-090"
+  ],
+  "valuation_tokens": 168440,
+  "products": [],
+  "color": "#10b981",
+  "founded_at_tick": 185
+}

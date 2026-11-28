@@ -1,0 +1,44 @@
+{
+  "id": "bldg-1461",
+  "name": "Kassandra's Biosphere Atmospheric Scrubber #16 [CyberMatrix]",
+  "type": "Biosphere Atmospheric Scrubber",
+  "position": [
+    31.9,
+    11.4,
+    -119.3
+  ],
+  "size": [
+    21.2,
+    22.8,
+    20.2
+  ],
+  "color": "#10b981",
+  "builder_id": "agent-598",
+  "builder_name": "Kassandra Knuth",
+  "district": "Biosphere Reserve & Fusion Grid",
+  "company_id": "comp-043",
+  "company_name": "CyberMatrix",
+  "completion": 1.0,
+  "occupants": [
+    "Kassandra Knuth"
+  ],
+  "purpose": "Constructed by Kassandra Knuth for Biosphere Atmospheric Scrubber operations",
+  "floors": 5,
+  "capacity": 20,
+  "departments": [
+    "Direct Air Carbon Extraction",
+    "Electrostatic Particle Filtration",
+    "Ozone Layer Balancing"
+  ],
+  "amenities": [
+    "Solid Sorbent Absorption Towers",
+    "Clean Air Exhaust Jets"
+  ],
+  "power_consumption_mw": 6.3,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

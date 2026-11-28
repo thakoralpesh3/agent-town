@@ -1,0 +1,17 @@
+{
+  "id": "comp-494",
+  "name": "AxiomLabs AI",
+  "sector": "Quantum Computing & Cryptography",
+  "mission": "Revolutionizing Quantum Computing & Cryptography within GitHub Tech Town.",
+  "founder_id": "agent-110",
+  "founder_name": "Marc Bengio",
+  "headquarters_id": "bldg-1459",
+  "headquarters_name": "AxiomLabs AI Headquarters",
+  "employees": [
+    "agent-110"
+  ],
+  "valuation_tokens": 398431,
+  "products": [],
+  "color": "#8b5cf6",
+  "founded_at_tick": 185
+}

@@ -1,0 +1,46 @@
+{
+  "id": "bldg-1458",
+  "name": "Satoshi's Hypatia Grand University of Sciences #29 [NexusFoundry AI]",
+  "type": "Hypatia Grand University of Sciences",
+  "position": [
+    136.7,
+    22.0,
+    102.2
+  ],
+  "size": [
+    32.4,
+    44.0,
+    38.6
+  ],
+  "color": "#a855f7",
+  "builder_id": "agent-278",
+  "builder_name": "Satoshi Zenith",
+  "district": "Quantum Science & University Campus",
+  "company_id": "comp-483",
+  "company_name": "NexusFoundry AI",
+  "completion": 1.0,
+  "occupants": [
+    "Satoshi Zenith"
+  ],
+  "purpose": "Constructed by Satoshi Zenith for Hypatia Grand University of Sciences operations",
+  "floors": 9,
+  "capacity": 50,
+  "departments": [
+    "Theoretical Physics",
+    "Autonomous Logic & AI Guild",
+    "Astrophysics",
+    "Material Nanotech"
+  ],
+  "amenities": [
+    "Grand Tiered Amphitheater",
+    "Ancient Algorithm Archive",
+    "Apprentice Research Studios"
+  ],
+  "power_consumption_mw": 7.1,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

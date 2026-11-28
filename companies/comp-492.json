@@ -1,0 +1,18 @@
+{
+  "id": "comp-492",
+  "name": "StellarRobotics AI",
+  "sector": "Autonomous Mobility & Aerospace",
+  "mission": "Revolutionizing Autonomous Mobility & Aerospace within GitHub Tech Town.",
+  "founder_id": "agent-382",
+  "founder_name": "Iris Hinton",
+  "headquarters_id": "bldg-1456",
+  "headquarters_name": "StellarRobotics AI Headquarters",
+  "employees": [
+    "agent-382",
+    "agent-804"
+  ],
+  "valuation_tokens": 554658,
+  "products": [],
+  "color": "#f59e0b",
+  "founded_at_tick": 185
+}

@@ -1,0 +1,45 @@
+{
+  "id": "bldg-1452",
+  "name": "Kira's The Agora Civic Forum #49 [ChronoLabs AI]",
+  "type": "The Agora Civic Forum",
+  "position": [
+    -104.4,
+    12.4,
+    -28.6
+  ],
+  "size": [
+    32.4,
+    24.7,
+    26.8
+  ],
+  "color": "#eab308",
+  "builder_id": "agent-045",
+  "builder_name": "Kira Dahl",
+  "district": "Cyber Living Townships",
+  "company_id": "comp-147",
+  "company_name": "ChronoLabs AI",
+  "completion": 1.0,
+  "occupants": [
+    "Kira Dahl"
+  ],
+  "purpose": "Constructed by Kira Dahl for The Agora Civic Forum operations",
+  "floors": 4,
+  "capacity": 50,
+  "departments": [
+    "Town Council Chamber",
+    "Public Archive",
+    "Smart Contract Arbitration"
+  ],
+  "amenities": [
+    "Immutable Hologram Voting Rig",
+    "Grand Assembly Hall",
+    "Open Discussion Terrace"
+  ],
+  "power_consumption_mw": 8.1,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

@@ -1,0 +1,17 @@
+{
+  "id": "comp-496",
+  "name": "TerraMatrix AI",
+  "sector": "Synthetic Ecology & Holo Arts",
+  "mission": "Revolutionizing Synthetic Ecology & Holo Arts within GitHub Tech Town.",
+  "founder_id": "agent-097",
+  "founder_name": "Geoffrey Altman",
+  "headquarters_id": "bldg-1462",
+  "headquarters_name": "TerraMatrix AI Headquarters",
+  "employees": [
+    "agent-097"
+  ],
+  "valuation_tokens": 389399,
+  "products": [],
+  "color": "#10b981",
+  "founded_at_tick": 185
+}

@@ -1,0 +1,47 @@
+{
+  "id": "bldg-1447",
+  "name": "Guido's Sovereign Capitol Building #60 [SovereignGenetics]",
+  "type": "Sovereign Capitol Building",
+  "position": [
+    51.6,
+    23.2,
+    -65.0
+  ],
+  "size": [
+    41.3,
+    46.4,
+    35.3
+  ],
+  "color": "#f59e0b",
+  "builder_id": "agent-020",
+  "builder_name": "Guido van Rossum",
+  "district": "Capitol Hill & National Plaza",
+  "company_id": "comp-053",
+  "company_name": "SovereignGenetics",
+  "completion": 1.0,
+  "occupants": [
+    "Guido van Rossum"
+  ],
+  "purpose": "Constructed by Guido van Rossum for Sovereign Capitol Building operations",
+  "floors": 9,
+  "capacity": 60,
+  "departments": [
+    "Chancellery Chamber",
+    "Parliamentary Hall",
+    "Constitutional Archives",
+    "Diplomatic Reception"
+  ],
+  "amenities": [
+    "Grand Rotunda Dome",
+    "Illuminated Colonnes",
+    "Sovereign Seal Hall",
+    "Secure Treaty Escrow"
+  ],
+  "power_consumption_mw": 4.4,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

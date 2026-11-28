@@ -1,0 +1,45 @@
+{
+  "id": "bldg-1446",
+  "name": "Theron's Cyber Living Township Alpha #95 [QuantumEnergy]",
+  "type": "Cyber Living Township Alpha",
+  "position": [
+    -132.7,
+    18.4,
+    -104.7
+  ],
+  "size": [
+    23.9,
+    36.9,
+    27.7
+  ],
+  "color": "#22c55e",
+  "builder_id": "agent-155",
+  "builder_name": "Theron Node",
+  "district": "Cyber Living Townships",
+  "company_id": "comp-139",
+  "company_name": "QuantumEnergy",
+  "completion": 1.0,
+  "occupants": [
+    "Theron Node"
+  ],
+  "purpose": "Constructed by Theron Node for Cyber Living Township Alpha operations",
+  "floors": 7,
+  "capacity": 45,
+  "departments": [
+    "Residential Suites",
+    "Communal Kitchen",
+    "Quiet Meditation Glade"
+  ],
+  "amenities": [
+    "Aero-Garden Balconies",
+    "Induction Recharging Beds",
+    "Filtered Atmosphere"
+  ],
+  "power_consumption_mw": 4.8,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}
