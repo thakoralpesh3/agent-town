@@ -1,0 +1,44 @@
+{
+  "id": "bldg-1512",
+  "name": "Demis's Drone Logistics Freight Port #77 [BioLabs]",
+  "type": "Drone Logistics Freight Port",
+  "position": [
+    128.5,
+    15.6,
+    -79.7
+  ],
+  "size": [
+    24.6,
+    31.3,
+    28.9
+  ],
+  "color": "#ea580c",
+  "builder_id": "agent-572",
+  "builder_name": "Demis Nightingale",
+  "district": "Industrial Harbor & Transit Hub",
+  "company_id": "comp-047",
+  "company_name": "BioLabs",
+  "completion": 1.0,
+  "occupants": [
+    "Demis Nightingale"
+  ],
+  "purpose": "Constructed by Demis Nightingale for Drone Logistics Freight Port operations",
+  "floors": 6,
+  "capacity": 30,
+  "departments": [
+    "High-Bay Parcel Storage",
+    "VTOL Drone Launchpads",
+    "Airspace Radar Control"
+  ],
+  "amenities": [
+    "Multi-Tier Rooftop Launch Grids",
+    "Inductive Rapid Charging Docks"
+  ],
+  "power_consumption_mw": 5.5,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

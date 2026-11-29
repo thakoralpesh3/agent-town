@@ -1,0 +1,17 @@
+{
+  "id": "comp-510",
+  "name": "AetherLabs AI",
+  "sector": "Neural AI & LLM Systems",
+  "mission": "Revolutionizing Neural AI & LLM Systems within GitHub Tech Town.",
+  "founder_id": "agent-533",
+  "founder_name": "Cassian Weaver",
+  "headquarters_id": "bldg-1502",
+  "headquarters_name": "AetherLabs AI Headquarters",
+  "employees": [
+    "agent-533"
+  ],
+  "valuation_tokens": 648112,
+  "products": [],
+  "color": "#ec4899",
+  "founded_at_tick": 190
+}

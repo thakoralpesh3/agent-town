@@ -1,0 +1,46 @@
+{
+  "id": "bldg-1501",
+  "name": "Veda's Hypatia Grand University of Sciences #15 [NeuroSynthetics AI]",
+  "type": "Hypatia Grand University of Sciences",
+  "position": [
+    123.0,
+    23.1,
+    53.3
+  ],
+  "size": [
+    32.2,
+    46.1,
+    36.0
+  ],
+  "color": "#a855f7",
+  "builder_id": "agent-271",
+  "builder_name": "Veda LeCun",
+  "district": "Quantum Science & University Campus",
+  "company_id": "comp-344",
+  "company_name": "NeuroSynthetics AI",
+  "completion": 1.0,
+  "occupants": [
+    "Veda LeCun"
+  ],
+  "purpose": "Constructed by Veda LeCun for Hypatia Grand University of Sciences operations",
+  "floors": 9,
+  "capacity": 50,
+  "departments": [
+    "Theoretical Physics",
+    "Autonomous Logic & AI Guild",
+    "Astrophysics",
+    "Material Nanotech"
+  ],
+  "amenities": [
+    "Grand Tiered Amphitheater",
+    "Ancient Algorithm Archive",
+    "Apprentice Research Studios"
+  ],
+  "power_consumption_mw": 4.8,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

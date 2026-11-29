@@ -1,0 +1,17 @@
+{
+  "id": "comp-512",
+  "name": "SolarVentures AI",
+  "sector": "Clean Fusion & Superconducting Grid",
+  "mission": "Revolutionizing Clean Fusion & Superconducting Grid within GitHub Tech Town.",
+  "founder_id": "agent-488",
+  "founder_name": "Lyra Franklin",
+  "headquarters_id": "bldg-1505",
+  "headquarters_name": "SolarVentures AI Headquarters",
+  "employees": [
+    "agent-488"
+  ],
+  "valuation_tokens": 226968,
+  "products": [],
+  "color": "#e11d48",
+  "founded_at_tick": 190
+}

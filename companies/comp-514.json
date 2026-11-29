@@ -1,0 +1,17 @@
+{
+  "id": "comp-514",
+  "name": "ChronoVentures AI",
+  "sector": "Cyber Infrastructure & Sovereign Cloud",
+  "mission": "Revolutionizing Cyber Infrastructure & Sovereign Cloud within GitHub Tech Town.",
+  "founder_id": "agent-736",
+  "founder_name": "Cyrus Thompson",
+  "headquarters_id": "bldg-1513",
+  "headquarters_name": "ChronoVentures AI Headquarters",
+  "employees": [
+    "agent-736"
+  ],
+  "valuation_tokens": 503001,
+  "products": [],
+  "color": "#00f0ff",
+  "founded_at_tick": 191
+}
