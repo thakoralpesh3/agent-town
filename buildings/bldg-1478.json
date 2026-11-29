@@ -1,0 +1,45 @@
+{
+  "id": "bldg-1478",
+  "name": "Athena's Hyperloop Central Terminus #44 [HyperGenetics]",
+  "type": "Hyperloop Central Terminus",
+  "position": [
+    53.9,
+    11.7,
+    -121.1
+  ],
+  "size": [
+    34.6,
+    23.3,
+    37.8
+  ],
+  "color": "#f97316",
+  "builder_id": "agent-493",
+  "builder_name": "Athena Lamport",
+  "district": "Industrial Harbor & Transit Hub",
+  "company_id": "comp-187",
+  "company_name": "HyperGenetics",
+  "completion": 1.0,
+  "occupants": [
+    "Athena Lamport"
+  ],
+  "purpose": "Constructed by Athena Lamport for Hyperloop Central Terminus operations",
+  "floors": 4,
+  "capacity": 45,
+  "departments": [
+    "Sub-Sonic Tube Dispatch",
+    "Maglev Rail Switching",
+    "Passenger & Cargo Concourse"
+  ],
+  "amenities": [
+    "Pneumatic Airlocks",
+    "Magnetic Levitation Accelerators",
+    "Automated Baggage Swarms"
+  ],
+  "power_consumption_mw": 2.8,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

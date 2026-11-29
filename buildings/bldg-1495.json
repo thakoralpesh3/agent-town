@@ -1,0 +1,45 @@
+{
+  "id": "bldg-1495",
+  "name": "Radia's Supreme Court of Justice #79 [DeepVentures]",
+  "type": "Supreme Court of Justice",
+  "position": [
+    -23.0,
+    16.2,
+    -46.4
+  ],
+  "size": [
+    26.7,
+    32.4,
+    32.9
+  ],
+  "color": "#d97706",
+  "builder_id": "agent-094",
+  "builder_name": "Radia Odersky",
+  "district": "Capitol Hill & National Plaza",
+  "company_id": "comp-056",
+  "company_name": "DeepVentures",
+  "completion": 1.0,
+  "occupants": [
+    "Radia Odersky"
+  ],
+  "purpose": "Constructed by Radia Odersky for Supreme Court of Justice operations",
+  "floors": 6,
+  "capacity": 35,
+  "departments": [
+    "High Constitutional Tribunal",
+    "Smart Contract Arbitration Bench",
+    "Appeals Chamber"
+  ],
+  "amenities": [
+    "Formal Verification Prover",
+    "Holographic Evidence Display",
+    "Juror Isolation Chambers"
+  ],
+  "power_consumption_mw": 5.4,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

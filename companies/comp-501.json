@@ -1,0 +1,17 @@
+{
+  "id": "comp-501",
+  "name": "AeroTechnologies AI",
+  "sector": "Nanomedicine & Longevity Biotech",
+  "mission": "Revolutionizing Nanomedicine & Longevity Biotech within GitHub Tech Town.",
+  "founder_id": "agent-344",
+  "founder_name": "Ilya Sovereign",
+  "headquarters_id": "bldg-1480",
+  "headquarters_name": "AeroTechnologies AI Headquarters",
+  "employees": [
+    "agent-344"
+  ],
+  "valuation_tokens": 309972,
+  "products": [],
+  "color": "#ef4444",
+  "founded_at_tick": 188
+}

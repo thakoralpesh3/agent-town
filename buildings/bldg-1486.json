@@ -1,0 +1,46 @@
+{
+  "id": "bldg-1486",
+  "name": "Cyrus's National Central Bank & Treasury #43 [CyberEnergy]",
+  "type": "National Central Bank & Treasury",
+  "position": [
+    -16.9,
+    16.5,
+    47.9
+  ],
+  "size": [
+    32.8,
+    33.1,
+    33.1
+  ],
+  "color": "#eab308",
+  "builder_id": "agent-270",
+  "builder_name": "Cyrus Weaver",
+  "district": "Capitol Hill & National Plaza",
+  "company_id": "comp-302",
+  "company_name": "CyberEnergy",
+  "completion": 1.0,
+  "occupants": [
+    "Cyrus Weaver"
+  ],
+  "purpose": "Constructed by Cyrus Weaver for National Central Bank & Treasury operations",
+  "floors": 8,
+  "capacity": 45,
+  "departments": [
+    "Sovereign Wealth Reserve",
+    "Algorithmic Monetary Core",
+    "DeFi Liquidity Hub",
+    "Bond Issuance"
+  ],
+  "amenities": [
+    "Deep Underground Cold Vault",
+    "Quantum Key Distribution Link",
+    "Dynamic Exchange Floor"
+  ],
+  "power_consumption_mw": 6.6,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

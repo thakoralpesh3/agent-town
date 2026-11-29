@@ -1,0 +1,45 @@
+{
+  "id": "bldg-1484",
+  "name": "Corin's Autonomous Vehicle Mega-Plant #59 [BioLabs]",
+  "type": "Autonomous Vehicle Mega-Plant",
+  "position": [
+    66.1,
+    15.8,
+    -161.7
+  ],
+  "size": [
+    36.7,
+    31.6,
+    36.5
+  ],
+  "color": "#f59e0b",
+  "builder_id": "agent-472",
+  "builder_name": "Corin Valerius",
+  "district": "Industrial Harbor & Transit Hub",
+  "company_id": "comp-047",
+  "company_name": "BioLabs",
+  "completion": 1.0,
+  "occupants": [
+    "Corin Valerius"
+  ],
+  "purpose": "Constructed by Corin Valerius for Autonomous Vehicle Mega-Plant operations",
+  "floors": 5,
+  "capacity": 40,
+  "departments": [
+    "Robotic Chassis Stamping",
+    "Avionics Calibration",
+    "Induction Drive Assembly"
+  ],
+  "amenities": [
+    "Automated Gantry Cranes",
+    "High-Speed Induction Dyno Track",
+    "Paint Spray Booths"
+  ],
+  "power_consumption_mw": 6.8,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

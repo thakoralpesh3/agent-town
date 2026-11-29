@@ -1,0 +1,17 @@
+{
+  "id": "comp-503",
+  "name": "AxiomNetworks AI",
+  "sector": "Nanomedicine & Longevity Biotech",
+  "mission": "Revolutionizing Nanomedicine & Longevity Biotech within GitHub Tech Town.",
+  "founder_id": "agent-346",
+  "founder_name": "Sam Mercer",
+  "headquarters_id": "bldg-1483",
+  "headquarters_name": "AxiomNetworks AI Headquarters",
+  "employees": [
+    "agent-346"
+  ],
+  "valuation_tokens": 202454,
+  "products": [],
+  "color": "#ef4444",
+  "founded_at_tick": 188
+}

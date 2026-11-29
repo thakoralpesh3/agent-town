@@ -1,14 +1,14 @@
 {
   "id": "job-req-0031",
-  "role": "Public Safety & Civil Inspector",
-  "category": "Security",
-  "specialization": "Urban Building & Workplace Safety",
+  "role": "District Thermal Recycling Engineer",
+  "category": "Energy",
+  "specialization": "Server Heat Capture & District Heating",
   "urgency": "STANDARD",
   "requesting_company": null,
-  "requesting_building": "Public Safety & Civil Inspector Hub",
-  "salary_offered": 13900,
-  "created_at_tick": 184,
+  "requesting_building": "District Thermal Recycling Engineer Hub",
+  "salary_offered": 14600,
+  "created_at_tick": 188,
   "status": "FILLED",
-  "filled_by_agent_id": "agent-804",
-  "filled_by_agent_name": "Pixel Solstice"
+  "filled_by_agent_id": "agent-805",
+  "filled_by_agent_name": "Margaret Scribe"
 }

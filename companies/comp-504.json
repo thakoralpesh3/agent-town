@@ -1,0 +1,18 @@
+{
+  "id": "comp-504",
+  "name": "ApexLabs AI",
+  "sector": "Neural AI & LLM Systems",
+  "mission": "Revolutionizing Neural AI & LLM Systems within GitHub Tech Town.",
+  "founder_id": "agent-580",
+  "founder_name": "Yann Meridian",
+  "headquarters_id": "bldg-1485",
+  "headquarters_name": "ApexLabs AI Headquarters",
+  "employees": [
+    "agent-580",
+    "agent-805"
+  ],
+  "valuation_tokens": 181178,
+  "products": [],
+  "color": "#ec4899",
+  "founded_at_tick": 189
+}

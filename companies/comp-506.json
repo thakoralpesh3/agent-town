@@ -1,0 +1,17 @@
+{
+  "id": "comp-506",
+  "name": "TerraSynthetics AI",
+  "sector": "Autonomous Mobility & Aerospace",
+  "mission": "Revolutionizing Autonomous Mobility & Aerospace within GitHub Tech Town.",
+  "founder_id": "agent-169",
+  "founder_name": "Vitalik Sutskever",
+  "headquarters_id": "bldg-1489",
+  "headquarters_name": "TerraSynthetics AI Headquarters",
+  "employees": [
+    "agent-169"
+  ],
+  "valuation_tokens": 652615,
+  "products": [],
+  "color": "#f59e0b",
+  "founded_at_tick": 189
+}
