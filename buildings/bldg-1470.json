@@ -1,0 +1,44 @@
+{
+  "id": "bldg-1470",
+  "name": "Astrid's Shannon Information Spire #97 [DeepTechnologies]",
+  "type": "Shannon Information Spire",
+  "position": [
+    -62.8,
+    32.6,
+    62.4
+  ],
+  "size": [
+    18.1,
+    65.2,
+    17.0
+  ],
+  "color": "#0284c7",
+  "builder_id": "agent-180",
+  "builder_name": "Astrid Blaze",
+  "district": "Silicon Central Metropolis",
+  "company_id": "comp-446",
+  "company_name": "DeepTechnologies",
+  "completion": 1.0,
+  "occupants": [
+    "Astrid Blaze"
+  ],
+  "purpose": "Constructed by Astrid Blaze for Shannon Information Spire operations",
+  "floors": 12,
+  "capacity": 35,
+  "departments": [
+    "Photonic Switching",
+    "Information Theory Wing",
+    "Network Topologies"
+  ],
+  "amenities": [
+    "Free-Space Optical Transceivers",
+    "Zero-Latency Buffer Pool"
+  ],
+  "power_consumption_mw": 7.5,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

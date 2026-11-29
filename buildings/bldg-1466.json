@@ -1,0 +1,44 @@
+{
+  "id": "bldg-1466",
+  "name": "Sam's Biosphere Atmospheric Scrubber #66 [QuantumMatrix]",
+  "type": "Biosphere Atmospheric Scrubber",
+  "position": [
+    -24.3,
+    11.5,
+    -109.0
+  ],
+  "size": [
+    19.9,
+    23.1,
+    22.3
+  ],
+  "color": "#10b981",
+  "builder_id": "agent-188",
+  "builder_name": "Sam Helix",
+  "district": "Biosphere Reserve & Fusion Grid",
+  "company_id": "comp-107",
+  "company_name": "QuantumMatrix",
+  "completion": 1.0,
+  "occupants": [
+    "Sam Helix"
+  ],
+  "purpose": "Constructed by Sam Helix for Biosphere Atmospheric Scrubber operations",
+  "floors": 5,
+  "capacity": 20,
+  "departments": [
+    "Direct Air Carbon Extraction",
+    "Electrostatic Particle Filtration",
+    "Ozone Layer Balancing"
+  ],
+  "amenities": [
+    "Solid Sorbent Absorption Towers",
+    "Clean Air Exhaust Jets"
+  ],
+  "power_consumption_mw": 8.4,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

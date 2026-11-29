@@ -1,0 +1,46 @@
+{
+  "id": "bldg-1464",
+  "name": "Nick's Hypatia Grand University of Sciences #67 [NeuroSynthetics]",
+  "type": "Hypatia Grand University of Sciences",
+  "position": [
+    76.3,
+    26.6,
+    3.7
+  ],
+  "size": [
+    35.8,
+    53.1,
+    39.1
+  ],
+  "color": "#a855f7",
+  "builder_id": "agent-064",
+  "builder_name": "Nick Tinkerer",
+  "district": "Quantum Science & University Campus",
+  "company_id": "comp-099",
+  "company_name": "NeuroSynthetics",
+  "completion": 1.0,
+  "occupants": [
+    "Nick Tinkerer"
+  ],
+  "purpose": "Constructed by Nick Tinkerer for Hypatia Grand University of Sciences operations",
+  "floors": 9,
+  "capacity": 50,
+  "departments": [
+    "Theoretical Physics",
+    "Autonomous Logic & AI Guild",
+    "Astrophysics",
+    "Material Nanotech"
+  ],
+  "amenities": [
+    "Grand Tiered Amphitheater",
+    "Ancient Algorithm Archive",
+    "Apprentice Research Studios"
+  ],
+  "power_consumption_mw": 5.4,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

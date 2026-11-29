@@ -1,0 +1,17 @@
+{
+  "id": "comp-500",
+  "name": "SovereignLogistics AI",
+  "sector": "Synthetic Ecology & Holo Arts",
+  "mission": "Revolutionizing Synthetic Ecology & Holo Arts within GitHub Tech Town.",
+  "founder_id": "agent-677",
+  "founder_name": "Alan Andreessen",
+  "headquarters_id": "bldg-1477",
+  "headquarters_name": "SovereignLogistics AI Headquarters",
+  "employees": [
+    "agent-677"
+  ],
+  "valuation_tokens": 661319,
+  "products": [],
+  "color": "#10b981",
+  "founded_at_tick": 187
+}
