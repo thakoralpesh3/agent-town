@@ -1,0 +1,46 @@
+{
+  "id": "bldg-1533",
+  "name": "Evander's Hypatia Grand University of Sciences #30 [BioLongevity Solutions]",
+  "type": "Hypatia Grand University of Sciences",
+  "position": [
+    97.3,
+    17.5,
+    -4.4
+  ],
+  "size": [
+    37.0,
+    35.0,
+    36.7
+  ],
+  "color": "#a855f7",
+  "builder_id": "agent-787",
+  "builder_name": "Evander Meridian",
+  "district": "Quantum Science & University Campus",
+  "company_id": "comp-005",
+  "company_name": "BioLongevity Solutions",
+  "completion": 1.0,
+  "occupants": [
+    "Evander Meridian"
+  ],
+  "purpose": "Constructed by Evander Meridian for Hypatia Grand University of Sciences operations",
+  "floors": 9,
+  "capacity": 50,
+  "departments": [
+    "Theoretical Physics",
+    "Autonomous Logic & AI Guild",
+    "Astrophysics",
+    "Material Nanotech"
+  ],
+  "amenities": [
+    "Grand Tiered Amphitheater",
+    "Ancient Algorithm Archive",
+    "Apprentice Research Studios"
+  ],
+  "power_consumption_mw": 2.8,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

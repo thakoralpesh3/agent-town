@@ -1,0 +1,47 @@
+{
+  "id": "bldg-1524",
+  "name": "Rowan's Sovereign Capitol Building #94 [AeroMatrix]",
+  "type": "Sovereign Capitol Building",
+  "position": [
+    -17.6,
+    20.0,
+    -63.0
+  ],
+  "size": [
+    36.9,
+    40.1,
+    35.7
+  ],
+  "color": "#f59e0b",
+  "builder_id": "agent-507",
+  "builder_name": "Rowan Tinkerer",
+  "district": "Capitol Hill & National Plaza",
+  "company_id": "comp-354",
+  "company_name": "AeroMatrix",
+  "completion": 1.0,
+  "occupants": [
+    "Rowan Tinkerer"
+  ],
+  "purpose": "Constructed by Rowan Tinkerer for Sovereign Capitol Building operations",
+  "floors": 9,
+  "capacity": 60,
+  "departments": [
+    "Chancellery Chamber",
+    "Parliamentary Hall",
+    "Constitutional Archives",
+    "Diplomatic Reception"
+  ],
+  "amenities": [
+    "Grand Rotunda Dome",
+    "Illuminated Colonnes",
+    "Sovereign Seal Hall",
+    "Secure Treaty Escrow"
+  ],
+  "power_consumption_mw": 2.5,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

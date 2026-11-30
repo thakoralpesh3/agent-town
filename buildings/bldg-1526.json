@@ -1,0 +1,44 @@
+{
+  "id": "bldg-1526",
+  "name": "Satoshi's Drone Logistics Freight Port #60 [CyberMatrix]",
+  "type": "Drone Logistics Freight Port",
+  "position": [
+    42.0,
+    14.2,
+    -167.8
+  ],
+  "size": [
+    26.3,
+    28.5,
+    31.1
+  ],
+  "color": "#ea580c",
+  "builder_id": "agent-274",
+  "builder_name": "Satoshi Knuth",
+  "district": "Industrial Harbor & Transit Hub",
+  "company_id": "comp-043",
+  "company_name": "CyberMatrix",
+  "completion": 1.0,
+  "occupants": [
+    "Satoshi Knuth"
+  ],
+  "purpose": "Constructed by Satoshi Knuth for Drone Logistics Freight Port operations",
+  "floors": 6,
+  "capacity": 30,
+  "departments": [
+    "High-Bay Parcel Storage",
+    "VTOL Drone Launchpads",
+    "Airspace Radar Control"
+  ],
+  "amenities": [
+    "Multi-Tier Rooftop Launch Grids",
+    "Inductive Rapid Charging Docks"
+  ],
+  "power_consumption_mw": 6.6,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

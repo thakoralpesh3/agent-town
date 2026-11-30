@@ -1,0 +1,17 @@
+{
+  "id": "comp-519",
+  "name": "TerraNetworks",
+  "sector": "Cyber Infrastructure & Sovereign Cloud",
+  "mission": "Revolutionizing Cyber Infrastructure & Sovereign Cloud within GitHub Tech Town.",
+  "founder_id": "agent-674",
+  "founder_name": "Greg Dijkstra",
+  "headquarters_id": "bldg-1535",
+  "headquarters_name": "TerraNetworks Headquarters",
+  "employees": [
+    "agent-674"
+  ],
+  "valuation_tokens": 424151,
+  "products": [],
+  "color": "#00f0ff",
+  "founded_at_tick": 193
+}

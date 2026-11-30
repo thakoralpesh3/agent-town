@@ -1,0 +1,46 @@
+{
+  "id": "bldg-1522",
+  "name": "Marcus's Hypatia Grand University of Sciences #56 [QuantumSolutions AI]",
+  "type": "Hypatia Grand University of Sciences",
+  "position": [
+    121.7,
+    25.8,
+    2.1
+  ],
+  "size": [
+    35.4,
+    51.5,
+    38.1
+  ],
+  "color": "#a855f7",
+  "builder_id": "agent-389",
+  "builder_name": "Marcus Lamport",
+  "district": "Quantum Science & University Campus",
+  "company_id": "comp-321",
+  "company_name": "QuantumSolutions AI",
+  "completion": 1.0,
+  "occupants": [
+    "Marcus Lamport"
+  ],
+  "purpose": "Constructed by Marcus Lamport for Hypatia Grand University of Sciences operations",
+  "floors": 9,
+  "capacity": 50,
+  "departments": [
+    "Theoretical Physics",
+    "Autonomous Logic & AI Guild",
+    "Astrophysics",
+    "Material Nanotech"
+  ],
+  "amenities": [
+    "Grand Tiered Amphitheater",
+    "Ancient Algorithm Archive",
+    "Apprentice Research Studios"
+  ],
+  "power_consumption_mw": 5.1,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

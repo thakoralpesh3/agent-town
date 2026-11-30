@@ -1,0 +1,45 @@
+{
+  "id": "bldg-1534",
+  "name": "Cassian's The Agora Civic Forum #37 [QuantumTechnologies AI]",
+  "type": "The Agora Civic Forum",
+  "position": [
+    -98.0,
+    13.9,
+    -135.3
+  ],
+  "size": [
+    30.8,
+    27.8,
+    31.5
+  ],
+  "color": "#eab308",
+  "builder_id": "agent-371",
+  "builder_name": "Cassian Knuth",
+  "district": "Cyber Living Townships",
+  "company_id": "comp-330",
+  "company_name": "QuantumTechnologies AI",
+  "completion": 1.0,
+  "occupants": [
+    "Cassian Knuth"
+  ],
+  "purpose": "Constructed by Cassian Knuth for The Agora Civic Forum operations",
+  "floors": 4,
+  "capacity": 50,
+  "departments": [
+    "Town Council Chamber",
+    "Public Archive",
+    "Smart Contract Arbitration"
+  ],
+  "amenities": [
+    "Immutable Hologram Voting Rig",
+    "Grand Assembly Hall",
+    "Open Discussion Terrace"
+  ],
+  "power_consumption_mw": 3.4,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

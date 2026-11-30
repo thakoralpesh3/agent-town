@@ -1,0 +1,17 @@
+{
+  "id": "comp-517",
+  "name": "DeepDynamics AI",
+  "sector": "Cyber Infrastructure & Sovereign Cloud",
+  "mission": "Revolutionizing Cyber Infrastructure & Sovereign Cloud within GitHub Tech Town.",
+  "founder_id": "agent-413",
+  "founder_name": "Demis Cyber",
+  "headquarters_id": "bldg-1529",
+  "headquarters_name": "DeepDynamics AI Headquarters",
+  "employees": [
+    "agent-413"
+  ],
+  "valuation_tokens": 651136,
+  "products": [],
+  "color": "#00f0ff",
+  "founded_at_tick": 192
+}

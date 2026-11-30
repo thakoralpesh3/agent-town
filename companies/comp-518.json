@@ -1,0 +1,17 @@
+{
+  "id": "comp-518",
+  "name": "StellarNetworks",
+  "sector": "Nanomedicine & Longevity Biotech",
+  "mission": "Revolutionizing Nanomedicine & Longevity Biotech within GitHub Tech Town.",
+  "founder_id": "agent-582",
+  "founder_name": "Lyra Odersky",
+  "headquarters_id": "bldg-1531",
+  "headquarters_name": "StellarNetworks Headquarters",
+  "employees": [
+    "agent-582"
+  ],
+  "valuation_tokens": 495116,
+  "products": [],
+  "color": "#ef4444",
+  "founded_at_tick": 193
+}

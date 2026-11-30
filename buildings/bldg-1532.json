@@ -1,0 +1,46 @@
+{
+  "id": "bldg-1532",
+  "name": "Bjarne's Hypatia Grand University of Sciences #69 [BioLogistics AI]",
+  "type": "Hypatia Grand University of Sciences",
+  "position": [
+    175.9,
+    16.6,
+    -8.8
+  ],
+  "size": [
+    39.6,
+    33.3,
+    37.2
+  ],
+  "color": "#a855f7",
+  "builder_id": "agent-349",
+  "builder_name": "Bjarne Sutskever",
+  "district": "Quantum Science & University Campus",
+  "company_id": "comp-240",
+  "company_name": "BioLogistics AI",
+  "completion": 1.0,
+  "occupants": [
+    "Bjarne Sutskever"
+  ],
+  "purpose": "Constructed by Bjarne Sutskever for Hypatia Grand University of Sciences operations",
+  "floors": 9,
+  "capacity": 50,
+  "departments": [
+    "Theoretical Physics",
+    "Autonomous Logic & AI Guild",
+    "Astrophysics",
+    "Material Nanotech"
+  ],
+  "amenities": [
+    "Grand Tiered Amphitheater",
+    "Ancient Algorithm Archive",
+    "Apprentice Research Studios"
+  ],
+  "power_consumption_mw": 8.3,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

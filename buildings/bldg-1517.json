@@ -1,0 +1,44 @@
+{
+  "id": "bldg-1517",
+  "name": "Tim's Quantum Logic Foundry #90 [SovereignSynthetics]",
+  "type": "Quantum Logic Foundry",
+  "position": [
+    176.1,
+    13.3,
+    47.3
+  ],
+  "size": [
+    31.0,
+    26.5,
+    27.8
+  ],
+  "color": "#8b5cf6",
+  "builder_id": "agent-239",
+  "builder_name": "Tim Johnson",
+  "district": "Quantum Science & University Campus",
+  "company_id": "comp-090",
+  "company_name": "SovereignSynthetics",
+  "completion": 1.0,
+  "occupants": [
+    "Tim Johnson"
+  ],
+  "purpose": "Constructed by Tim Johnson for Quantum Logic Foundry operations",
+  "floors": 6,
+  "capacity": 30,
+  "departments": [
+    "Topological Qubit Design",
+    "Lattice Cryptography",
+    "Quantum Error Correction"
+  ],
+  "amenities": [
+    "Milli-Kelvin Dilution Refrigerators",
+    "Superconducting Shielded Vault"
+  ],
+  "power_consumption_mw": 3.8,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

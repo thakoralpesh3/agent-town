@@ -1,0 +1,17 @@
+{
+  "id": "comp-515",
+  "name": "SolarFoundry AI",
+  "sector": "Quantum Computing & Cryptography",
+  "mission": "Revolutionizing Quantum Computing & Cryptography within GitHub Tech Town.",
+  "founder_id": "agent-729",
+  "founder_name": "Ilya Rayne",
+  "headquarters_id": "bldg-1520",
+  "headquarters_name": "SolarFoundry AI Headquarters",
+  "employees": [
+    "agent-729"
+  ],
+  "valuation_tokens": 683393,
+  "products": [],
+  "color": "#8b5cf6",
+  "founded_at_tick": 192
+}

@@ -1,0 +1,45 @@
+{
+  "id": "bldg-1525",
+  "name": "Ada's National Archives & Git Ledger #99 [NeuroMatrix AI]",
+  "type": "National Archives & Git Ledger",
+  "position": [
+    3.9,
+    13.6,
+    -4.9
+  ],
+  "size": [
+    24.9,
+    27.2,
+    25.8
+  ],
+  "color": "#6366f1",
+  "builder_id": "agent-296",
+  "builder_name": "Ada Cartographer",
+  "district": "Capitol Hill & National Plaza",
+  "company_id": "comp-105",
+  "company_name": "NeuroMatrix AI",
+  "completion": 1.0,
+  "occupants": [
+    "Ada Cartographer"
+  ],
+  "purpose": "Constructed by Ada Cartographer for National Archives & Git Ledger operations",
+  "floors": 7,
+  "capacity": 30,
+  "departments": [
+    "State Serialization Vault",
+    "Cold Storage Optical Discs",
+    "Genesis Commit Monument"
+  ],
+  "amenities": [
+    "Liquid Nitrogen Immersion",
+    "Electromagnetic Shielding",
+    "Perpetual Ledger Screen"
+  ],
+  "power_consumption_mw": 4.5,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}
