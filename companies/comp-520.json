@@ -1,0 +1,17 @@
+{
+  "id": "comp-520",
+  "name": "NexusIntell AI",
+  "sector": "Neural AI & LLM Systems",
+  "mission": "Revolutionizing Neural AI & LLM Systems within GitHub Tech Town.",
+  "founder_id": "agent-291",
+  "founder_name": "Zane Hickey",
+  "headquarters_id": "bldg-1542",
+  "headquarters_name": "NexusIntell AI Headquarters",
+  "employees": [
+    "agent-291"
+  ],
+  "valuation_tokens": 624832,
+  "products": [],
+  "color": "#ec4899",
+  "founded_at_tick": 194
+}

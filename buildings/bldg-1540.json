@@ -1,0 +1,46 @@
+{
+  "id": "bldg-1540",
+  "name": "Lyra's Hypatia Grand University of Sciences #75 [HeliosLogistics AI]",
+  "type": "Hypatia Grand University of Sciences",
+  "position": [
+    92.8,
+    18.2,
+    15.2
+  ],
+  "size": [
+    35.3,
+    36.4,
+    37.6
+  ],
+  "color": "#a855f7",
+  "builder_id": "agent-135",
+  "builder_name": "Lyra Brockman",
+  "district": "Quantum Science & University Campus",
+  "company_id": "comp-457",
+  "company_name": "HeliosLogistics AI",
+  "completion": 1.0,
+  "occupants": [
+    "Lyra Brockman"
+  ],
+  "purpose": "Constructed by Lyra Brockman for Hypatia Grand University of Sciences operations",
+  "floors": 9,
+  "capacity": 50,
+  "departments": [
+    "Theoretical Physics",
+    "Autonomous Logic & AI Guild",
+    "Astrophysics",
+    "Material Nanotech"
+  ],
+  "amenities": [
+    "Grand Tiered Amphitheater",
+    "Ancient Algorithm Archive",
+    "Apprentice Research Studios"
+  ],
+  "power_consumption_mw": 5.7,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

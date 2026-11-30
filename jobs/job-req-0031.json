@@ -1,14 +1,14 @@
 {
   "id": "job-req-0031",
-  "role": "District Thermal Recycling Engineer",
-  "category": "Energy",
-  "specialization": "Server Heat Capture & District Heating",
+  "role": "Volumetric Neon Muralist",
+  "category": "Arts & Culture",
+  "specialization": "Architectural Visual Storytelling",
   "urgency": "STANDARD",
   "requesting_company": null,
-  "requesting_building": "District Thermal Recycling Engineer Hub",
-  "salary_offered": 14600,
-  "created_at_tick": 188,
+  "requesting_building": "Volumetric Neon Muralist Hub",
+  "salary_offered": 13400,
+  "created_at_tick": 194,
   "status": "FILLED",
-  "filled_by_agent_id": "agent-805",
-  "filled_by_agent_name": "Margaret Scribe"
+  "filled_by_agent_id": "agent-806",
+  "filled_by_agent_name": "Selene Ritchie"
 }

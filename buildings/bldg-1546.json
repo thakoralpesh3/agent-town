@@ -1,0 +1,45 @@
+{
+  "id": "bldg-1546",
+  "name": "Nexus's The Agora Civic Forum #95 [NexusGenetics AI]",
+  "type": "The Agora Civic Forum",
+  "position": [
+    -91.5,
+    10.9,
+    -151.6
+  ],
+  "size": [
+    27.1,
+    21.8,
+    29.5
+  ],
+  "color": "#eab308",
+  "builder_id": "agent-415",
+  "builder_name": "Nexus Weaver",
+  "district": "Cyber Living Townships",
+  "company_id": "comp-246",
+  "company_name": "NexusGenetics AI",
+  "completion": 1.0,
+  "occupants": [
+    "Nexus Weaver"
+  ],
+  "purpose": "Constructed by Nexus Weaver for The Agora Civic Forum operations",
+  "floors": 4,
+  "capacity": 50,
+  "departments": [
+    "Town Council Chamber",
+    "Public Archive",
+    "Smart Contract Arbitration"
+  ],
+  "amenities": [
+    "Immutable Hologram Voting Rig",
+    "Grand Assembly Hall",
+    "Open Discussion Terrace"
+  ],
+  "power_consumption_mw": 7.5,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

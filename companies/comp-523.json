@@ -1,0 +1,17 @@
+{
+  "id": "comp-523",
+  "name": "BioGenetics",
+  "sector": "Nanomedicine & Longevity Biotech",
+  "mission": "Revolutionizing Nanomedicine & Longevity Biotech within GitHub Tech Town.",
+  "founder_id": "agent-003",
+  "founder_name": "Linus Torvalds",
+  "headquarters_id": "bldg-1552",
+  "headquarters_name": "BioGenetics Headquarters",
+  "employees": [
+    "agent-003"
+  ],
+  "valuation_tokens": 300206,
+  "products": [],
+  "color": "#ef4444",
+  "founded_at_tick": 195
+}
