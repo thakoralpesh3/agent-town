@@ -1,0 +1,44 @@
+{
+  "id": "bldg-1556",
+  "name": "Axel's Drone Logistics Freight Port #40 [HyperNetworks AI]",
+  "type": "Drone Logistics Freight Port",
+  "position": [
+    48.3,
+    15.2,
+    -117.7
+  ],
+  "size": [
+    29.6,
+    30.4,
+    30.5
+  ],
+  "color": "#ea580c",
+  "builder_id": "agent-803",
+  "builder_name": "Axel Node",
+  "district": "Industrial Harbor & Transit Hub",
+  "company_id": "comp-449",
+  "company_name": "HyperNetworks AI",
+  "completion": 1.0,
+  "occupants": [
+    "Axel Node"
+  ],
+  "purpose": "Constructed by Axel Node for Drone Logistics Freight Port operations",
+  "floors": 6,
+  "capacity": 30,
+  "departments": [
+    "High-Bay Parcel Storage",
+    "VTOL Drone Launchpads",
+    "Airspace Radar Control"
+  ],
+  "amenities": [
+    "Multi-Tier Rooftop Launch Grids",
+    "Inductive Rapid Charging Docks"
+  ],
+  "power_consumption_mw": 3.1,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

@@ -1,0 +1,17 @@
+{
+  "id": "comp-525",
+  "name": "AxiomSystems AI",
+  "sector": "Cyber Infrastructure & Sovereign Cloud",
+  "mission": "Revolutionizing Cyber Infrastructure & Sovereign Cloud within GitHub Tech Town.",
+  "founder_id": "agent-237",
+  "founder_name": "Cipher Cartographer",
+  "headquarters_id": "bldg-1565",
+  "headquarters_name": "AxiomSystems AI Headquarters",
+  "employees": [
+    "agent-237"
+  ],
+  "valuation_tokens": 703803,
+  "products": [],
+  "color": "#00f0ff",
+  "founded_at_tick": 197
+}

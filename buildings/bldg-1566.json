@@ -1,0 +1,44 @@
+{
+  "id": "bldg-1566",
+  "name": "Ilya's Quantum Logic Foundry #50 [PrismSolutions]",
+  "type": "Quantum Logic Foundry",
+  "position": [
+    130.1,
+    17.9,
+    40.8
+  ],
+  "size": [
+    23.7,
+    35.9,
+    26.3
+  ],
+  "color": "#8b5cf6",
+  "builder_id": "agent-417",
+  "builder_name": "Ilya Sutskever",
+  "district": "Quantum Science & University Campus",
+  "company_id": "comp-103",
+  "company_name": "PrismSolutions",
+  "completion": 1.0,
+  "occupants": [
+    "Ilya Sutskever"
+  ],
+  "purpose": "Constructed by Ilya Sutskever for Quantum Logic Foundry operations",
+  "floors": 6,
+  "capacity": 30,
+  "departments": [
+    "Topological Qubit Design",
+    "Lattice Cryptography",
+    "Quantum Error Correction"
+  ],
+  "amenities": [
+    "Milli-Kelvin Dilution Refrigerators",
+    "Superconducting Shielded Vault"
+  ],
+  "power_consumption_mw": 6.8,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}
