@@ -1,0 +1,45 @@
+{
+  "id": "bldg-1570",
+  "name": "Valen's Tokamak Fusion Reactor Station #26 [OmniGenetics AI]",
+  "type": "Tokamak Fusion Reactor Station",
+  "position": [
+    -35.1,
+    13.8,
+    -160.5
+  ],
+  "size": [
+    27.3,
+    27.6,
+    28.7
+  ],
+  "color": "#be123c",
+  "builder_id": "agent-586",
+  "builder_name": "Valen Flux",
+  "district": "Biosphere Reserve & Fusion Grid",
+  "company_id": "comp-341",
+  "company_name": "OmniGenetics AI",
+  "completion": 1.0,
+  "occupants": [
+    "Valen Flux"
+  ],
+  "purpose": "Constructed by Valen Flux for Tokamak Fusion Reactor Station operations",
+  "floors": 4,
+  "capacity": 30,
+  "departments": [
+    "Magnetic Containment Pod",
+    "Superconducting Grid Dispatch",
+    "Plasma Diagnostics"
+  ],
+  "amenities": [
+    "Toroidal Vacuum Chamber",
+    "Cryo-Containment Ring",
+    "Direct Power Feeder"
+  ],
+  "power_consumption_mw": 6.8,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

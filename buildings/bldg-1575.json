@@ -1,0 +1,45 @@
+{
+  "id": "bldg-1575",
+  "name": "Ilya's National Archives & Git Ledger #92 [AeroTechnologies AI]",
+  "type": "National Archives & Git Ledger",
+  "position": [
+    -9.4,
+    20.8,
+    -49.0
+  ],
+  "size": [
+    30.1,
+    41.5,
+    28.1
+  ],
+  "color": "#6366f1",
+  "builder_id": "agent-344",
+  "builder_name": "Ilya Sovereign",
+  "district": "Capitol Hill & National Plaza",
+  "company_id": "comp-501",
+  "company_name": "AeroTechnologies AI",
+  "completion": 1.0,
+  "occupants": [
+    "Ilya Sovereign"
+  ],
+  "purpose": "Constructed by Ilya Sovereign for National Archives & Git Ledger operations",
+  "floors": 7,
+  "capacity": 30,
+  "departments": [
+    "State Serialization Vault",
+    "Cold Storage Optical Discs",
+    "Genesis Commit Monument"
+  ],
+  "amenities": [
+    "Liquid Nitrogen Immersion",
+    "Electromagnetic Shielding",
+    "Perpetual Ledger Screen"
+  ],
+  "power_consumption_mw": 3.2,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

@@ -1,0 +1,17 @@
+{
+  "id": "comp-528",
+  "name": "VectorIntell",
+  "sector": "Cyber Infrastructure & Sovereign Cloud",
+  "mission": "Revolutionizing Cyber Infrastructure & Sovereign Cloud within GitHub Tech Town.",
+  "founder_id": "agent-774",
+  "founder_name": "Marcus Beacon",
+  "headquarters_id": "bldg-1580",
+  "headquarters_name": "VectorIntell Headquarters",
+  "employees": [
+    "agent-774"
+  ],
+  "valuation_tokens": 629350,
+  "products": [],
+  "color": "#00f0ff",
+  "founded_at_tick": 199
+}
