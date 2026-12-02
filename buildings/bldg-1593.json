@@ -1,0 +1,44 @@
+{
+  "id": "bldg-1593",
+  "name": "Aurelia's Cloud Matrix Exchange #86 [PrismFoundry]",
+  "type": "Cloud Matrix Exchange",
+  "position": [
+    45.0,
+    34.6,
+    156.8
+  ],
+  "size": [
+    20.1,
+    69.1,
+    23.0
+  ],
+  "color": "#38bdf8",
+  "builder_id": "agent-262",
+  "builder_name": "Aurelia Thorne",
+  "district": "Silicon Central Metropolis",
+  "company_id": "comp-082",
+  "company_name": "PrismFoundry",
+  "completion": 1.0,
+  "occupants": [
+    "Aurelia Thorne"
+  ],
+  "purpose": "Constructed by Aurelia Thorne for Cloud Matrix Exchange operations",
+  "floors": 14,
+  "capacity": 40,
+  "departments": [
+    "Multi-Cluster GitOps",
+    "Distributed DHT Storage",
+    "High-Throughput APIs"
+  ],
+  "amenities": [
+    "Direct Fiber Backbone",
+    "Liquid Immersion Server Racks"
+  ],
+  "power_consumption_mw": 3.8,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

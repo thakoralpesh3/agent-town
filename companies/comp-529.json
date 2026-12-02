@@ -1,0 +1,17 @@
+{
+  "id": "comp-529",
+  "name": "BioTechnologies AI",
+  "sector": "Nanomedicine & Longevity Biotech",
+  "mission": "Revolutionizing Nanomedicine & Longevity Biotech within GitHub Tech Town.",
+  "founder_id": "agent-137",
+  "founder_name": "Mira Hickey",
+  "headquarters_id": "bldg-1586",
+  "headquarters_name": "BioTechnologies AI Headquarters",
+  "employees": [
+    "agent-137"
+  ],
+  "valuation_tokens": 565714,
+  "products": [],
+  "color": "#ef4444",
+  "founded_at_tick": 200
+}

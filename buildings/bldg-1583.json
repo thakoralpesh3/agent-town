@@ -1,0 +1,44 @@
+{
+  "id": "bldg-1583",
+  "name": "Corin's Cloud Matrix Exchange #62 [AetherFoundry AI]",
+  "type": "Cloud Matrix Exchange",
+  "position": [
+    27.8,
+    26.0,
+    58.2
+  ],
+  "size": [
+    24.8,
+    52.1,
+    25.4
+  ],
+  "color": "#38bdf8",
+  "builder_id": "agent-643",
+  "builder_name": "Corin Zenith",
+  "district": "Silicon Central Metropolis",
+  "company_id": "comp-502",
+  "company_name": "AetherFoundry AI",
+  "completion": 1.0,
+  "occupants": [
+    "Corin Zenith"
+  ],
+  "purpose": "Constructed by Corin Zenith for Cloud Matrix Exchange operations",
+  "floors": 14,
+  "capacity": 40,
+  "departments": [
+    "Multi-Cluster GitOps",
+    "Distributed DHT Storage",
+    "High-Throughput APIs"
+  ],
+  "amenities": [
+    "Direct Fiber Backbone",
+    "Liquid Immersion Server Racks"
+  ],
+  "power_consumption_mw": 6.7,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

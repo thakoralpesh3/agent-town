@@ -1,0 +1,17 @@
+{
+  "id": "comp-530",
+  "name": "HeliosMatrix AI",
+  "sector": "Nanomedicine & Longevity Biotech",
+  "mission": "Revolutionizing Nanomedicine & Longevity Biotech within GitHub Tech Town.",
+  "founder_id": "agent-605",
+  "founder_name": "Leon Tinkerer",
+  "headquarters_id": "bldg-1588",
+  "headquarters_name": "HeliosMatrix AI Headquarters",
+  "employees": [
+    "agent-605"
+  ],
+  "valuation_tokens": 155991,
+  "products": [],
+  "color": "#ef4444",
+  "founded_at_tick": 200
+}

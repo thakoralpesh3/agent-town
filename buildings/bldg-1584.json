@@ -1,0 +1,45 @@
+{
+  "id": "bldg-1584",
+  "name": "Cyrus's Grand Astronomical Observatory #87 [SolarFusion Grid]",
+  "type": "Grand Astronomical Observatory",
+  "position": [
+    76.9,
+    19.1,
+    68.3
+  ],
+  "size": [
+    23.3,
+    38.3,
+    25.2
+  ],
+  "color": "#c084fc",
+  "builder_id": "agent-559",
+  "builder_name": "Cyrus Mason",
+  "district": "Quantum Science & University Campus",
+  "company_id": "comp-007",
+  "company_name": "SolarFusion Grid",
+  "completion": 1.0,
+  "occupants": [
+    "Cyrus Mason"
+  ],
+  "purpose": "Constructed by Cyrus Mason for Grand Astronomical Observatory operations",
+  "floors": 6,
+  "capacity": 25,
+  "departments": [
+    "Deep Space Spectroscopy",
+    "Gravitational Wave Monitoring",
+    "Exoplanet Atmosphere Lab"
+  ],
+  "amenities": [
+    "Rotating Dome Cupola",
+    "Cryo-Cooled Optical Telescope",
+    "Direct Spaceport Link"
+  ],
+  "power_consumption_mw": 2.9,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}
