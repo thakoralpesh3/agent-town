@@ -1,0 +1,17 @@
+{
+  "id": "comp-533",
+  "name": "AetherFederation AI",
+  "sector": "Clean Fusion & Superconducting Grid",
+  "mission": "Revolutionizing Clean Fusion & Superconducting Grid within GitHub Tech Town.",
+  "founder_id": "agent-619",
+  "founder_name": "Darian Chomsky",
+  "headquarters_id": "bldg-1599",
+  "headquarters_name": "AetherFederation AI Headquarters",
+  "employees": [
+    "agent-619"
+  ],
+  "valuation_tokens": 516419,
+  "products": [],
+  "color": "#e11d48",
+  "founded_at_tick": 202
+}

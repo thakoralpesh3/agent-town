@@ -1,0 +1,45 @@
+{
+  "id": "bldg-1603",
+  "name": "Morrigan's Tokamak Fusion Reactor Station #92 [PrismDynamics]",
+  "type": "Tokamak Fusion Reactor Station",
+  "position": [
+    18.4,
+    8.6,
+    -160.0
+  ],
+  "size": [
+    32.8,
+    17.3,
+    32.5
+  ],
+  "color": "#be123c",
+  "builder_id": "agent-212",
+  "builder_name": "Morrigan Hassabis",
+  "district": "Biosphere Reserve & Fusion Grid",
+  "company_id": "comp-085",
+  "company_name": "PrismDynamics",
+  "completion": 1.0,
+  "occupants": [
+    "Morrigan Hassabis"
+  ],
+  "purpose": "Constructed by Morrigan Hassabis for Tokamak Fusion Reactor Station operations",
+  "floors": 4,
+  "capacity": 30,
+  "departments": [
+    "Magnetic Containment Pod",
+    "Superconducting Grid Dispatch",
+    "Plasma Diagnostics"
+  ],
+  "amenities": [
+    "Toroidal Vacuum Chamber",
+    "Cryo-Containment Ring",
+    "Direct Power Feeder"
+  ],
+  "power_consumption_mw": 5.5,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

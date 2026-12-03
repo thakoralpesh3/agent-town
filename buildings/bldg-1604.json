@@ -1,0 +1,45 @@
+{
+  "id": "bldg-1604",
+  "name": "Marc's Cyber Living Township Alpha #70 [QuantumSolutions]",
+  "type": "Cyber Living Township Alpha",
+  "position": [
+    -153.2,
+    18.9,
+    -171.3
+  ],
+  "size": [
+    25.3,
+    37.7,
+    24.1
+  ],
+  "color": "#22c55e",
+  "builder_id": "agent-250",
+  "builder_name": "Marc Johnson",
+  "district": "Cyber Living Townships",
+  "company_id": "comp-031",
+  "company_name": "QuantumSolutions",
+  "completion": 1.0,
+  "occupants": [
+    "Marc Johnson"
+  ],
+  "purpose": "Constructed by Marc Johnson for Cyber Living Township Alpha operations",
+  "floors": 7,
+  "capacity": 45,
+  "departments": [
+    "Residential Suites",
+    "Communal Kitchen",
+    "Quiet Meditation Glade"
+  ],
+  "amenities": [
+    "Aero-Garden Balconies",
+    "Induction Recharging Beds",
+    "Filtered Atmosphere"
+  ],
+  "power_consumption_mw": 3.5,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

@@ -1,0 +1,17 @@
+{
+  "id": "comp-537",
+  "name": "PrismEnergy AI",
+  "sector": "Autonomous Mobility & Aerospace",
+  "mission": "Revolutionizing Autonomous Mobility & Aerospace within GitHub Tech Town.",
+  "founder_id": "agent-401",
+  "founder_name": "Vector Shannon",
+  "headquarters_id": "bldg-1606",
+  "headquarters_name": "PrismEnergy AI Headquarters",
+  "employees": [
+    "agent-401"
+  ],
+  "valuation_tokens": 692182,
+  "products": [],
+  "color": "#f59e0b",
+  "founded_at_tick": 203
+}

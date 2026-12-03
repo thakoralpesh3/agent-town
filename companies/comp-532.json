@@ -1,0 +1,17 @@
+{
+  "id": "comp-532",
+  "name": "AeroDynamics AI",
+  "sector": "Quantum Computing & Cryptography",
+  "mission": "Revolutionizing Quantum Computing & Cryptography within GitHub Tech Town.",
+  "founder_id": "agent-009",
+  "founder_name": "Rosalind Franklin",
+  "headquarters_id": "bldg-1597",
+  "headquarters_name": "AeroDynamics AI Headquarters",
+  "employees": [
+    "agent-009"
+  ],
+  "valuation_tokens": 700798,
+  "products": [],
+  "color": "#8b5cf6",
+  "founded_at_tick": 202
+}

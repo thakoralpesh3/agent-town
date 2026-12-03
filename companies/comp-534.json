@@ -1,0 +1,17 @@
+{
+  "id": "comp-534",
+  "name": "SolarFoundry AI",
+  "sector": "Cyber Infrastructure & Sovereign Cloud",
+  "mission": "Revolutionizing Cyber Infrastructure & Sovereign Cloud within GitHub Tech Town.",
+  "founder_id": "agent-219",
+  "founder_name": "Valen Johnson",
+  "headquarters_id": "bldg-1600",
+  "headquarters_name": "SolarFoundry AI Headquarters",
+  "employees": [
+    "agent-219"
+  ],
+  "valuation_tokens": 159800,
+  "products": [],
+  "color": "#00f0ff",
+  "founded_at_tick": 202
+}
