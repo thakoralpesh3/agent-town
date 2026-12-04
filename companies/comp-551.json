@@ -1,0 +1,18 @@
+{
+  "id": "comp-551",
+  "name": "HeliosSynthetics AI",
+  "sector": "Neural AI & LLM Systems",
+  "mission": "Revolutionizing Neural AI & LLM Systems within GitHub Tech Town.",
+  "founder_id": "agent-749",
+  "founder_name": "Leon Thorne",
+  "headquarters_id": "bldg-1639",
+  "headquarters_name": "HeliosSynthetics AI Headquarters",
+  "employees": [
+    "agent-749",
+    "agent-808"
+  ],
+  "valuation_tokens": 724531,
+  "products": [],
+  "color": "#ec4899",
+  "founded_at_tick": 207
+}

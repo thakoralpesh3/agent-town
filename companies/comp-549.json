@@ -1,0 +1,17 @@
+{
+  "id": "comp-549",
+  "name": "ChronoLogistics AI",
+  "sector": "Autonomous Mobility & Aerospace",
+  "mission": "Revolutionizing Autonomous Mobility & Aerospace within GitHub Tech Town.",
+  "founder_id": "agent-086",
+  "founder_name": "Vint Odersky",
+  "headquarters_id": "bldg-1632",
+  "headquarters_name": "ChronoLogistics AI Headquarters",
+  "employees": [
+    "agent-086"
+  ],
+  "valuation_tokens": 604052,
+  "products": [],
+  "color": "#f59e0b",
+  "founded_at_tick": 206
+}

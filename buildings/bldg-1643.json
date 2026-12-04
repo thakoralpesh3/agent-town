@@ -1,0 +1,46 @@
+{
+  "id": "bldg-1643",
+  "name": "Alan's Hypatia Grand University of Sciences #57 [SolarNetworks AI]",
+  "type": "Hypatia Grand University of Sciences",
+  "position": [
+    67.5,
+    15.7,
+    -3.3
+  ],
+  "size": [
+    39.5,
+    31.3,
+    35.1
+  ],
+  "color": "#a855f7",
+  "builder_id": "agent-043",
+  "builder_name": "Alan Armstrong",
+  "district": "Quantum Science & University Campus",
+  "company_id": "comp-089",
+  "company_name": "SolarNetworks AI",
+  "completion": 1.0,
+  "occupants": [
+    "Alan Armstrong"
+  ],
+  "purpose": "Constructed by Alan Armstrong for Hypatia Grand University of Sciences operations",
+  "floors": 9,
+  "capacity": 50,
+  "departments": [
+    "Theoretical Physics",
+    "Autonomous Logic & AI Guild",
+    "Astrophysics",
+    "Material Nanotech"
+  ],
+  "amenities": [
+    "Grand Tiered Amphitheater",
+    "Ancient Algorithm Archive",
+    "Apprentice Research Studios"
+  ],
+  "power_consumption_mw": 7.9,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

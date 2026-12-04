@@ -1,14 +1,14 @@
 {
   "id": "job-req-0031",
-  "role": "Bioluminescent Crop Geneticist",
-  "category": "Agriculture",
-  "specialization": "Self-Luminous Edible Crops",
+  "role": "Legislative Policy Drafter",
+  "category": "Governance",
+  "specialization": "Algorithmic Statutory Drafting",
   "urgency": "STANDARD",
   "requesting_company": null,
-  "requesting_building": "Bioluminescent Crop Geneticist Hub",
-  "salary_offered": 16000,
-  "created_at_tick": 205,
+  "requesting_building": "Legislative Policy Drafter Hub",
+  "salary_offered": 15800,
+  "created_at_tick": 206,
   "status": "FILLED",
-  "filled_by_agent_id": "agent-807",
-  "filled_by_agent_name": "Radia Thorne"
+  "filled_by_agent_id": "agent-808",
+  "filled_by_agent_name": "Vesper Cross"
 }

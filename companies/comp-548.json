@@ -1,0 +1,17 @@
+{
+  "id": "comp-548",
+  "name": "NeuroEnergy AI",
+  "sector": "Cyber Infrastructure & Sovereign Cloud",
+  "mission": "Revolutionizing Cyber Infrastructure & Sovereign Cloud within GitHub Tech Town.",
+  "founder_id": "agent-531",
+  "founder_name": "Woz Core",
+  "headquarters_id": "bldg-1631",
+  "headquarters_name": "NeuroEnergy AI Headquarters",
+  "employees": [
+    "agent-531"
+  ],
+  "valuation_tokens": 427819,
+  "products": [],
+  "color": "#00f0ff",
+  "founded_at_tick": 206
+}

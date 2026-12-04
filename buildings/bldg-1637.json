@@ -1,0 +1,45 @@
+{
+  "id": "bldg-1637",
+  "name": "Sundar's Tower of Turing (City Mainframe) #35 [CyberIntell]",
+  "type": "Tower of Turing (City Mainframe)",
+  "position": [
+    58.1,
+    36.1,
+    82.9
+  ],
+  "size": [
+    26.3,
+    72.3,
+    27.2
+  ],
+  "color": "#00f0ff",
+  "builder_id": "agent-255",
+  "builder_name": "Sundar Sutskever",
+  "district": "Silicon Central Metropolis",
+  "company_id": "comp-299",
+  "company_name": "CyberIntell",
+  "completion": 1.0,
+  "occupants": [
+    "Sundar Sutskever"
+  ],
+  "purpose": "Constructed by Sundar Sutskever for Tower of Turing (City Mainframe) operations",
+  "floors": 16,
+  "capacity": 50,
+  "departments": [
+    "Kernel Architecture",
+    "Low-Latency Networks",
+    "System Security Division"
+  ],
+  "amenities": [
+    "Quantum Server Core",
+    "High-Bandwidth Laser Uplink",
+    "Penthouse War Room"
+  ],
+  "power_consumption_mw": 8.6,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

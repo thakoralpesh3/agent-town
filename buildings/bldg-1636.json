@@ -1,0 +1,45 @@
+{
+  "id": "bldg-1636",
+  "name": "Cassian's Cyber Living Township Alpha #69 [HyperMatrix]",
+  "type": "Cyber Living Township Alpha",
+  "position": [
+    -161.2,
+    17.4,
+    -93.2
+  ],
+  "size": [
+    24.9,
+    34.8,
+    24.3
+  ],
+  "color": "#22c55e",
+  "builder_id": "agent-545",
+  "builder_name": "Cassian Dahl",
+  "district": "Cyber Living Townships",
+  "company_id": "comp-036",
+  "company_name": "HyperMatrix",
+  "completion": 1.0,
+  "occupants": [
+    "Cassian Dahl"
+  ],
+  "purpose": "Constructed by Cassian Dahl for Cyber Living Township Alpha operations",
+  "floors": 7,
+  "capacity": 45,
+  "departments": [
+    "Residential Suites",
+    "Communal Kitchen",
+    "Quiet Meditation Glade"
+  ],
+  "amenities": [
+    "Aero-Garden Balconies",
+    "Induction Recharging Beds",
+    "Filtered Atmosphere"
+  ],
+  "power_consumption_mw": 4.0,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}
