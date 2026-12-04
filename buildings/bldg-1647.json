@@ -1,0 +1,45 @@
+{
+  "id": "bldg-1647",
+  "name": "Donald's Hyperloop Central Terminus #51 [SolarNetworks]",
+  "type": "Hyperloop Central Terminus",
+  "position": [
+    61.1,
+    12.4,
+    -151.0
+  ],
+  "size": [
+    31.7,
+    24.7,
+    32.4
+  ],
+  "color": "#f97316",
+  "builder_id": "agent-184",
+  "builder_name": "Donald Foundry",
+  "district": "Industrial Harbor & Transit Hub",
+  "company_id": "comp-050",
+  "company_name": "SolarNetworks",
+  "completion": 1.0,
+  "occupants": [
+    "Donald Foundry"
+  ],
+  "purpose": "Constructed by Donald Foundry for Hyperloop Central Terminus operations",
+  "floors": 4,
+  "capacity": 45,
+  "departments": [
+    "Sub-Sonic Tube Dispatch",
+    "Maglev Rail Switching",
+    "Passenger & Cargo Concourse"
+  ],
+  "amenities": [
+    "Pneumatic Airlocks",
+    "Magnetic Levitation Accelerators",
+    "Automated Baggage Swarms"
+  ],
+  "power_consumption_mw": 6.2,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

@@ -1,0 +1,47 @@
+{
+  "id": "bldg-1650",
+  "name": "Norman's Sovereign Capitol Building #20 [PrismTechnologies AI]",
+  "type": "Sovereign Capitol Building",
+  "position": [
+    15.5,
+    28.2,
+    1.6
+  ],
+  "size": [
+    39.1,
+    56.5,
+    35.5
+  ],
+  "color": "#f59e0b",
+  "builder_id": "agent-028",
+  "builder_name": "Norman Borlaug",
+  "district": "Capitol Hill & National Plaza",
+  "company_id": "comp-066",
+  "company_name": "PrismTechnologies AI",
+  "completion": 1.0,
+  "occupants": [
+    "Norman Borlaug"
+  ],
+  "purpose": "Constructed by Norman Borlaug for Sovereign Capitol Building operations",
+  "floors": 9,
+  "capacity": 60,
+  "departments": [
+    "Chancellery Chamber",
+    "Parliamentary Hall",
+    "Constitutional Archives",
+    "Diplomatic Reception"
+  ],
+  "amenities": [
+    "Grand Rotunda Dome",
+    "Illuminated Colonnes",
+    "Sovereign Seal Hall",
+    "Secure Treaty Escrow"
+  ],
+  "power_consumption_mw": 8.2,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

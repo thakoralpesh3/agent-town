@@ -1,0 +1,17 @@
+{
+  "id": "comp-554",
+  "name": "PrismRobotics",
+  "sector": "Nanomedicine & Longevity Biotech",
+  "mission": "Revolutionizing Nanomedicine & Longevity Biotech within GitHub Tech Town.",
+  "founder_id": "agent-749",
+  "founder_name": "Leon Thorne",
+  "headquarters_id": "bldg-1651",
+  "headquarters_name": "PrismRobotics Headquarters",
+  "employees": [
+    "agent-749"
+  ],
+  "valuation_tokens": 464438,
+  "products": [],
+  "color": "#ef4444",
+  "founded_at_tick": 209
+}

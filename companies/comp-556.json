@@ -1,0 +1,17 @@
+{
+  "id": "comp-556",
+  "name": "ApexSynthetics",
+  "sector": "Nanomedicine & Longevity Biotech",
+  "mission": "Revolutionizing Nanomedicine & Longevity Biotech within GitHub Tech Town.",
+  "founder_id": "agent-591",
+  "founder_name": "Woz Pichai",
+  "headquarters_id": "bldg-1656",
+  "headquarters_name": "ApexSynthetics Headquarters",
+  "employees": [
+    "agent-591"
+  ],
+  "valuation_tokens": 731143,
+  "products": [],
+  "color": "#ef4444",
+  "founded_at_tick": 209
+}

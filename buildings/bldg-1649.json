@@ -1,0 +1,45 @@
+{
+  "id": "bldg-1649",
+  "name": "Tim's The Agora Civic Forum #50 [AxiomSynthetics]",
+  "type": "The Agora Civic Forum",
+  "position": [
+    -114.0,
+    10.8,
+    -102.3
+  ],
+  "size": [
+    28.3,
+    21.6,
+    30.4
+  ],
+  "color": "#eab308",
+  "builder_id": "agent-765",
+  "builder_name": "Tim Sovereign",
+  "district": "Cyber Living Townships",
+  "company_id": "comp-326",
+  "company_name": "AxiomSynthetics",
+  "completion": 1.0,
+  "occupants": [
+    "Tim Sovereign"
+  ],
+  "purpose": "Constructed by Tim Sovereign for The Agora Civic Forum operations",
+  "floors": 4,
+  "capacity": 50,
+  "departments": [
+    "Town Council Chamber",
+    "Public Archive",
+    "Smart Contract Arbitration"
+  ],
+  "amenities": [
+    "Immutable Hologram Voting Rig",
+    "Grand Assembly Hall",
+    "Open Discussion Terrace"
+  ],
+  "power_consumption_mw": 7.9,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

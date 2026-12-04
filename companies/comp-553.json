@@ -1,0 +1,17 @@
+{
+  "id": "comp-553",
+  "name": "VectorRobotics AI",
+  "sector": "Nanomedicine & Longevity Biotech",
+  "mission": "Revolutionizing Nanomedicine & Longevity Biotech within GitHub Tech Town.",
+  "founder_id": "agent-019",
+  "founder_name": "Hestia Nexus",
+  "headquarters_id": "bldg-1648",
+  "headquarters_name": "VectorRobotics AI Headquarters",
+  "employees": [
+    "agent-019"
+  ],
+  "valuation_tokens": 490235,
+  "products": [],
+  "color": "#ef4444",
+  "founded_at_tick": 208
+}
