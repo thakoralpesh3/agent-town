@@ -1,0 +1,46 @@
+{
+  "id": "bldg-1626",
+  "name": "Cyrus's National Central Bank & Treasury #78 [DeepSolutions AI]",
+  "type": "National Central Bank & Treasury",
+  "position": [
+    55.4,
+    25.1,
+    51.9
+  ],
+  "size": [
+    29.2,
+    50.1,
+    27.9
+  ],
+  "color": "#eab308",
+  "builder_id": "agent-604",
+  "builder_name": "Cyrus Hamilton",
+  "district": "Capitol Hill & National Plaza",
+  "company_id": "comp-416",
+  "company_name": "DeepSolutions AI",
+  "completion": 1.0,
+  "occupants": [
+    "Cyrus Hamilton"
+  ],
+  "purpose": "Constructed by Cyrus Hamilton for National Central Bank & Treasury operations",
+  "floors": 8,
+  "capacity": 45,
+  "departments": [
+    "Sovereign Wealth Reserve",
+    "Algorithmic Monetary Core",
+    "DeFi Liquidity Hub",
+    "Bond Issuance"
+  ],
+  "amenities": [
+    "Deep Underground Cold Vault",
+    "Quantum Key Distribution Link",
+    "Dynamic Exchange Floor"
+  ],
+  "power_consumption_mw": 6.4,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

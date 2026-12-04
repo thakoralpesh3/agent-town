@@ -1,0 +1,44 @@
+{
+  "id": "bldg-1620",
+  "name": "Andrej's Drone Logistics Freight Port #23 [NeuroDynamics AI]",
+  "type": "Drone Logistics Freight Port",
+  "position": [
+    117.8,
+    11.2,
+    -159.7
+  ],
+  "size": [
+    30.9,
+    22.5,
+    27.1
+  ],
+  "color": "#ea580c",
+  "builder_id": "agent-546",
+  "builder_name": "Andrej Hickey",
+  "district": "Industrial Harbor & Transit Hub",
+  "company_id": "comp-003",
+  "company_name": "NeuroDynamics AI",
+  "completion": 1.0,
+  "occupants": [
+    "Andrej Hickey"
+  ],
+  "purpose": "Constructed by Andrej Hickey for Drone Logistics Freight Port operations",
+  "floors": 6,
+  "capacity": 30,
+  "departments": [
+    "High-Bay Parcel Storage",
+    "VTOL Drone Launchpads",
+    "Airspace Radar Control"
+  ],
+  "amenities": [
+    "Multi-Tier Rooftop Launch Grids",
+    "Inductive Rapid Charging Docks"
+  ],
+  "power_consumption_mw": 3.5,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

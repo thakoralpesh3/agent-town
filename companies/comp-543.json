@@ -1,0 +1,17 @@
+{
+  "id": "comp-543",
+  "name": "SolarRobotics",
+  "sector": "Clean Fusion & Superconducting Grid",
+  "mission": "Revolutionizing Clean Fusion & Superconducting Grid within GitHub Tech Town.",
+  "founder_id": "agent-172",
+  "founder_name": "Veda Praetor",
+  "headquarters_id": "bldg-1621",
+  "headquarters_name": "SolarRobotics Headquarters",
+  "employees": [
+    "agent-172"
+  ],
+  "valuation_tokens": 553913,
+  "products": [],
+  "color": "#e11d48",
+  "founded_at_tick": 205
+}

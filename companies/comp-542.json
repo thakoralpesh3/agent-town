@@ -1,0 +1,17 @@
+{
+  "id": "comp-542",
+  "name": "PrismDynamics AI",
+  "sector": "Autonomous Mobility & Aerospace",
+  "mission": "Revolutionizing Autonomous Mobility & Aerospace within GitHub Tech Town.",
+  "founder_id": "agent-441",
+  "founder_name": "Demis Ritchie",
+  "headquarters_id": "bldg-1617",
+  "headquarters_name": "PrismDynamics AI Headquarters",
+  "employees": [
+    "agent-441"
+  ],
+  "valuation_tokens": 443580,
+  "products": [],
+  "color": "#f59e0b",
+  "founded_at_tick": 204
+}

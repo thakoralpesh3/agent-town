@@ -1,0 +1,17 @@
+{
+  "id": "comp-544",
+  "name": "NexusRobotics AI",
+  "sector": "Quantum Computing & Cryptography",
+  "mission": "Revolutionizing Quantum Computing & Cryptography within GitHub Tech Town.",
+  "founder_id": "agent-030",
+  "founder_name": "Richard Feynman",
+  "headquarters_id": "bldg-1622",
+  "headquarters_name": "NexusRobotics AI Headquarters",
+  "employees": [
+    "agent-030"
+  ],
+  "valuation_tokens": 746777,
+  "products": [],
+  "color": "#8b5cf6",
+  "founded_at_tick": 205
+}

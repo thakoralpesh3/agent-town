@@ -1,0 +1,17 @@
+{
+  "id": "comp-540",
+  "name": "VectorEnergy",
+  "sector": "Cyber Infrastructure & Sovereign Cloud",
+  "mission": "Revolutionizing Cyber Infrastructure & Sovereign Cloud within GitHub Tech Town.",
+  "founder_id": "agent-383",
+  "founder_name": "Cyrus Zenith",
+  "headquarters_id": "bldg-1613",
+  "headquarters_name": "VectorEnergy Headquarters",
+  "employees": [
+    "agent-383"
+  ],
+  "valuation_tokens": 605441,
+  "products": [],
+  "color": "#00f0ff",
+  "founded_at_tick": 204
+}

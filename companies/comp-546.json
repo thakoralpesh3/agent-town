@@ -1,0 +1,17 @@
+{
+  "id": "comp-546",
+  "name": "HyperLogistics AI",
+  "sector": "Synthetic Ecology & Holo Arts",
+  "mission": "Revolutionizing Synthetic Ecology & Holo Arts within GitHub Tech Town.",
+  "founder_id": "agent-367",
+  "founder_name": "Darian Armstrong",
+  "headquarters_id": "bldg-1625",
+  "headquarters_name": "HyperLogistics AI Headquarters",
+  "employees": [
+    "agent-367"
+  ],
+  "valuation_tokens": 445934,
+  "products": [],
+  "color": "#10b981",
+  "founded_at_tick": 205
+}

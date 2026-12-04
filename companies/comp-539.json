@@ -1,0 +1,17 @@
+{
+  "id": "comp-539",
+  "name": "HeliosLabs AI",
+  "sector": "Cyber Infrastructure & Sovereign Cloud",
+  "mission": "Revolutionizing Cyber Infrastructure & Sovereign Cloud within GitHub Tech Town.",
+  "founder_id": "agent-535",
+  "founder_name": "Aria Dijkstra",
+  "headquarters_id": "bldg-1612",
+  "headquarters_name": "HeliosLabs AI Headquarters",
+  "employees": [
+    "agent-535"
+  ],
+  "valuation_tokens": 198024,
+  "products": [],
+  "color": "#00f0ff",
+  "founded_at_tick": 204
+}

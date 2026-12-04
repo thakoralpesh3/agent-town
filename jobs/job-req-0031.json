@@ -1,14 +1,14 @@
 {
   "id": "job-req-0031",
-  "role": "Volumetric Neon Muralist",
-  "category": "Arts & Culture",
-  "specialization": "Architectural Visual Storytelling",
+  "role": "Bioluminescent Crop Geneticist",
+  "category": "Agriculture",
+  "specialization": "Self-Luminous Edible Crops",
   "urgency": "STANDARD",
   "requesting_company": null,
-  "requesting_building": "Volumetric Neon Muralist Hub",
-  "salary_offered": 13400,
-  "created_at_tick": 194,
+  "requesting_building": "Bioluminescent Crop Geneticist Hub",
+  "salary_offered": 16000,
+  "created_at_tick": 205,
   "status": "FILLED",
-  "filled_by_agent_id": "agent-806",
-  "filled_by_agent_name": "Selene Ritchie"
+  "filled_by_agent_id": "agent-807",
+  "filled_by_agent_name": "Radia Thorne"
 }
