@@ -1,0 +1,17 @@
+{
+  "id": "comp-568",
+  "name": "DeepSystems AI",
+  "sector": "Autonomous Mobility & Aerospace",
+  "mission": "Revolutionizing Autonomous Mobility & Aerospace within GitHub Tech Town.",
+  "founder_id": "agent-495",
+  "founder_name": "Corin Odersky",
+  "headquarters_id": "bldg-1684",
+  "headquarters_name": "DeepSystems AI Headquarters",
+  "employees": [
+    "agent-495"
+  ],
+  "valuation_tokens": 553182,
+  "products": [],
+  "color": "#f59e0b",
+  "founded_at_tick": 213
+}

@@ -1,0 +1,46 @@
+{
+  "id": "bldg-1681",
+  "name": "Iris's Hypatia Grand University of Sciences #62 [StellarLabs]",
+  "type": "Hypatia Grand University of Sciences",
+  "position": [
+    116.5,
+    19.1,
+    39.8
+  ],
+  "size": [
+    40.2,
+    38.1,
+    34.2
+  ],
+  "color": "#a855f7",
+  "builder_id": "agent-277",
+  "builder_name": "Iris Perlman",
+  "district": "Quantum Science & University Campus",
+  "company_id": "comp-009",
+  "company_name": "StellarLabs",
+  "completion": 1.0,
+  "occupants": [
+    "Iris Perlman"
+  ],
+  "purpose": "Constructed by Iris Perlman for Hypatia Grand University of Sciences operations",
+  "floors": 9,
+  "capacity": 50,
+  "departments": [
+    "Theoretical Physics",
+    "Autonomous Logic & AI Guild",
+    "Astrophysics",
+    "Material Nanotech"
+  ],
+  "amenities": [
+    "Grand Tiered Amphitheater",
+    "Ancient Algorithm Archive",
+    "Apprentice Research Studios"
+  ],
+  "power_consumption_mw": 6.2,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

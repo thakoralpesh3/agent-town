@@ -1,0 +1,17 @@
+{
+  "id": "comp-567",
+  "name": "ApexSystems",
+  "sector": "Nanomedicine & Longevity Biotech",
+  "mission": "Revolutionizing Nanomedicine & Longevity Biotech within GitHub Tech Town.",
+  "founder_id": "agent-711",
+  "founder_name": "Maeve Brockman",
+  "headquarters_id": "bldg-1683",
+  "headquarters_name": "ApexSystems Headquarters",
+  "employees": [
+    "agent-711"
+  ],
+  "valuation_tokens": 427514,
+  "products": [],
+  "color": "#ef4444",
+  "founded_at_tick": 213
+}

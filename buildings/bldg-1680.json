@@ -1,0 +1,45 @@
+{
+  "id": "bldg-1680",
+  "name": "John's Hydroponic Agricultural Biodome #26 [ChronoTechnologies AI]",
+  "type": "Hydroponic Agricultural Biodome",
+  "position": [
+    33.2,
+    7.6,
+    -81.2
+  ],
+  "size": [
+    32.0,
+    15.2,
+    29.3
+  ],
+  "color": "#16a34a",
+  "builder_id": "agent-617",
+  "builder_name": "John Lamport",
+  "district": "Biosphere Reserve & Fusion Grid",
+  "company_id": "comp-269",
+  "company_name": "ChronoTechnologies AI",
+  "completion": 1.0,
+  "occupants": [
+    "John Lamport"
+  ],
+  "purpose": "Constructed by John Lamport for Hydroponic Agricultural Biodome operations",
+  "floors": 3,
+  "capacity": 35,
+  "departments": [
+    "Vertical Aeroponics Towers",
+    "Nutrient Mist Laboratory",
+    "Photosynthesis Optimization"
+  ],
+  "amenities": [
+    "Geodesic Glass Dome",
+    "Automated Harvesting Gantry",
+    "Micro-Climate Regulators"
+  ],
+  "power_consumption_mw": 5.8,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}
