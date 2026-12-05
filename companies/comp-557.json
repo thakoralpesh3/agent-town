@@ -1,0 +1,17 @@
+{
+  "id": "comp-557",
+  "name": "CyberSystems",
+  "sector": "Synthetic Ecology & Holo Arts",
+  "mission": "Revolutionizing Synthetic Ecology & Holo Arts within GitHub Tech Town.",
+  "founder_id": "agent-478",
+  "founder_name": "Julian Vex",
+  "headquarters_id": "bldg-1659",
+  "headquarters_name": "CyberSystems Headquarters",
+  "employees": [
+    "agent-478"
+  ],
+  "valuation_tokens": 283011,
+  "products": [],
+  "color": "#10b981",
+  "founded_at_tick": 210
+}

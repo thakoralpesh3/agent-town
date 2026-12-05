@@ -1,0 +1,45 @@
+{
+  "id": "bldg-1668",
+  "name": "Tim's Cyber Living Township Beta #21 [Sovereign Chancellery Core]",
+  "type": "Cyber Living Township Beta",
+  "position": [
+    -63.7,
+    18.0,
+    -97.4
+  ],
+  "size": [
+    28.3,
+    36.1,
+    25.6
+  ],
+  "color": "#16a34a",
+  "builder_id": "agent-455",
+  "builder_name": "Tim Flux",
+  "district": "Cyber Living Townships",
+  "company_id": "comp-001",
+  "company_name": "Sovereign Chancellery Core",
+  "completion": 1.0,
+  "occupants": [
+    "Tim Flux"
+  ],
+  "purpose": "Constructed by Tim Flux for Cyber Living Township Beta operations",
+  "floors": 7,
+  "capacity": 45,
+  "departments": [
+    "Residential Living",
+    "Private Study Modules",
+    "Biometric Circadian Suites"
+  ],
+  "amenities": [
+    "Living Mycelium Soil Mesh",
+    "Acoustic Noise Cloak",
+    "Community Dining Hall"
+  ],
+  "power_consumption_mw": 8.5,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

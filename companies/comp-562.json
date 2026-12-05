@@ -1,0 +1,17 @@
+{
+  "id": "comp-562",
+  "name": "SolarSynthetics AI",
+  "sector": "Neural AI & LLM Systems",
+  "mission": "Revolutionizing Neural AI & LLM Systems within GitHub Tech Town.",
+  "founder_id": "agent-472",
+  "founder_name": "Corin Valerius",
+  "headquarters_id": "bldg-1671",
+  "headquarters_name": "SolarSynthetics AI Headquarters",
+  "employees": [
+    "agent-472"
+  ],
+  "valuation_tokens": 593197,
+  "products": [],
+  "color": "#ec4899",
+  "founded_at_tick": 211
+}

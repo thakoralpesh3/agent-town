@@ -1,0 +1,17 @@
+{
+  "id": "comp-563",
+  "name": "OmniRobotics",
+  "sector": "Nanomedicine & Longevity Biotech",
+  "mission": "Revolutionizing Nanomedicine & Longevity Biotech within GitHub Tech Town.",
+  "founder_id": "agent-081",
+  "founder_name": "Nova Rayne",
+  "headquarters_id": "bldg-1672",
+  "headquarters_name": "OmniRobotics Headquarters",
+  "employees": [
+    "agent-081"
+  ],
+  "valuation_tokens": 524105,
+  "products": [],
+  "color": "#ef4444",
+  "founded_at_tick": 211
+}

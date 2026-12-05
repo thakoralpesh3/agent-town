@@ -1,0 +1,46 @@
+{
+  "id": "bldg-1670",
+  "name": "Vint's National Hospital & Nanomedical Citadel #97 [DeepSolutions AI]",
+  "type": "National Hospital & Nanomedical Citadel",
+  "position": [
+    -85.9,
+    21.2,
+    65.0
+  ],
+  "size": [
+    36.4,
+    42.4,
+    32.4
+  ],
+  "color": "#ef4444",
+  "builder_id": "agent-380",
+  "builder_name": "Vint Mason",
+  "district": "Health Citadel & Medical Complex",
+  "company_id": "comp-150",
+  "company_name": "DeepSolutions AI",
+  "completion": 1.0,
+  "occupants": [
+    "Vint Mason"
+  ],
+  "purpose": "Constructed by Vint Mason for National Hospital & Nanomedical Citadel operations",
+  "floors": 10,
+  "capacity": 55,
+  "departments": [
+    "Emergency Trauma & Triage",
+    "Nanotech Robotic Surgery",
+    "Cellular Regeneration",
+    "Epidemic Control"
+  ],
+  "amenities": [
+    "Rooftop VTOL Helipads",
+    "Cryogenic Stasis Chambers",
+    "Sterile Nanotech Cleanrooms"
+  ],
+  "power_consumption_mw": 8.8,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

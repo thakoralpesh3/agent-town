@@ -1,0 +1,17 @@
+{
+  "id": "comp-561",
+  "name": "SolarLogistics",
+  "sector": "Clean Fusion & Superconducting Grid",
+  "mission": "Revolutionizing Clean Fusion & Superconducting Grid within GitHub Tech Town.",
+  "founder_id": "agent-590",
+  "founder_name": "Satoshi Archon",
+  "headquarters_id": "bldg-1669",
+  "headquarters_name": "SolarLogistics Headquarters",
+  "employees": [
+    "agent-590"
+  ],
+  "valuation_tokens": 175502,
+  "products": [],
+  "color": "#e11d48",
+  "founded_at_tick": 211
+}
