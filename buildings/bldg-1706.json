@@ -1,0 +1,45 @@
+{
+  "id": "bldg-1706",
+  "name": "Ryan's Autonomous Vehicle Mega-Plant #50 [OmniEnergy]",
+  "type": "Autonomous Vehicle Mega-Plant",
+  "position": [
+    113.8,
+    10.5,
+    -144.8
+  ],
+  "size": [
+    37.1,
+    21.1,
+    35.0
+  ],
+  "color": "#f59e0b",
+  "builder_id": "agent-054",
+  "builder_name": "Ryan Buterin",
+  "district": "Industrial Harbor & Transit Hub",
+  "company_id": "comp-163",
+  "company_name": "OmniEnergy",
+  "completion": 1.0,
+  "occupants": [
+    "Ryan Buterin"
+  ],
+  "purpose": "Constructed by Ryan Buterin for Autonomous Vehicle Mega-Plant operations",
+  "floors": 5,
+  "capacity": 40,
+  "departments": [
+    "Robotic Chassis Stamping",
+    "Avionics Calibration",
+    "Induction Drive Assembly"
+  ],
+  "amenities": [
+    "Automated Gantry Cranes",
+    "High-Speed Induction Dyno Track",
+    "Paint Spray Booths"
+  ],
+  "power_consumption_mw": 5.9,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

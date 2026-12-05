@@ -1,0 +1,44 @@
+{
+  "id": "bldg-1710",
+  "name": "Rune's Drone Logistics Freight Port #48 [PrismSynthetics AI]",
+  "type": "Drone Logistics Freight Port",
+  "position": [
+    64.0,
+    14.5,
+    -142.6
+  ],
+  "size": [
+    29.0,
+    29.1,
+    26.4
+  ],
+  "color": "#ea580c",
+  "builder_id": "agent-778",
+  "builder_name": "Rune Beacon",
+  "district": "Industrial Harbor & Transit Hub",
+  "company_id": "comp-359",
+  "company_name": "PrismSynthetics AI",
+  "completion": 1.0,
+  "occupants": [
+    "Rune Beacon"
+  ],
+  "purpose": "Constructed by Rune Beacon for Drone Logistics Freight Port operations",
+  "floors": 6,
+  "capacity": 30,
+  "departments": [
+    "High-Bay Parcel Storage",
+    "VTOL Drone Launchpads",
+    "Airspace Radar Control"
+  ],
+  "amenities": [
+    "Multi-Tier Rooftop Launch Grids",
+    "Inductive Rapid Charging Docks"
+  ],
+  "power_consumption_mw": 7.0,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

@@ -1,0 +1,45 @@
+{
+  "id": "bldg-1702",
+  "name": "Aria's Grand Astronomical Observatory #67 [CyberGenetics AI]",
+  "type": "Grand Astronomical Observatory",
+  "position": [
+    146.0,
+    15.5,
+    12.1
+  ],
+  "size": [
+    23.9,
+    30.9,
+    22.1
+  ],
+  "color": "#c084fc",
+  "builder_id": "agent-669",
+  "builder_name": "Aria Torvalds",
+  "district": "Quantum Science & University Campus",
+  "company_id": "comp-054",
+  "company_name": "CyberGenetics AI",
+  "completion": 1.0,
+  "occupants": [
+    "Aria Torvalds"
+  ],
+  "purpose": "Constructed by Aria Torvalds for Grand Astronomical Observatory operations",
+  "floors": 6,
+  "capacity": 25,
+  "departments": [
+    "Deep Space Spectroscopy",
+    "Gravitational Wave Monitoring",
+    "Exoplanet Atmosphere Lab"
+  ],
+  "amenities": [
+    "Rotating Dome Cupola",
+    "Cryo-Cooled Optical Telescope",
+    "Direct Spaceport Link"
+  ],
+  "power_consumption_mw": 3.6,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

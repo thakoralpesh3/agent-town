@@ -1,0 +1,17 @@
+{
+  "id": "comp-575",
+  "name": "OmniTechnologies AI",
+  "sector": "Clean Fusion & Superconducting Grid",
+  "mission": "Revolutionizing Clean Fusion & Superconducting Grid within GitHub Tech Town.",
+  "founder_id": "agent-134",
+  "founder_name": "Orion van Rossum",
+  "headquarters_id": "bldg-1712",
+  "headquarters_name": "OmniTechnologies AI Headquarters",
+  "employees": [
+    "agent-134"
+  ],
+  "valuation_tokens": 219779,
+  "products": [],
+  "color": "#e11d48",
+  "founded_at_tick": 215
+}

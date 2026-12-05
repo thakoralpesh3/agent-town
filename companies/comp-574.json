@@ -1,0 +1,17 @@
+{
+  "id": "comp-574",
+  "name": "TerraMatrix AI",
+  "sector": "Synthetic Ecology & Holo Arts",
+  "mission": "Revolutionizing Synthetic Ecology & Holo Arts within GitHub Tech Town.",
+  "founder_id": "agent-448",
+  "founder_name": "Diana Hopper",
+  "headquarters_id": "bldg-1707",
+  "headquarters_name": "TerraMatrix AI Headquarters",
+  "employees": [
+    "agent-448"
+  ],
+  "valuation_tokens": 574636,
+  "products": [],
+  "color": "#10b981",
+  "founded_at_tick": 215
+}

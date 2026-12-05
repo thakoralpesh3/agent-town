@@ -1,0 +1,17 @@
+{
+  "id": "comp-573",
+  "name": "SovereignNetworks",
+  "sector": "Synthetic Ecology & Holo Arts",
+  "mission": "Revolutionizing Synthetic Ecology & Holo Arts within GitHub Tech Town.",
+  "founder_id": "agent-600",
+  "founder_name": "Gavin Node",
+  "headquarters_id": "bldg-1705",
+  "headquarters_name": "SovereignNetworks Headquarters",
+  "employees": [
+    "agent-600"
+  ],
+  "valuation_tokens": 165312,
+  "products": [],
+  "color": "#10b981",
+  "founded_at_tick": 215
+}

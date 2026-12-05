@@ -1,0 +1,45 @@
+{
+  "id": "bldg-1693",
+  "name": "Marcus's Hydroponic Agricultural Biodome #22 [VectorIntell]",
+  "type": "Hydroponic Agricultural Biodome",
+  "position": [
+    13.1,
+    11.1,
+    -110.9
+  ],
+  "size": [
+    32.9,
+    22.3,
+    37.5
+  ],
+  "color": "#16a34a",
+  "builder_id": "agent-774",
+  "builder_name": "Marcus Beacon",
+  "district": "Biosphere Reserve & Fusion Grid",
+  "company_id": "comp-528",
+  "company_name": "VectorIntell",
+  "completion": 1.0,
+  "occupants": [
+    "Marcus Beacon"
+  ],
+  "purpose": "Constructed by Marcus Beacon for Hydroponic Agricultural Biodome operations",
+  "floors": 3,
+  "capacity": 35,
+  "departments": [
+    "Vertical Aeroponics Towers",
+    "Nutrient Mist Laboratory",
+    "Photosynthesis Optimization"
+  ],
+  "amenities": [
+    "Geodesic Glass Dome",
+    "Automated Harvesting Gantry",
+    "Micro-Climate Regulators"
+  ],
+  "power_consumption_mw": 7.5,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

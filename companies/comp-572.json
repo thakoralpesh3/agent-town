@@ -1,0 +1,17 @@
+{
+  "id": "comp-572",
+  "name": "QuantumLogistics",
+  "sector": "Nanomedicine & Longevity Biotech",
+  "mission": "Revolutionizing Nanomedicine & Longevity Biotech within GitHub Tech Town.",
+  "founder_id": "agent-367",
+  "founder_name": "Darian Armstrong",
+  "headquarters_id": "bldg-1703",
+  "headquarters_name": "QuantumLogistics Headquarters",
+  "employees": [
+    "agent-367"
+  ],
+  "valuation_tokens": 194242,
+  "products": [],
+  "color": "#ef4444",
+  "founded_at_tick": 214
+}
