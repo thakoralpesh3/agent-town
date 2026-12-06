@@ -1,0 +1,17 @@
+{
+  "id": "comp-580",
+  "name": "HeliosFederation AI",
+  "sector": "Autonomous Mobility & Aerospace",
+  "mission": "Revolutionizing Autonomous Mobility & Aerospace within GitHub Tech Town.",
+  "founder_id": "agent-401",
+  "founder_name": "Vector Shannon",
+  "headquarters_id": "bldg-1733",
+  "headquarters_name": "HeliosFederation AI Headquarters",
+  "employees": [
+    "agent-401"
+  ],
+  "valuation_tokens": 662162,
+  "products": [],
+  "color": "#f59e0b",
+  "founded_at_tick": 218
+}

@@ -1,0 +1,45 @@
+{
+  "id": "bldg-1728",
+  "name": "Thorne's Supreme Court of Justice #44 [AxiomTechnologies]",
+  "type": "Supreme Court of Justice",
+  "position": [
+    -25.2,
+    18.3,
+    62.7
+  ],
+  "size": [
+    31.3,
+    36.6,
+    32.2
+  ],
+  "color": "#d97706",
+  "builder_id": "agent-465",
+  "builder_name": "Thorne Meridian",
+  "district": "Capitol Hill & National Plaza",
+  "company_id": "comp-194",
+  "company_name": "AxiomTechnologies",
+  "completion": 1.0,
+  "occupants": [
+    "Thorne Meridian"
+  ],
+  "purpose": "Constructed by Thorne Meridian for Supreme Court of Justice operations",
+  "floors": 6,
+  "capacity": 35,
+  "departments": [
+    "High Constitutional Tribunal",
+    "Smart Contract Arbitration Bench",
+    "Appeals Chamber"
+  ],
+  "amenities": [
+    "Formal Verification Prover",
+    "Holographic Evidence Display",
+    "Juror Isolation Chambers"
+  ],
+  "power_consumption_mw": 8.3,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

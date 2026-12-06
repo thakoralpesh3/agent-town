@@ -1,0 +1,17 @@
+{
+  "id": "comp-581",
+  "name": "DeepMatrix AI",
+  "sector": "Autonomous Mobility & Aerospace",
+  "mission": "Revolutionizing Autonomous Mobility & Aerospace within GitHub Tech Town.",
+  "founder_id": "agent-789",
+  "founder_name": "Evander Sagan",
+  "headquarters_id": "bldg-1735",
+  "headquarters_name": "DeepMatrix AI Headquarters",
+  "employees": [
+    "agent-789"
+  ],
+  "valuation_tokens": 404276,
+  "products": [],
+  "color": "#f59e0b",
+  "founded_at_tick": 218
+}
