@@ -1,0 +1,17 @@
+{
+  "id": "comp-588",
+  "name": "SolarGenetics",
+  "sector": "Nanomedicine & Longevity Biotech",
+  "mission": "Revolutionizing Nanomedicine & Longevity Biotech within GitHub Tech Town.",
+  "founder_id": "agent-105",
+  "founder_name": "Marc Mason",
+  "headquarters_id": "bldg-1748",
+  "headquarters_name": "SolarGenetics Headquarters",
+  "employees": [
+    "agent-105"
+  ],
+  "valuation_tokens": 203599,
+  "products": [],
+  "color": "#ef4444",
+  "founded_at_tick": 221
+}

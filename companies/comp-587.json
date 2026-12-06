@@ -1,0 +1,17 @@
+{
+  "id": "comp-587",
+  "name": "ApexFederation AI",
+  "sector": "Quantum Computing & Cryptography",
+  "mission": "Revolutionizing Quantum Computing & Cryptography within GitHub Tech Town.",
+  "founder_id": "agent-222",
+  "founder_name": "Yoshua Brockman",
+  "headquarters_id": "bldg-1747",
+  "headquarters_name": "ApexFederation AI Headquarters",
+  "employees": [
+    "agent-222"
+  ],
+  "valuation_tokens": 599721,
+  "products": [],
+  "color": "#8b5cf6",
+  "founded_at_tick": 221
+}
