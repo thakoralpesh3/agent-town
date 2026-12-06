@@ -1,0 +1,44 @@
+{
+  "id": "bldg-1722",
+  "name": "Leander's Shannon Information Spire #54 [AetherMatrix]",
+  "type": "Shannon Information Spire",
+  "position": [
+    36.8,
+    32.6,
+    116.1
+  ],
+  "size": [
+    20.4,
+    65.2,
+    19.0
+  ],
+  "color": "#0284c7",
+  "builder_id": "agent-592",
+  "builder_name": "Leander Tinkerer",
+  "district": "Silicon Central Metropolis",
+  "company_id": "comp-124",
+  "company_name": "AetherMatrix",
+  "completion": 1.0,
+  "occupants": [
+    "Leander Tinkerer"
+  ],
+  "purpose": "Constructed by Leander Tinkerer for Shannon Information Spire operations",
+  "floors": 12,
+  "capacity": 35,
+  "departments": [
+    "Photonic Switching",
+    "Information Theory Wing",
+    "Network Topologies"
+  ],
+  "amenities": [
+    "Free-Space Optical Transceivers",
+    "Zero-Latency Buffer Pool"
+  ],
+  "power_consumption_mw": 3.4,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

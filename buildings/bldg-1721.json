@@ -1,0 +1,45 @@
+{
+  "id": "bldg-1721",
+  "name": "Noam's Grand Astronomical Observatory #68 [Sovereign Chancellery Core]",
+  "type": "Grand Astronomical Observatory",
+  "position": [
+    106.6,
+    21.7,
+    44.3
+  ],
+  "size": [
+    27.1,
+    43.3,
+    23.7
+  ],
+  "color": "#c084fc",
+  "builder_id": "agent-697",
+  "builder_name": "Noam Cross",
+  "district": "Quantum Science & University Campus",
+  "company_id": "comp-001",
+  "company_name": "Sovereign Chancellery Core",
+  "completion": 1.0,
+  "occupants": [
+    "Noam Cross"
+  ],
+  "purpose": "Constructed by Noam Cross for Grand Astronomical Observatory operations",
+  "floors": 6,
+  "capacity": 25,
+  "departments": [
+    "Deep Space Spectroscopy",
+    "Gravitational Wave Monitoring",
+    "Exoplanet Atmosphere Lab"
+  ],
+  "amenities": [
+    "Rotating Dome Cupola",
+    "Cryo-Cooled Optical Telescope",
+    "Direct Spaceport Link"
+  ],
+  "power_consumption_mw": 7.7,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

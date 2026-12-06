@@ -1,0 +1,45 @@
+{
+  "id": "bldg-1713",
+  "name": "Leon's The Agora Civic Forum #81 [AxiomNetworks AI]",
+  "type": "The Agora Civic Forum",
+  "position": [
+    -82.3,
+    12.3,
+    -35.5
+  ],
+  "size": [
+    26.5,
+    24.5,
+    25.2
+  ],
+  "color": "#eab308",
+  "builder_id": "agent-142",
+  "builder_name": "Leon Mercer",
+  "district": "Cyber Living Townships",
+  "company_id": "comp-454",
+  "company_name": "AxiomNetworks AI",
+  "completion": 1.0,
+  "occupants": [
+    "Leon Mercer"
+  ],
+  "purpose": "Constructed by Leon Mercer for The Agora Civic Forum operations",
+  "floors": 4,
+  "capacity": 50,
+  "departments": [
+    "Town Council Chamber",
+    "Public Archive",
+    "Smart Contract Arbitration"
+  ],
+  "amenities": [
+    "Immutable Hologram Voting Rig",
+    "Grand Assembly Hall",
+    "Open Discussion Terrace"
+  ],
+  "power_consumption_mw": 4.1,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

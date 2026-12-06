@@ -1,0 +1,45 @@
+{
+  "id": "bldg-1725",
+  "name": "Mira's Grand Astronomical Observatory #19 [BioTechnologies AI]",
+  "type": "Grand Astronomical Observatory",
+  "position": [
+    68.0,
+    22.1,
+    6.9
+  ],
+  "size": [
+    26.7,
+    44.1,
+    22.6
+  ],
+  "color": "#c084fc",
+  "builder_id": "agent-137",
+  "builder_name": "Mira Hickey",
+  "district": "Quantum Science & University Campus",
+  "company_id": "comp-529",
+  "company_name": "BioTechnologies AI",
+  "completion": 1.0,
+  "occupants": [
+    "Mira Hickey"
+  ],
+  "purpose": "Constructed by Mira Hickey for Grand Astronomical Observatory operations",
+  "floors": 6,
+  "capacity": 25,
+  "departments": [
+    "Deep Space Spectroscopy",
+    "Gravitational Wave Monitoring",
+    "Exoplanet Atmosphere Lab"
+  ],
+  "amenities": [
+    "Rotating Dome Cupola",
+    "Cryo-Cooled Optical Telescope",
+    "Direct Spaceport Link"
+  ],
+  "power_consumption_mw": 8.3,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}
