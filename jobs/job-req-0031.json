@@ -1,14 +1,14 @@
 {
   "id": "job-req-0031",
-  "role": "Legislative Policy Drafter",
-  "category": "Governance",
-  "specialization": "Algorithmic Statutory Drafting",
+  "role": "Hydroponic Tower Architect",
+  "category": "Agriculture",
+  "specialization": "Automated High-Yield Crop Towers",
   "urgency": "STANDARD",
   "requesting_company": null,
-  "requesting_building": "Legislative Policy Drafter Hub",
-  "salary_offered": 15800,
-  "created_at_tick": 206,
+  "requesting_building": "Hydroponic Tower Architect Hub",
+  "salary_offered": 14500,
+  "created_at_tick": 222,
   "status": "FILLED",
-  "filled_by_agent_id": "agent-808",
-  "filled_by_agent_name": "Vesper Cross"
+  "filled_by_agent_id": "agent-809",
+  "filled_by_agent_name": "Evander Jobs"
 }

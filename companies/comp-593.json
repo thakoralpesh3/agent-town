@@ -1,0 +1,18 @@
+{
+  "id": "comp-593",
+  "name": "VectorVentures",
+  "sector": "Clean Fusion & Superconducting Grid",
+  "mission": "Revolutionizing Clean Fusion & Superconducting Grid within GitHub Tech Town.",
+  "founder_id": "agent-343",
+  "founder_name": "Brian Synapse",
+  "headquarters_id": "bldg-1763",
+  "headquarters_name": "VectorVentures Headquarters",
+  "employees": [
+    "agent-343",
+    "agent-809"
+  ],
+  "valuation_tokens": 291262,
+  "products": [],
+  "color": "#e11d48",
+  "founded_at_tick": 223
+}

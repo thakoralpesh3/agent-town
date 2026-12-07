@@ -1,0 +1,44 @@
+{
+  "id": "bldg-1755",
+  "name": "Ada's Biosphere Atmospheric Scrubber #97 [HyperRobotics]",
+  "type": "Biosphere Atmospheric Scrubber",
+  "position": [
+    6.6,
+    13.8,
+    -157.7
+  ],
+  "size": [
+    22.6,
+    27.6,
+    20.1
+  ],
+  "color": "#10b981",
+  "builder_id": "agent-702",
+  "builder_name": "Ada Rayne",
+  "district": "Biosphere Reserve & Fusion Grid",
+  "company_id": "comp-571",
+  "company_name": "HyperRobotics",
+  "completion": 1.0,
+  "occupants": [
+    "Ada Rayne"
+  ],
+  "purpose": "Constructed by Ada Rayne for Biosphere Atmospheric Scrubber operations",
+  "floors": 5,
+  "capacity": 20,
+  "departments": [
+    "Direct Air Carbon Extraction",
+    "Electrostatic Particle Filtration",
+    "Ozone Layer Balancing"
+  ],
+  "amenities": [
+    "Solid Sorbent Absorption Towers",
+    "Clean Air Exhaust Jets"
+  ],
+  "power_consumption_mw": 6.9,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

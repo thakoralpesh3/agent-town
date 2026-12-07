@@ -1,0 +1,45 @@
+{
+  "id": "bldg-1769",
+  "name": "Vitalik's Hyperloop Central Terminus #31 [HyperMatrix AI]",
+  "type": "Hyperloop Central Terminus",
+  "position": [
+    126.4,
+    14.0,
+    -110.0
+  ],
+  "size": [
+    39.3,
+    28.1,
+    36.4
+  ],
+  "color": "#f97316",
+  "builder_id": "agent-323",
+  "builder_name": "Vitalik Buterin",
+  "district": "Industrial Harbor & Transit Hub",
+  "company_id": "comp-145",
+  "company_name": "HyperMatrix AI",
+  "completion": 1.0,
+  "occupants": [
+    "Vitalik Buterin"
+  ],
+  "purpose": "Constructed by Vitalik Buterin for Hyperloop Central Terminus operations",
+  "floors": 4,
+  "capacity": 45,
+  "departments": [
+    "Sub-Sonic Tube Dispatch",
+    "Maglev Rail Switching",
+    "Passenger & Cargo Concourse"
+  ],
+  "amenities": [
+    "Pneumatic Airlocks",
+    "Magnetic Levitation Accelerators",
+    "Automated Baggage Swarms"
+  ],
+  "power_consumption_mw": 4.5,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

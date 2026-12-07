@@ -1,0 +1,46 @@
+{
+  "id": "bldg-1764",
+  "name": "Sora's National Central Bank & Treasury #72 [DeepSolutions]",
+  "type": "National Central Bank & Treasury",
+  "position": [
+    -18.6,
+    20.2,
+    -62.8
+  ],
+  "size": [
+    35.8,
+    40.5,
+    29.1
+  ],
+  "color": "#eab308",
+  "builder_id": "agent-360",
+  "builder_name": "Sora Strata",
+  "district": "Capitol Hill & National Plaza",
+  "company_id": "comp-104",
+  "company_name": "DeepSolutions",
+  "completion": 1.0,
+  "occupants": [
+    "Sora Strata"
+  ],
+  "purpose": "Constructed by Sora Strata for National Central Bank & Treasury operations",
+  "floors": 8,
+  "capacity": 45,
+  "departments": [
+    "Sovereign Wealth Reserve",
+    "Algorithmic Monetary Core",
+    "DeFi Liquidity Hub",
+    "Bond Issuance"
+  ],
+  "amenities": [
+    "Deep Underground Cold Vault",
+    "Quantum Key Distribution Link",
+    "Dynamic Exchange Floor"
+  ],
+  "power_consumption_mw": 4.3,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

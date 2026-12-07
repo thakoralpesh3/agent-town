@@ -1,0 +1,17 @@
+{
+  "id": "comp-590",
+  "name": "PrismDynamics AI",
+  "sector": "Neural AI & LLM Systems",
+  "mission": "Revolutionizing Neural AI & LLM Systems within GitHub Tech Town.",
+  "founder_id": "agent-330",
+  "founder_name": "Woz Sovereign",
+  "headquarters_id": "bldg-1757",
+  "headquarters_name": "PrismDynamics AI Headquarters",
+  "employees": [
+    "agent-330"
+  ],
+  "valuation_tokens": 399646,
+  "products": [],
+  "color": "#ec4899",
+  "founded_at_tick": 222
+}

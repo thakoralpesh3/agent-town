@@ -1,0 +1,17 @@
+{
+  "id": "comp-589",
+  "name": "NexusIntell AI",
+  "sector": "Synthetic Ecology & Holo Arts",
+  "mission": "Revolutionizing Synthetic Ecology & Holo Arts within GitHub Tech Town.",
+  "founder_id": "agent-627",
+  "founder_name": "Marc Brockman",
+  "headquarters_id": "bldg-1754",
+  "headquarters_name": "NexusIntell AI Headquarters",
+  "employees": [
+    "agent-627"
+  ],
+  "valuation_tokens": 225730,
+  "products": [],
+  "color": "#10b981",
+  "founded_at_tick": 222
+}

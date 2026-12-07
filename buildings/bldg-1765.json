@@ -1,0 +1,44 @@
+{
+  "id": "bldg-1765",
+  "name": "Dennis's Drone Logistics Freight Port #32 [CyberLogistics]",
+  "type": "Drone Logistics Freight Port",
+  "position": [
+    148.5,
+    16.1,
+    -92.9
+  ],
+  "size": [
+    25.2,
+    32.1,
+    29.8
+  ],
+  "color": "#ea580c",
+  "builder_id": "agent-779",
+  "builder_name": "Dennis Karpathy",
+  "district": "Industrial Harbor & Transit Hub",
+  "company_id": "comp-444",
+  "company_name": "CyberLogistics",
+  "completion": 1.0,
+  "occupants": [
+    "Dennis Karpathy"
+  ],
+  "purpose": "Constructed by Dennis Karpathy for Drone Logistics Freight Port operations",
+  "floors": 6,
+  "capacity": 30,
+  "departments": [
+    "High-Bay Parcel Storage",
+    "VTOL Drone Launchpads",
+    "Airspace Radar Control"
+  ],
+  "amenities": [
+    "Multi-Tier Rooftop Launch Grids",
+    "Inductive Rapid Charging Docks"
+  ],
+  "power_consumption_mw": 7.6,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

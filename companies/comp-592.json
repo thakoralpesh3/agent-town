@@ -1,0 +1,17 @@
+{
+  "id": "comp-592",
+  "name": "NeuroNetworks AI",
+  "sector": "Autonomous Mobility & Aerospace",
+  "mission": "Revolutionizing Autonomous Mobility & Aerospace within GitHub Tech Town.",
+  "founder_id": "agent-260",
+  "founder_name": "Axel Smith",
+  "headquarters_id": "bldg-1761",
+  "headquarters_name": "NeuroNetworks AI Headquarters",
+  "employees": [
+    "agent-260"
+  ],
+  "valuation_tokens": 523754,
+  "products": [],
+  "color": "#f59e0b",
+  "founded_at_tick": 222
+}

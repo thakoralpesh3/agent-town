@@ -1,0 +1,45 @@
+{
+  "id": "bldg-1751",
+  "name": "Jensen's Cyber Living Township Beta #61 [CyberRobotics]",
+  "type": "Cyber Living Township Beta",
+  "position": [
+    -108.9,
+    15.9,
+    -71.5
+  ],
+  "size": [
+    31.2,
+    31.8,
+    31.0
+  ],
+  "color": "#16a34a",
+  "builder_id": "agent-563",
+  "builder_name": "Jensen Nexus",
+  "district": "Cyber Living Townships",
+  "company_id": "comp-329",
+  "company_name": "CyberRobotics",
+  "completion": 1.0,
+  "occupants": [
+    "Jensen Nexus"
+  ],
+  "purpose": "Constructed by Jensen Nexus for Cyber Living Township Beta operations",
+  "floors": 7,
+  "capacity": 45,
+  "departments": [
+    "Residential Living",
+    "Private Study Modules",
+    "Biometric Circadian Suites"
+  ],
+  "amenities": [
+    "Living Mycelium Soil Mesh",
+    "Acoustic Noise Cloak",
+    "Community Dining Hall"
+  ],
+  "power_consumption_mw": 3.6,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}
