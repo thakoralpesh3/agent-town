@@ -1,0 +1,17 @@
+{
+  "id": "comp-600",
+  "name": "PrismSystems",
+  "sector": "Clean Fusion & Superconducting Grid",
+  "mission": "Revolutionizing Clean Fusion & Superconducting Grid within GitHub Tech Town.",
+  "founder_id": "agent-677",
+  "founder_name": "Alan Andreessen",
+  "headquarters_id": "bldg-1788",
+  "headquarters_name": "PrismSystems Headquarters",
+  "employees": [
+    "agent-677"
+  ],
+  "valuation_tokens": 662448,
+  "products": [],
+  "color": "#e11d48",
+  "founded_at_tick": 227
+}

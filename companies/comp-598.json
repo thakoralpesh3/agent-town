@@ -1,0 +1,17 @@
+{
+  "id": "comp-598",
+  "name": "VectorTechnologies",
+  "sector": "Neural AI & LLM Systems",
+  "mission": "Revolutionizing Neural AI & LLM Systems within GitHub Tech Town.",
+  "founder_id": "agent-496",
+  "founder_name": "Nexus Odersky",
+  "headquarters_id": "bldg-1784",
+  "headquarters_name": "VectorTechnologies Headquarters",
+  "employees": [
+    "agent-496"
+  ],
+  "valuation_tokens": 251469,
+  "products": [],
+  "color": "#ec4899",
+  "founded_at_tick": 227
+}

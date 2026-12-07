@@ -1,0 +1,46 @@
+{
+  "id": "bldg-1783",
+  "name": "Orville's National Central Bank & Treasury #60 [AeroTechnologies]",
+  "type": "National Central Bank & Treasury",
+  "position": [
+    29.6,
+    25.1,
+    37.7
+  ],
+  "size": [
+    31.3,
+    50.3,
+    34.8
+  ],
+  "color": "#eab308",
+  "builder_id": "agent-033",
+  "builder_name": "Orville Wright",
+  "district": "Capitol Hill & National Plaza",
+  "company_id": "comp-255",
+  "company_name": "AeroTechnologies",
+  "completion": 1.0,
+  "occupants": [
+    "Orville Wright"
+  ],
+  "purpose": "Constructed by Orville Wright for National Central Bank & Treasury operations",
+  "floors": 8,
+  "capacity": 45,
+  "departments": [
+    "Sovereign Wealth Reserve",
+    "Algorithmic Monetary Core",
+    "DeFi Liquidity Hub",
+    "Bond Issuance"
+  ],
+  "amenities": [
+    "Deep Underground Cold Vault",
+    "Quantum Key Distribution Link",
+    "Dynamic Exchange Floor"
+  ],
+  "power_consumption_mw": 5.9,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

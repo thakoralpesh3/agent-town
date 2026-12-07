@@ -1,0 +1,46 @@
+{
+  "id": "bldg-1781",
+  "name": "Marcus's Hypatia Grand University of Sciences #11 [AetherDynamics]",
+  "type": "Hypatia Grand University of Sciences",
+  "position": [
+    80.9,
+    18.2,
+    -4.2
+  ],
+  "size": [
+    39.3,
+    36.5,
+    39.0
+  ],
+  "color": "#a855f7",
+  "builder_id": "agent-735",
+  "builder_name": "Marcus Quantum",
+  "district": "Quantum Science & University Campus",
+  "company_id": "comp-120",
+  "company_name": "AetherDynamics",
+  "completion": 1.0,
+  "occupants": [
+    "Marcus Quantum"
+  ],
+  "purpose": "Constructed by Marcus Quantum for Hypatia Grand University of Sciences operations",
+  "floors": 9,
+  "capacity": 50,
+  "departments": [
+    "Theoretical Physics",
+    "Autonomous Logic & AI Guild",
+    "Astrophysics",
+    "Material Nanotech"
+  ],
+  "amenities": [
+    "Grand Tiered Amphitheater",
+    "Ancient Algorithm Archive",
+    "Apprentice Research Studios"
+  ],
+  "power_consumption_mw": 7.0,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

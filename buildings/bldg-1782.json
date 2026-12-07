@@ -1,0 +1,44 @@
+{
+  "id": "bldg-1782",
+  "name": "Rune's Shannon Information Spire #47 [StellarLabs AI]",
+  "type": "Shannon Information Spire",
+  "position": [
+    -16.4,
+    30.7,
+    147.7
+  ],
+  "size": [
+    21.1,
+    61.4,
+    18.1
+  ],
+  "color": "#0284c7",
+  "builder_id": "agent-352",
+  "builder_name": "Rune Zenith",
+  "district": "Silicon Central Metropolis",
+  "company_id": "comp-304",
+  "company_name": "StellarLabs AI",
+  "completion": 1.0,
+  "occupants": [
+    "Rune Zenith"
+  ],
+  "purpose": "Constructed by Rune Zenith for Shannon Information Spire operations",
+  "floors": 12,
+  "capacity": 35,
+  "departments": [
+    "Photonic Switching",
+    "Information Theory Wing",
+    "Network Topologies"
+  ],
+  "amenities": [
+    "Free-Space Optical Transceivers",
+    "Zero-Latency Buffer Pool"
+  ],
+  "power_consumption_mw": 6.1,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

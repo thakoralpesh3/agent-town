@@ -1,0 +1,45 @@
+{
+  "id": "bldg-1792",
+  "name": "Mary's Cyber Living Township Beta #20 [QuantumIntell]",
+  "type": "Cyber Living Township Beta",
+  "position": [
+    -124.5,
+    14.3,
+    -71.7
+  ],
+  "size": [
+    24.4,
+    28.7,
+    28.4
+  ],
+  "color": "#16a34a",
+  "builder_id": "agent-373",
+  "builder_name": "Mary Aurelius",
+  "district": "Cyber Living Townships",
+  "company_id": "comp-101",
+  "company_name": "QuantumIntell",
+  "completion": 1.0,
+  "occupants": [
+    "Mary Aurelius"
+  ],
+  "purpose": "Constructed by Mary Aurelius for Cyber Living Township Beta operations",
+  "floors": 7,
+  "capacity": 45,
+  "departments": [
+    "Residential Living",
+    "Private Study Modules",
+    "Biometric Circadian Suites"
+  ],
+  "amenities": [
+    "Living Mycelium Soil Mesh",
+    "Acoustic Noise Cloak",
+    "Community Dining Hall"
+  ],
+  "power_consumption_mw": 5.9,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}
