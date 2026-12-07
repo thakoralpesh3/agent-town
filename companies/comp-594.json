@@ -1,0 +1,17 @@
+{
+  "id": "comp-594",
+  "name": "OmniRobotics AI",
+  "sector": "Neural AI & LLM Systems",
+  "mission": "Revolutionizing Neural AI & LLM Systems within GitHub Tech Town.",
+  "founder_id": "agent-210",
+  "founder_name": "Seraph Odersky",
+  "headquarters_id": "bldg-1770",
+  "headquarters_name": "OmniRobotics AI Headquarters",
+  "employees": [
+    "agent-210"
+  ],
+  "valuation_tokens": 638837,
+  "products": [],
+  "color": "#ec4899",
+  "founded_at_tick": 224
+}

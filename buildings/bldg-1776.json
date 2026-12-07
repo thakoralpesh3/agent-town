@@ -1,0 +1,45 @@
+{
+  "id": "bldg-1776",
+  "name": "Ken's National Archives & Git Ledger #51 [AeroCyber Mobility]",
+  "type": "National Archives & Git Ledger",
+  "position": [
+    56.7,
+    15.2,
+    36.5
+  ],
+  "size": [
+    27.9,
+    30.5,
+    28.6
+  ],
+  "color": "#6366f1",
+  "builder_id": "agent-378",
+  "builder_name": "Ken Brockman",
+  "district": "Capitol Hill & National Plaza",
+  "company_id": "comp-006",
+  "company_name": "AeroCyber Mobility",
+  "completion": 1.0,
+  "occupants": [
+    "Ken Brockman"
+  ],
+  "purpose": "Constructed by Ken Brockman for National Archives & Git Ledger operations",
+  "floors": 7,
+  "capacity": 30,
+  "departments": [
+    "State Serialization Vault",
+    "Cold Storage Optical Discs",
+    "Genesis Commit Monument"
+  ],
+  "amenities": [
+    "Liquid Nitrogen Immersion",
+    "Electromagnetic Shielding",
+    "Perpetual Ledger Screen"
+  ],
+  "power_consumption_mw": 3.7,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

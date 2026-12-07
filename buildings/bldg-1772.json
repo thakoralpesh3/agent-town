@@ -1,0 +1,45 @@
+{
+  "id": "bldg-1772",
+  "name": "Noam's Cyber Living Township Alpha #44 [BioVentures AI]",
+  "type": "Cyber Living Township Alpha",
+  "position": [
+    -82.7,
+    12.4,
+    -42.5
+  ],
+  "size": [
+    29.9,
+    24.7,
+    27.3
+  ],
+  "color": "#22c55e",
+  "builder_id": "agent-499",
+  "builder_name": "Noam Flux",
+  "district": "Cyber Living Townships",
+  "company_id": "comp-115",
+  "company_name": "BioVentures AI",
+  "completion": 1.0,
+  "occupants": [
+    "Noam Flux"
+  ],
+  "purpose": "Constructed by Noam Flux for Cyber Living Township Alpha operations",
+  "floors": 7,
+  "capacity": 45,
+  "departments": [
+    "Residential Suites",
+    "Communal Kitchen",
+    "Quiet Meditation Glade"
+  ],
+  "amenities": [
+    "Aero-Garden Balconies",
+    "Induction Recharging Beds",
+    "Filtered Atmosphere"
+  ],
+  "power_consumption_mw": 2.5,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

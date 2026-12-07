@@ -1,0 +1,17 @@
+{
+  "id": "comp-597",
+  "name": "VectorIntell AI",
+  "sector": "Neural AI & LLM Systems",
+  "mission": "Revolutionizing Neural AI & LLM Systems within GitHub Tech Town.",
+  "founder_id": "agent-208",
+  "founder_name": "Nexus Meridian",
+  "headquarters_id": "bldg-1780",
+  "headquarters_name": "VectorIntell AI Headquarters",
+  "employees": [
+    "agent-208"
+  ],
+  "valuation_tokens": 739815,
+  "products": [],
+  "color": "#ec4899",
+  "founded_at_tick": 225
+}
