@@ -1,0 +1,17 @@
+{
+  "id": "comp-604",
+  "name": "HeliosFoundry",
+  "sector": "Clean Fusion & Superconducting Grid",
+  "mission": "Revolutionizing Clean Fusion & Superconducting Grid within GitHub Tech Town.",
+  "founder_id": "agent-704",
+  "founder_name": "Satoshi Valerius",
+  "headquarters_id": "bldg-1801",
+  "headquarters_name": "HeliosFoundry Headquarters",
+  "employees": [
+    "agent-704"
+  ],
+  "valuation_tokens": 684433,
+  "products": [],
+  "color": "#e11d48",
+  "founded_at_tick": 229
+}

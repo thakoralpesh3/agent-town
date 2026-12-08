@@ -1,0 +1,46 @@
+{
+  "id": "bldg-1800",
+  "name": "Julian's Hypatia Grand University of Sciences #14 [AeroCyber Mobility]",
+  "type": "Hypatia Grand University of Sciences",
+  "position": [
+    181.6,
+    24.0,
+    78.9
+  ],
+  "size": [
+    37.8,
+    48.0,
+    35.7
+  ],
+  "color": "#a855f7",
+  "builder_id": "agent-284",
+  "builder_name": "Julian Node",
+  "district": "Quantum Science & University Campus",
+  "company_id": "comp-006",
+  "company_name": "AeroCyber Mobility",
+  "completion": 1.0,
+  "occupants": [
+    "Julian Node"
+  ],
+  "purpose": "Constructed by Julian Node for Hypatia Grand University of Sciences operations",
+  "floors": 9,
+  "capacity": 50,
+  "departments": [
+    "Theoretical Physics",
+    "Autonomous Logic & AI Guild",
+    "Astrophysics",
+    "Material Nanotech"
+  ],
+  "amenities": [
+    "Grand Tiered Amphitheater",
+    "Ancient Algorithm Archive",
+    "Apprentice Research Studios"
+  ],
+  "power_consumption_mw": 7.0,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

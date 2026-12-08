@@ -1,0 +1,17 @@
+{
+  "id": "comp-607",
+  "name": "VectorEnergy AI",
+  "sector": "Synthetic Ecology & Holo Arts",
+  "mission": "Revolutionizing Synthetic Ecology & Holo Arts within GitHub Tech Town.",
+  "founder_id": "agent-107",
+  "founder_name": "Nova Tinkerer",
+  "headquarters_id": "bldg-1808",
+  "headquarters_name": "VectorEnergy AI Headquarters",
+  "employees": [
+    "agent-107"
+  ],
+  "valuation_tokens": 223724,
+  "products": [],
+  "color": "#10b981",
+  "founded_at_tick": 229
+}

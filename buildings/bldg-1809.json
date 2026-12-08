@@ -1,0 +1,47 @@
+{
+  "id": "bldg-1809",
+  "name": "Veda's Sovereign Capitol Building #74 [BioVentures AI]",
+  "type": "Sovereign Capitol Building",
+  "position": [
+    11.5,
+    24.9,
+    -21.0
+  ],
+  "size": [
+    39.0,
+    49.7,
+    34.4
+  ],
+  "color": "#f59e0b",
+  "builder_id": "agent-544",
+  "builder_name": "Veda Vance",
+  "district": "Capitol Hill & National Plaza",
+  "company_id": "comp-112",
+  "company_name": "BioVentures AI",
+  "completion": 1.0,
+  "occupants": [
+    "Veda Vance"
+  ],
+  "purpose": "Constructed by Veda Vance for Sovereign Capitol Building operations",
+  "floors": 9,
+  "capacity": 60,
+  "departments": [
+    "Chancellery Chamber",
+    "Parliamentary Hall",
+    "Constitutional Archives",
+    "Diplomatic Reception"
+  ],
+  "amenities": [
+    "Grand Rotunda Dome",
+    "Illuminated Colonnes",
+    "Sovereign Seal Hall",
+    "Secure Treaty Escrow"
+  ],
+  "power_consumption_mw": 9.0,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

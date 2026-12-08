@@ -1,0 +1,17 @@
+{
+  "id": "comp-603",
+  "name": "PrismVentures",
+  "sector": "Synthetic Ecology & Holo Arts",
+  "mission": "Revolutionizing Synthetic Ecology & Holo Arts within GitHub Tech Town.",
+  "founder_id": "agent-760",
+  "founder_name": "Brian Nadella",
+  "headquarters_id": "bldg-1799",
+  "headquarters_name": "PrismVentures Headquarters",
+  "employees": [
+    "agent-760"
+  ],
+  "valuation_tokens": 385222,
+  "products": [],
+  "color": "#10b981",
+  "founded_at_tick": 228
+}

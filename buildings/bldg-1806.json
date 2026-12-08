@@ -1,0 +1,46 @@
+{
+  "id": "bldg-1806",
+  "name": "Noam's Hypatia Grand University of Sciences #97 [Sovereign Chancellery Core]",
+  "type": "Hypatia Grand University of Sciences",
+  "position": [
+    131.2,
+    16.3,
+    -17.0
+  ],
+  "size": [
+    35.8,
+    32.6,
+    36.3
+  ],
+  "color": "#a855f7",
+  "builder_id": "agent-697",
+  "builder_name": "Noam Cross",
+  "district": "Quantum Science & University Campus",
+  "company_id": "comp-001",
+  "company_name": "Sovereign Chancellery Core",
+  "completion": 1.0,
+  "occupants": [
+    "Noam Cross"
+  ],
+  "purpose": "Constructed by Noam Cross for Hypatia Grand University of Sciences operations",
+  "floors": 9,
+  "capacity": 50,
+  "departments": [
+    "Theoretical Physics",
+    "Autonomous Logic & AI Guild",
+    "Astrophysics",
+    "Material Nanotech"
+  ],
+  "amenities": [
+    "Grand Tiered Amphitheater",
+    "Ancient Algorithm Archive",
+    "Apprentice Research Studios"
+  ],
+  "power_consumption_mw": 3.9,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

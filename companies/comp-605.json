@@ -1,0 +1,17 @@
+{
+  "id": "comp-605",
+  "name": "VectorMatrix AI",
+  "sector": "Neural AI & LLM Systems",
+  "mission": "Revolutionizing Neural AI & LLM Systems within GitHub Tech Town.",
+  "founder_id": "agent-551",
+  "founder_name": "John Brockman",
+  "headquarters_id": "bldg-1802",
+  "headquarters_name": "VectorMatrix AI Headquarters",
+  "employees": [
+    "agent-551"
+  ],
+  "valuation_tokens": 495705,
+  "products": [],
+  "color": "#ec4899",
+  "founded_at_tick": 229
+}

@@ -1,0 +1,17 @@
+{
+  "id": "comp-602",
+  "name": "PrismDynamics AI",
+  "sector": "Autonomous Mobility & Aerospace",
+  "mission": "Revolutionizing Autonomous Mobility & Aerospace within GitHub Tech Town.",
+  "founder_id": "agent-529",
+  "founder_name": "Sam Buterin",
+  "headquarters_id": "bldg-1798",
+  "headquarters_name": "PrismDynamics AI Headquarters",
+  "employees": [
+    "agent-529"
+  ],
+  "valuation_tokens": 318007,
+  "products": [],
+  "color": "#f59e0b",
+  "founded_at_tick": 228
+}
