@@ -1,0 +1,17 @@
+{
+  "id": "comp-615",
+  "name": "BioSynthetics AI",
+  "sector": "Autonomous Mobility & Aerospace",
+  "mission": "Revolutionizing Autonomous Mobility & Aerospace within GitHub Tech Town.",
+  "founder_id": "agent-213",
+  "founder_name": "Fei-Fei Pichai",
+  "headquarters_id": "bldg-1825",
+  "headquarters_name": "BioSynthetics AI Headquarters",
+  "employees": [
+    "agent-213"
+  ],
+  "valuation_tokens": 502714,
+  "products": [],
+  "color": "#f59e0b",
+  "founded_at_tick": 231
+}

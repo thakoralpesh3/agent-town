@@ -1,0 +1,17 @@
+{
+  "id": "comp-617",
+  "name": "NexusTechnologies",
+  "sector": "Neural AI & LLM Systems",
+  "mission": "Revolutionizing Neural AI & LLM Systems within GitHub Tech Town.",
+  "founder_id": "agent-073",
+  "founder_name": "Morrigan Synapse",
+  "headquarters_id": "bldg-1828",
+  "headquarters_name": "NexusTechnologies Headquarters",
+  "employees": [
+    "agent-073"
+  ],
+  "valuation_tokens": 675462,
+  "products": [],
+  "color": "#ec4899",
+  "founded_at_tick": 231
+}

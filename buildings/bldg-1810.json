@@ -1,0 +1,46 @@
+{
+  "id": "bldg-1810",
+  "name": "Linus's Hypatia Grand University of Sciences #46 [QuantumFederation]",
+  "type": "Hypatia Grand University of Sciences",
+  "position": [
+    173.0,
+    24.9,
+    -23.3
+  ],
+  "size": [
+    39.0,
+    49.9,
+    35.8
+  ],
+  "color": "#a855f7",
+  "builder_id": "agent-068",
+  "builder_name": "Linus Solstice",
+  "district": "Quantum Science & University Campus",
+  "company_id": "comp-029",
+  "company_name": "QuantumFederation",
+  "completion": 1.0,
+  "occupants": [
+    "Linus Solstice"
+  ],
+  "purpose": "Constructed by Linus Solstice for Hypatia Grand University of Sciences operations",
+  "floors": 9,
+  "capacity": 50,
+  "departments": [
+    "Theoretical Physics",
+    "Autonomous Logic & AI Guild",
+    "Astrophysics",
+    "Material Nanotech"
+  ],
+  "amenities": [
+    "Grand Tiered Amphitheater",
+    "Ancient Algorithm Archive",
+    "Apprentice Research Studios"
+  ],
+  "power_consumption_mw": 6.6,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

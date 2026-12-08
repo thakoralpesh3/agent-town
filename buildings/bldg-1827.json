@@ -1,0 +1,46 @@
+{
+  "id": "bldg-1827",
+  "name": "Nova's National Central Bank & Treasury #99 [ChronoSystems]",
+  "type": "National Central Bank & Treasury",
+  "position": [
+    27.4,
+    14.6,
+    44.5
+  ],
+  "size": [
+    27.2,
+    29.3,
+    30.6
+  ],
+  "color": "#eab308",
+  "builder_id": "agent-047",
+  "builder_name": "Nova Strata",
+  "district": "Capitol Hill & National Plaza",
+  "company_id": "comp-092",
+  "company_name": "ChronoSystems",
+  "completion": 1.0,
+  "occupants": [
+    "Nova Strata"
+  ],
+  "purpose": "Constructed by Nova Strata for National Central Bank & Treasury operations",
+  "floors": 8,
+  "capacity": 45,
+  "departments": [
+    "Sovereign Wealth Reserve",
+    "Algorithmic Monetary Core",
+    "DeFi Liquidity Hub",
+    "Bond Issuance"
+  ],
+  "amenities": [
+    "Deep Underground Cold Vault",
+    "Quantum Key Distribution Link",
+    "Dynamic Exchange Floor"
+  ],
+  "power_consumption_mw": 6.7,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

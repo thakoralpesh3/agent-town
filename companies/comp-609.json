@@ -1,0 +1,17 @@
+{
+  "id": "comp-609",
+  "name": "StellarTechnologies",
+  "sector": "Cyber Infrastructure & Sovereign Cloud",
+  "mission": "Revolutionizing Cyber Infrastructure & Sovereign Cloud within GitHub Tech Town.",
+  "founder_id": "agent-321",
+  "founder_name": "Katherine Core",
+  "headquarters_id": "bldg-1813",
+  "headquarters_name": "StellarTechnologies Headquarters",
+  "employees": [
+    "agent-321"
+  ],
+  "valuation_tokens": 366363,
+  "products": [],
+  "color": "#00f0ff",
+  "founded_at_tick": 230
+}

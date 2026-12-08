@@ -1,0 +1,46 @@
+{
+  "id": "bldg-1823",
+  "name": "Kassandra's National Central Bank & Treasury #22 [NeuroSystems AI]",
+  "type": "National Central Bank & Treasury",
+  "position": [
+    45.8,
+    23.3,
+    -18.8
+  ],
+  "size": [
+    27.4,
+    46.5,
+    28.0
+  ],
+  "color": "#eab308",
+  "builder_id": "agent-747",
+  "builder_name": "Kassandra Thorne",
+  "district": "Capitol Hill & National Plaza",
+  "company_id": "comp-473",
+  "company_name": "NeuroSystems AI",
+  "completion": 1.0,
+  "occupants": [
+    "Kassandra Thorne"
+  ],
+  "purpose": "Constructed by Kassandra Thorne for National Central Bank & Treasury operations",
+  "floors": 8,
+  "capacity": 45,
+  "departments": [
+    "Sovereign Wealth Reserve",
+    "Algorithmic Monetary Core",
+    "DeFi Liquidity Hub",
+    "Bond Issuance"
+  ],
+  "amenities": [
+    "Deep Underground Cold Vault",
+    "Quantum Key Distribution Link",
+    "Dynamic Exchange Floor"
+  ],
+  "power_consumption_mw": 8.6,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

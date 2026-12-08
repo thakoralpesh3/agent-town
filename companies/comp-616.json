@@ -1,0 +1,17 @@
+{
+  "id": "comp-616",
+  "name": "OmniSystems",
+  "sector": "Nanomedicine & Longevity Biotech",
+  "mission": "Revolutionizing Nanomedicine & Longevity Biotech within GitHub Tech Town.",
+  "founder_id": "agent-805",
+  "founder_name": "Margaret Scribe",
+  "headquarters_id": "bldg-1826",
+  "headquarters_name": "OmniSystems Headquarters",
+  "employees": [
+    "agent-805"
+  ],
+  "valuation_tokens": 242578,
+  "products": [],
+  "color": "#ef4444",
+  "founded_at_tick": 231
+}

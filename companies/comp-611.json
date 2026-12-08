@@ -1,0 +1,17 @@
+{
+  "id": "comp-611",
+  "name": "NeuroFoundry",
+  "sector": "Synthetic Ecology & Holo Arts",
+  "mission": "Revolutionizing Synthetic Ecology & Holo Arts within GitHub Tech Town.",
+  "founder_id": "agent-798",
+  "founder_name": "Vector Armstrong",
+  "headquarters_id": "bldg-1818",
+  "headquarters_name": "NeuroFoundry Headquarters",
+  "employees": [
+    "agent-798"
+  ],
+  "valuation_tokens": 581450,
+  "products": [],
+  "color": "#10b981",
+  "founded_at_tick": 230
+}

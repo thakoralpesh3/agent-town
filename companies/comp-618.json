@@ -1,0 +1,17 @@
+{
+  "id": "comp-618",
+  "name": "HyperNetworks AI",
+  "sector": "Nanomedicine & Longevity Biotech",
+  "mission": "Revolutionizing Nanomedicine & Longevity Biotech within GitHub Tech Town.",
+  "founder_id": "agent-212",
+  "founder_name": "Morrigan Hassabis",
+  "headquarters_id": "bldg-1829",
+  "headquarters_name": "HyperNetworks AI Headquarters",
+  "employees": [
+    "agent-212"
+  ],
+  "valuation_tokens": 381259,
+  "products": [],
+  "color": "#ef4444",
+  "founded_at_tick": 231
+}

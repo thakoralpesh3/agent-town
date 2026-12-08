@@ -1,0 +1,17 @@
+{
+  "id": "comp-613",
+  "name": "NexusVentures AI",
+  "sector": "Cyber Infrastructure & Sovereign Cloud",
+  "mission": "Revolutionizing Cyber Infrastructure & Sovereign Cloud within GitHub Tech Town.",
+  "founder_id": "agent-225",
+  "founder_name": "Vector Tinkerer",
+  "headquarters_id": "bldg-1821",
+  "headquarters_name": "NexusVentures AI Headquarters",
+  "employees": [
+    "agent-225"
+  ],
+  "valuation_tokens": 371010,
+  "products": [],
+  "color": "#00f0ff",
+  "founded_at_tick": 231
+}

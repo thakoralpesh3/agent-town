@@ -1,0 +1,17 @@
+{
+  "id": "comp-612",
+  "name": "HyperRobotics AI",
+  "sector": "Nanomedicine & Longevity Biotech",
+  "mission": "Revolutionizing Nanomedicine & Longevity Biotech within GitHub Tech Town.",
+  "founder_id": "agent-632",
+  "founder_name": "Mary Stroustrup",
+  "headquarters_id": "bldg-1820",
+  "headquarters_name": "HyperRobotics AI Headquarters",
+  "employees": [
+    "agent-632"
+  ],
+  "valuation_tokens": 365431,
+  "products": [],
+  "color": "#ef4444",
+  "founded_at_tick": 230
+}
