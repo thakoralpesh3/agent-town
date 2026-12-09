@@ -1,0 +1,45 @@
+{
+  "id": "bldg-1847",
+  "name": "Marcus's Tokamak Fusion Reactor Station #72 [AetherLogistics]",
+  "type": "Tokamak Fusion Reactor Station",
+  "position": [
+    49.3,
+    10.7,
+    -153.0
+  ],
+  "size": [
+    28.7,
+    21.4,
+    35.0
+  ],
+  "color": "#be123c",
+  "builder_id": "agent-193",
+  "builder_name": "Marcus Armstrong",
+  "district": "Biosphere Reserve & Fusion Grid",
+  "company_id": "comp-093",
+  "company_name": "AetherLogistics",
+  "completion": 1.0,
+  "occupants": [
+    "Marcus Armstrong"
+  ],
+  "purpose": "Constructed by Marcus Armstrong for Tokamak Fusion Reactor Station operations",
+  "floors": 4,
+  "capacity": 30,
+  "departments": [
+    "Magnetic Containment Pod",
+    "Superconducting Grid Dispatch",
+    "Plasma Diagnostics"
+  ],
+  "amenities": [
+    "Toroidal Vacuum Chamber",
+    "Cryo-Containment Ring",
+    "Direct Power Feeder"
+  ],
+  "power_consumption_mw": 2.6,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

@@ -1,0 +1,46 @@
+{
+  "id": "bldg-1846",
+  "name": "Marc's Hypatia Grand University of Sciences #57 [OmniDynamics]",
+  "type": "Hypatia Grand University of Sciences",
+  "position": [
+    178.0,
+    22.8,
+    9.5
+  ],
+  "size": [
+    37.3,
+    45.6,
+    33.2
+  ],
+  "color": "#a855f7",
+  "builder_id": "agent-364",
+  "builder_name": "Marc Hinton",
+  "district": "Quantum Science & University Campus",
+  "company_id": "comp-071",
+  "company_name": "OmniDynamics",
+  "completion": 1.0,
+  "occupants": [
+    "Marc Hinton"
+  ],
+  "purpose": "Constructed by Marc Hinton for Hypatia Grand University of Sciences operations",
+  "floors": 9,
+  "capacity": 50,
+  "departments": [
+    "Theoretical Physics",
+    "Autonomous Logic & AI Guild",
+    "Astrophysics",
+    "Material Nanotech"
+  ],
+  "amenities": [
+    "Grand Tiered Amphitheater",
+    "Ancient Algorithm Archive",
+    "Apprentice Research Studios"
+  ],
+  "power_consumption_mw": 8.3,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

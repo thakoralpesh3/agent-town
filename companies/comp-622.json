@@ -1,0 +1,17 @@
+{
+  "id": "comp-622",
+  "name": "OmniLabs",
+  "sector": "Nanomedicine & Longevity Biotech",
+  "mission": "Revolutionizing Nanomedicine & Longevity Biotech within GitHub Tech Town.",
+  "founder_id": "agent-674",
+  "founder_name": "Greg Dijkstra",
+  "headquarters_id": "bldg-1838",
+  "headquarters_name": "OmniLabs Headquarters",
+  "employees": [
+    "agent-674"
+  ],
+  "valuation_tokens": 493313,
+  "products": [],
+  "color": "#ef4444",
+  "founded_at_tick": 233
+}

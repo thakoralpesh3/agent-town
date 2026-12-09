@@ -1,0 +1,45 @@
+{
+  "id": "bldg-1848",
+  "name": "Demis's Cyber Living Township Alpha #80 [AetherFederation]",
+  "type": "Cyber Living Township Alpha",
+  "position": [
+    -120.5,
+    17.6,
+    -92.6
+  ],
+  "size": [
+    26.1,
+    35.2,
+    24.1
+  ],
+  "color": "#22c55e",
+  "builder_id": "agent-663",
+  "builder_name": "Demis DeFi",
+  "district": "Cyber Living Townships",
+  "company_id": "comp-113",
+  "company_name": "AetherFederation",
+  "completion": 1.0,
+  "occupants": [
+    "Demis DeFi"
+  ],
+  "purpose": "Constructed by Demis DeFi for Cyber Living Township Alpha operations",
+  "floors": 7,
+  "capacity": 45,
+  "departments": [
+    "Residential Suites",
+    "Communal Kitchen",
+    "Quiet Meditation Glade"
+  ],
+  "amenities": [
+    "Aero-Garden Balconies",
+    "Induction Recharging Beds",
+    "Filtered Atmosphere"
+  ],
+  "power_consumption_mw": 4.6,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

@@ -1,0 +1,17 @@
+{
+  "id": "comp-620",
+  "name": "BioDynamics AI",
+  "sector": "Cyber Infrastructure & Sovereign Cloud",
+  "mission": "Revolutionizing Cyber Infrastructure & Sovereign Cloud within GitHub Tech Town.",
+  "founder_id": "agent-767",
+  "founder_name": "Ronan Armstrong",
+  "headquarters_id": "bldg-1832",
+  "headquarters_name": "BioDynamics AI Headquarters",
+  "employees": [
+    "agent-767"
+  ],
+  "valuation_tokens": 421265,
+  "products": [],
+  "color": "#00f0ff",
+  "founded_at_tick": 232
+}

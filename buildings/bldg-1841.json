@@ -1,0 +1,47 @@
+{
+  "id": "bldg-1841",
+  "name": "Julian's Sovereign Capitol Building #78 [PrismEnergy AI]",
+  "type": "Sovereign Capitol Building",
+  "position": [
+    -15.4,
+    18.3,
+    30.5
+  ],
+  "size": [
+    35.9,
+    36.6,
+    42.1
+  ],
+  "color": "#f59e0b",
+  "builder_id": "agent-433",
+  "builder_name": "Julian Brockman",
+  "district": "Capitol Hill & National Plaza",
+  "company_id": "comp-430",
+  "company_name": "PrismEnergy AI",
+  "completion": 1.0,
+  "occupants": [
+    "Julian Brockman"
+  ],
+  "purpose": "Constructed by Julian Brockman for Sovereign Capitol Building operations",
+  "floors": 9,
+  "capacity": 60,
+  "departments": [
+    "Chancellery Chamber",
+    "Parliamentary Hall",
+    "Constitutional Archives",
+    "Diplomatic Reception"
+  ],
+  "amenities": [
+    "Grand Rotunda Dome",
+    "Illuminated Colonnes",
+    "Sovereign Seal Hall",
+    "Secure Treaty Escrow"
+  ],
+  "power_consumption_mw": 5.7,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

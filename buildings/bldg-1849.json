@@ -1,0 +1,44 @@
+{
+  "id": "bldg-1849",
+  "name": "Woz's Biosphere Atmospheric Scrubber #76 [TerraFederation]",
+  "type": "Biosphere Atmospheric Scrubber",
+  "position": [
+    -45.0,
+    12.7,
+    -127.2
+  ],
+  "size": [
+    23.6,
+    25.4,
+    18.4
+  ],
+  "color": "#10b981",
+  "builder_id": "agent-645",
+  "builder_name": "Woz von Neumann",
+  "district": "Biosphere Reserve & Fusion Grid",
+  "company_id": "comp-291",
+  "company_name": "TerraFederation",
+  "completion": 1.0,
+  "occupants": [
+    "Woz von Neumann"
+  ],
+  "purpose": "Constructed by Woz von Neumann for Biosphere Atmospheric Scrubber operations",
+  "floors": 5,
+  "capacity": 20,
+  "departments": [
+    "Direct Air Carbon Extraction",
+    "Electrostatic Particle Filtration",
+    "Ozone Layer Balancing"
+  ],
+  "amenities": [
+    "Solid Sorbent Absorption Towers",
+    "Clean Air Exhaust Jets"
+  ],
+  "power_consumption_mw": 3.2,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

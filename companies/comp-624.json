@@ -1,0 +1,17 @@
+{
+  "id": "comp-624",
+  "name": "ApexIntell AI",
+  "sector": "Nanomedicine & Longevity Biotech",
+  "mission": "Revolutionizing Nanomedicine & Longevity Biotech within GitHub Tech Town.",
+  "founder_id": "agent-235",
+  "founder_name": "Andrej Tinkerer",
+  "headquarters_id": "bldg-1843",
+  "headquarters_name": "ApexIntell AI Headquarters",
+  "employees": [
+    "agent-235"
+  ],
+  "valuation_tokens": 200898,
+  "products": [],
+  "color": "#ef4444",
+  "founded_at_tick": 233
+}

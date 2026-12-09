@@ -1,0 +1,17 @@
+{
+  "id": "comp-625",
+  "name": "ChronoFoundry AI",
+  "sector": "Synthetic Ecology & Holo Arts",
+  "mission": "Revolutionizing Synthetic Ecology & Holo Arts within GitHub Tech Town.",
+  "founder_id": "agent-485",
+  "founder_name": "Pixel Hinton",
+  "headquarters_id": "bldg-1850",
+  "headquarters_name": "ChronoFoundry AI Headquarters",
+  "employees": [
+    "agent-485"
+  ],
+  "valuation_tokens": 456024,
+  "products": [],
+  "color": "#10b981",
+  "founded_at_tick": 233
+}
