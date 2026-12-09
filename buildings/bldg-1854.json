@@ -1,0 +1,45 @@
+{
+  "id": "bldg-1854",
+  "name": "Grace's Grand Astronomical Observatory #89 [SovereignVentures]",
+  "type": "Grand Astronomical Observatory",
+  "position": [
+    169.3,
+    20.9,
+    71.6
+  ],
+  "size": [
+    24.4,
+    41.8,
+    21.8
+  ],
+  "color": "#c084fc",
+  "builder_id": "agent-319",
+  "builder_name": "Grace Circuit",
+  "district": "Quantum Science & University Campus",
+  "company_id": "comp-130",
+  "company_name": "SovereignVentures",
+  "completion": 1.0,
+  "occupants": [
+    "Grace Circuit"
+  ],
+  "purpose": "Constructed by Grace Circuit for Grand Astronomical Observatory operations",
+  "floors": 6,
+  "capacity": 25,
+  "departments": [
+    "Deep Space Spectroscopy",
+    "Gravitational Wave Monitoring",
+    "Exoplanet Atmosphere Lab"
+  ],
+  "amenities": [
+    "Rotating Dome Cupola",
+    "Cryo-Cooled Optical Telescope",
+    "Direct Spaceport Link"
+  ],
+  "power_consumption_mw": 5.1,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

@@ -1,0 +1,45 @@
+{
+  "id": "bldg-1852",
+  "name": "Demis's Supreme Court of Justice #38 [AetherFederation]",
+  "type": "Supreme Court of Justice",
+  "position": [
+    -51.4,
+    18.2,
+    48.5
+  ],
+  "size": [
+    28.8,
+    36.3,
+    33.4
+  ],
+  "color": "#d97706",
+  "builder_id": "agent-663",
+  "builder_name": "Demis DeFi",
+  "district": "Capitol Hill & National Plaza",
+  "company_id": "comp-113",
+  "company_name": "AetherFederation",
+  "completion": 1.0,
+  "occupants": [
+    "Demis DeFi"
+  ],
+  "purpose": "Constructed by Demis DeFi for Supreme Court of Justice operations",
+  "floors": 6,
+  "capacity": 35,
+  "departments": [
+    "High Constitutional Tribunal",
+    "Smart Contract Arbitration Bench",
+    "Appeals Chamber"
+  ],
+  "amenities": [
+    "Formal Verification Prover",
+    "Holographic Evidence Display",
+    "Juror Isolation Chambers"
+  ],
+  "power_consumption_mw": 5.0,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

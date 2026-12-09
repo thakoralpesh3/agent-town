@@ -1,0 +1,17 @@
+{
+  "id": "comp-629",
+  "name": "AetherIntell",
+  "sector": "Cyber Infrastructure & Sovereign Cloud",
+  "mission": "Revolutionizing Cyber Infrastructure & Sovereign Cloud within GitHub Tech Town.",
+  "founder_id": "agent-084",
+  "founder_name": "Darian Archon",
+  "headquarters_id": "bldg-1867",
+  "headquarters_name": "AetherIntell Headquarters",
+  "employees": [
+    "agent-084"
+  ],
+  "valuation_tokens": 252976,
+  "products": [],
+  "color": "#00f0ff",
+  "founded_at_tick": 235
+}
