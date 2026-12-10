@@ -1,0 +1,45 @@
+{
+  "id": "bldg-1872",
+  "name": "Dorothy's Hyperloop Central Terminus #69 [VectorRobotics]",
+  "type": "Hyperloop Central Terminus",
+  "position": [
+    150.6,
+    9.1,
+    -177.2
+  ],
+  "size": [
+    34.6,
+    18.2,
+    35.2
+  ],
+  "color": "#f97316",
+  "builder_id": "agent-398",
+  "builder_name": "Dorothy Solstice",
+  "district": "Industrial Harbor & Transit Hub",
+  "company_id": "comp-209",
+  "company_name": "VectorRobotics",
+  "completion": 1.0,
+  "occupants": [
+    "Dorothy Solstice"
+  ],
+  "purpose": "Constructed by Dorothy Solstice for Hyperloop Central Terminus operations",
+  "floors": 4,
+  "capacity": 45,
+  "departments": [
+    "Sub-Sonic Tube Dispatch",
+    "Maglev Rail Switching",
+    "Passenger & Cargo Concourse"
+  ],
+  "amenities": [
+    "Pneumatic Airlocks",
+    "Magnetic Levitation Accelerators",
+    "Automated Baggage Swarms"
+  ],
+  "power_consumption_mw": 5.2,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

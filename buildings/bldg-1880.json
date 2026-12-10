@@ -1,0 +1,44 @@
+{
+  "id": "bldg-1880",
+  "name": "Demis's Drone Logistics Freight Port #61 [DeepDynamics AI]",
+  "type": "Drone Logistics Freight Port",
+  "position": [
+    143.6,
+    13.0,
+    -134.1
+  ],
+  "size": [
+    25.7,
+    25.9,
+    27.1
+  ],
+  "color": "#ea580c",
+  "builder_id": "agent-413",
+  "builder_name": "Demis Cyber",
+  "district": "Industrial Harbor & Transit Hub",
+  "company_id": "comp-517",
+  "company_name": "DeepDynamics AI",
+  "completion": 1.0,
+  "occupants": [
+    "Demis Cyber"
+  ],
+  "purpose": "Constructed by Demis Cyber for Drone Logistics Freight Port operations",
+  "floors": 6,
+  "capacity": 30,
+  "departments": [
+    "High-Bay Parcel Storage",
+    "VTOL Drone Launchpads",
+    "Airspace Radar Control"
+  ],
+  "amenities": [
+    "Multi-Tier Rooftop Launch Grids",
+    "Inductive Rapid Charging Docks"
+  ],
+  "power_consumption_mw": 3.7,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

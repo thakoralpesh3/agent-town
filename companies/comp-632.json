@@ -1,0 +1,17 @@
+{
+  "id": "comp-632",
+  "name": "BioSynthetics AI",
+  "sector": "Neural AI & LLM Systems",
+  "mission": "Revolutionizing Neural AI & LLM Systems within GitHub Tech Town.",
+  "founder_id": "agent-796",
+  "founder_name": "Callum Hopper",
+  "headquarters_id": "bldg-1877",
+  "headquarters_name": "BioSynthetics AI Headquarters",
+  "employees": [
+    "agent-796"
+  ],
+  "valuation_tokens": 669518,
+  "products": [],
+  "color": "#ec4899",
+  "founded_at_tick": 236
+}

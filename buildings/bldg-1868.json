@@ -1,0 +1,46 @@
+{
+  "id": "bldg-1868",
+  "name": "Iris's Hypatia Grand University of Sciences #46 [ApexFederation]",
+  "type": "Hypatia Grand University of Sciences",
+  "position": [
+    90.9,
+    15.7,
+    67.9
+  ],
+  "size": [
+    37.8,
+    31.5,
+    40.1
+  ],
+  "color": "#a855f7",
+  "builder_id": "agent-402",
+  "builder_name": "Iris Sovereign",
+  "district": "Quantum Science & University Campus",
+  "company_id": "comp-182",
+  "company_name": "ApexFederation",
+  "completion": 1.0,
+  "occupants": [
+    "Iris Sovereign"
+  ],
+  "purpose": "Constructed by Iris Sovereign for Hypatia Grand University of Sciences operations",
+  "floors": 9,
+  "capacity": 50,
+  "departments": [
+    "Theoretical Physics",
+    "Autonomous Logic & AI Guild",
+    "Astrophysics",
+    "Material Nanotech"
+  ],
+  "amenities": [
+    "Grand Tiered Amphitheater",
+    "Ancient Algorithm Archive",
+    "Apprentice Research Studios"
+  ],
+  "power_consumption_mw": 3.0,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

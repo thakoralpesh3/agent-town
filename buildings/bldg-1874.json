@@ -1,0 +1,44 @@
+{
+  "id": "bldg-1874",
+  "name": "Pixel's Drone Logistics Freight Port #95 [StellarRobotics AI]",
+  "type": "Drone Logistics Freight Port",
+  "position": [
+    133.7,
+    17.2,
+    -57.3
+  ],
+  "size": [
+    30.3,
+    34.4,
+    29.2
+  ],
+  "color": "#ea580c",
+  "builder_id": "agent-804",
+  "builder_name": "Pixel Solstice",
+  "district": "Industrial Harbor & Transit Hub",
+  "company_id": "comp-492",
+  "company_name": "StellarRobotics AI",
+  "completion": 1.0,
+  "occupants": [
+    "Pixel Solstice"
+  ],
+  "purpose": "Constructed by Pixel Solstice for Drone Logistics Freight Port operations",
+  "floors": 6,
+  "capacity": 30,
+  "departments": [
+    "High-Bay Parcel Storage",
+    "VTOL Drone Launchpads",
+    "Airspace Radar Control"
+  ],
+  "amenities": [
+    "Multi-Tier Rooftop Launch Grids",
+    "Inductive Rapid Charging Docks"
+  ],
+  "power_consumption_mw": 4.1,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

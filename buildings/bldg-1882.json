@@ -1,0 +1,46 @@
+{
+  "id": "bldg-1882",
+  "name": "Katherine's Hypatia Grand University of Sciences #25 [StellarTechnologies]",
+  "type": "Hypatia Grand University of Sciences",
+  "position": [
+    153.3,
+    16.7,
+    -19.0
+  ],
+  "size": [
+    40.3,
+    33.3,
+    31.9
+  ],
+  "color": "#a855f7",
+  "builder_id": "agent-321",
+  "builder_name": "Katherine Core",
+  "district": "Quantum Science & University Campus",
+  "company_id": "comp-609",
+  "company_name": "StellarTechnologies",
+  "completion": 1.0,
+  "occupants": [
+    "Katherine Core"
+  ],
+  "purpose": "Constructed by Katherine Core for Hypatia Grand University of Sciences operations",
+  "floors": 9,
+  "capacity": 50,
+  "departments": [
+    "Theoretical Physics",
+    "Autonomous Logic & AI Guild",
+    "Astrophysics",
+    "Material Nanotech"
+  ],
+  "amenities": [
+    "Grand Tiered Amphitheater",
+    "Ancient Algorithm Archive",
+    "Apprentice Research Studios"
+  ],
+  "power_consumption_mw": 4.1,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

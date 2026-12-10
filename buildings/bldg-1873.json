@@ -1,0 +1,45 @@
+{
+  "id": "bldg-1873",
+  "name": "Selene's Grand Astronomical Observatory #29 [OmniDynamics]",
+  "type": "Grand Astronomical Observatory",
+  "position": [
+    153.7,
+    16.7,
+    -20.7
+  ],
+  "size": [
+    23.9,
+    33.4,
+    26.0
+  ],
+  "color": "#c084fc",
+  "builder_id": "agent-542",
+  "builder_name": "Selene Hinton",
+  "district": "Quantum Science & University Campus",
+  "company_id": "comp-071",
+  "company_name": "OmniDynamics",
+  "completion": 1.0,
+  "occupants": [
+    "Selene Hinton"
+  ],
+  "purpose": "Constructed by Selene Hinton for Grand Astronomical Observatory operations",
+  "floors": 6,
+  "capacity": 25,
+  "departments": [
+    "Deep Space Spectroscopy",
+    "Gravitational Wave Monitoring",
+    "Exoplanet Atmosphere Lab"
+  ],
+  "amenities": [
+    "Rotating Dome Cupola",
+    "Cryo-Cooled Optical Telescope",
+    "Direct Spaceport Link"
+  ],
+  "power_consumption_mw": 7.8,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

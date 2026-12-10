@@ -1,0 +1,17 @@
+{
+  "id": "comp-634",
+  "name": "PrismSolutions AI",
+  "sector": "Quantum Computing & Cryptography",
+  "mission": "Revolutionizing Quantum Computing & Cryptography within GitHub Tech Town.",
+  "founder_id": "agent-700",
+  "founder_name": "Yoshua Vanguard",
+  "headquarters_id": "bldg-1885",
+  "headquarters_name": "PrismSolutions AI Headquarters",
+  "employees": [
+    "agent-700"
+  ],
+  "valuation_tokens": 377647,
+  "products": [],
+  "color": "#8b5cf6",
+  "founded_at_tick": 237
+}

@@ -1,0 +1,17 @@
+{
+  "id": "comp-633",
+  "name": "CyberSystems AI",
+  "sector": "Autonomous Mobility & Aerospace",
+  "mission": "Revolutionizing Autonomous Mobility & Aerospace within GitHub Tech Town.",
+  "founder_id": "agent-703",
+  "founder_name": "Vint Franklin",
+  "headquarters_id": "bldg-1884",
+  "headquarters_name": "CyberSystems AI Headquarters",
+  "employees": [
+    "agent-703"
+  ],
+  "valuation_tokens": 584986,
+  "products": [],
+  "color": "#f59e0b",
+  "founded_at_tick": 237
+}

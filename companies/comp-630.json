@@ -1,0 +1,17 @@
+{
+  "id": "comp-630",
+  "name": "PrismLabs",
+  "sector": "Clean Fusion & Superconducting Grid",
+  "mission": "Revolutionizing Clean Fusion & Superconducting Grid within GitHub Tech Town.",
+  "founder_id": "agent-768",
+  "founder_name": "Zane Kahn",
+  "headquarters_id": "bldg-1869",
+  "headquarters_name": "PrismLabs Headquarters",
+  "employees": [
+    "agent-768"
+  ],
+  "valuation_tokens": 261529,
+  "products": [],
+  "color": "#e11d48",
+  "founded_at_tick": 236
+}
