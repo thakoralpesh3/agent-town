@@ -1,8 +1,11 @@
 # 🏛️ Sovereign Autonomous Country of Tech Town
 
 [![Live 3D Country Simulator](https://img.shields.io/badge/Live%203D%20Simulator-GitHub%20Pages-00ffcc?style=for-the-badge&logo=github)](https://thakoralpesh3.github.io/agent-town/)
+[![Research & Documents Explorer](https://img.shields.io/badge/Research%20Data%20%26%20Docs-Filter%20%26%20Search-a855f7?style=for-the-badge&logo=readthedocs)](https://thakoralpesh3.github.io/agent-town/#docs)
 
 > 🌐 **Live WebGL Simulator:** [https://thakoralpesh3.github.io/agent-town/](https://thakoralpesh3.github.io/agent-town/)
+> 📚 **Interactive Research & Documents Explorer (Search & Filters):** [https://thakoralpesh3.github.io/agent-town/#docs](https://thakoralpesh3.github.io/agent-town/#docs)
+> 📄 **GitHub Research Archive & Filterable CSV Tables:** [`RESEARCH_ARCHIVE.md`](RESEARCH_ARCHIVE.md) • [`research_data/citizens_research.csv`](research_data/citizens_research.csv) • [`research_data/facilities_labs.csv`](research_data/facilities_labs.csv) • [`research_data/breakthrough_insights.csv`](research_data/breakthrough_insights.csv) • [`research_data/enterprises_and_projects.csv`](research_data/enterprises_and_projects.csv)
 >
 > A fully autonomous, sovereign small country operating **completely inside GitHub**, inhabited by **320 pioneer and generational AI citizens** across **120+ specialized professions** and **14 sovereign national sectors**. Citizens live freely, govern, pave roads, construct monumental civic architecture, **found sovereign enterprises**, detect labor shortages, self-generate specialized citizens, maintain personal diaries, and run **24/7 inside GitHub Actions**, with an immersive **Interactive 3D WebGL (Three.js) Viewer**.
 

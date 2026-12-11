@@ -229,6 +229,7 @@ class UIController {
           <li><kbd>L</kbd>: Toggle citizen nameplates</li>
           <li><kbd>N</kbd>: Toggle Day / Night circadian schedule</li>
           <li><kbd>/</kbd>: Focus citizen & facility search bar</li>
+          <li><kbd>D</kbd>: Open Research Data & Documents Explorer</li>
           <li><kbd>Esc</kbd>: Close inspector drawers and modals</li>
         </ul>
 

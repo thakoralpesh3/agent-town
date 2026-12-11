@@ -40,7 +40,7 @@ class TownEngine:
         return self.state
 
     def _atomic_write(self, filepath: str, content: str):
-        dirname = os.path.dirname(filepath)
+        dirname = os.path.dirname(filepath) or "."
         os.makedirs(dirname, exist_ok=True)
         fd, tmp_path = tempfile.mkstemp(dir=dirname, prefix="town_", suffix=".tmp")
         try:
@@ -58,12 +58,15 @@ class TownEngine:
     def save_state(self):
         if not self.state:
             return
+        from town.research_docs import export_research_documents
         data = self.state.to_dict()
         json_str = json.dumps(data, indent=2)
         self._atomic_write(self.state_file, json_str)
         self._atomic_write(self.docs_data_file, json_str)
-        fallback_file = os.path.join(os.path.dirname(self.docs_data_file), "fallback_data.js")
+        docs_data_dir = os.path.dirname(self.docs_data_file) or "."
+        fallback_file = os.path.join(docs_data_dir, "fallback_data.js")
         self._atomic_write(fallback_file, "window.FALLBACK_TOWN_STATE = " + json.dumps(data) + ";\n")
+        export_research_documents(self.state, self._atomic_write, docs_data_dir=docs_data_dir)
 
     def log_event(self, message: str, event_type: str = "activity"):
         if not self.state:

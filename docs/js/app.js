@@ -17,11 +17,13 @@ class TechTownApp {
     this.agentManager = null;
     this.ui = null;
     this.interaction = null;
+    this.researchDocs = null;
 
     this.isNightMode = false; // Realistic Daylight as primary mode
     this.dirLight = null;
     this.hemiLight = null;
     this.currentState = null;
+    this._needs3DSync = false;
 
     this.init();
   }
@@ -33,6 +35,7 @@ class TechTownApp {
     this.townRenderer = new TownRenderer(this.scene);
     this.agentManager = new AgentManager(this.scene, this.camera, this.nameplateContainer);
     this.ui = new UIController();
+    this.researchDocs = window.researchDocs || (window.researchDocs = new ResearchDocsExplorer());
     this.interaction = new InteractionController(
       this.camera, 
       this.scene, 
@@ -204,6 +207,20 @@ class TechTownApp {
     }
   }
 
+  sync3DState(state = this.currentState) {
+    if (!state) return;
+    this._needs3DSync = false;
+    this.townRenderer.renderRoads(state.roads);
+    this.townRenderer.renderBuildings(state.buildings);
+    this.townRenderer.renderVehicles(state.vehicles);
+    this.agentManager.updateAgents(state.agents);
+
+    // Preserve user manual day/night override across background polls
+    if (this.manualNightOverride) {
+      this.agentManager.setCircadianSchedule(this.isNightMode, state.buildings);
+    }
+  }
+
   applyWorldState(state, isPolling = false) {
     this.currentState = state;
 
@@ -214,17 +231,16 @@ class TechTownApp {
       }
     }
 
-    this.townRenderer.renderRoads(state.roads);
-    this.townRenderer.renderBuildings(state.buildings);
-    this.townRenderer.renderVehicles(state.vehicles);
-    this.agentManager.updateAgents(state.agents);
-
-    // Preserve user manual day/night override across background polls
-    if (this.manualNightOverride) {
-      this.agentManager.setCircadianSchedule(this.isNightMode, state.buildings);
+    this.ui.updateHUD(state);
+    if (this.researchDocs) {
+      this.researchDocs.setState(state);
     }
 
-    this.ui.updateHUD(state);
+    if (this.researchDocs && this.researchDocs.isOpen()) {
+      this._needs3DSync = true;
+    } else {
+      this.sync3DState(state);
+    }
 
     if (!isPolling) {
       console.log(`🏙️ Tech Town State loaded. Population: ${state.agents.length}, Tick: ${state.tick}`);
@@ -239,6 +255,10 @@ class TechTownApp {
 
   _animate() {
     requestAnimationFrame(() => this._animate());
+
+    if (this.researchDocs && this.researchDocs.isOpen()) {
+      return;
+    }
 
     this.controls.update();
     this.interaction.updateKeyboardNavigation();
@@ -255,5 +275,9 @@ class TechTownApp {
 }
 
 window.addEventListener("DOMContentLoaded", () => {
+  if (typeof THREE === "undefined") {
+    console.warn("Three.js unavailable; running in Research Documents mode only.");
+    return;
+  }
   window.app = new TechTownApp();
 });
