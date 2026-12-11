@@ -1,0 +1,17 @@
+{
+  "id": "comp-640",
+  "name": "NexusDynamics AI",
+  "sector": "Autonomous Mobility & Aerospace",
+  "mission": "Revolutionizing Autonomous Mobility & Aerospace within GitHub Tech Town.",
+  "founder_id": "agent-701",
+  "founder_name": "Ryan Core",
+  "headquarters_id": "bldg-1911",
+  "headquarters_name": "NexusDynamics AI Headquarters",
+  "employees": [
+    "agent-701"
+  ],
+  "valuation_tokens": 219205,
+  "products": [],
+  "color": "#f59e0b",
+  "founded_at_tick": 241
+}

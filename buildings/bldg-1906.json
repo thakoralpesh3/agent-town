@@ -1,0 +1,45 @@
+{
+  "id": "bldg-1906",
+  "name": "Guido's National Archives & Git Ledger #68 [SolarFoundry AI]",
+  "type": "National Archives & Git Ledger",
+  "position": [
+    -25.4,
+    15.6,
+    44.5
+  ],
+  "size": [
+    29.3,
+    31.2,
+    29.7
+  ],
+  "color": "#6366f1",
+  "builder_id": "agent-279",
+  "builder_name": "Guido Archon",
+  "district": "Capitol Hill & National Plaza",
+  "company_id": "comp-595",
+  "company_name": "SolarFoundry AI",
+  "completion": 1.0,
+  "occupants": [
+    "Guido Archon"
+  ],
+  "purpose": "Constructed by Guido Archon for National Archives & Git Ledger operations",
+  "floors": 7,
+  "capacity": 30,
+  "departments": [
+    "State Serialization Vault",
+    "Cold Storage Optical Discs",
+    "Genesis Commit Monument"
+  ],
+  "amenities": [
+    "Liquid Nitrogen Immersion",
+    "Electromagnetic Shielding",
+    "Perpetual Ledger Screen"
+  ],
+  "power_consumption_mw": 5.6,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

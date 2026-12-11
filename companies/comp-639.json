@@ -1,0 +1,18 @@
+{
+  "id": "comp-639",
+  "name": "AeroTechnologies AI",
+  "sector": "Quantum Computing & Cryptography",
+  "mission": "Revolutionizing Quantum Computing & Cryptography within GitHub Tech Town.",
+  "founder_id": "agent-677",
+  "founder_name": "Alan Andreessen",
+  "headquarters_id": "bldg-1908",
+  "headquarters_name": "AeroTechnologies AI Headquarters",
+  "employees": [
+    "agent-677",
+    "agent-810"
+  ],
+  "valuation_tokens": 456480,
+  "products": [],
+  "color": "#8b5cf6",
+  "founded_at_tick": 240
+}

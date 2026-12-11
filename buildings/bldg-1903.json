@@ -1,0 +1,45 @@
+{
+  "id": "bldg-1903",
+  "name": "Valeria's The Agora Civic Forum #82 [AetherFederation AI]",
+  "type": "The Agora Civic Forum",
+  "position": [
+    -29.8,
+    8.3,
+    -139.0
+  ],
+  "size": [
+    30.5,
+    16.7,
+    25.5
+  ],
+  "color": "#eab308",
+  "builder_id": "agent-077",
+  "builder_name": "Valeria Finney",
+  "district": "Cyber Living Townships",
+  "company_id": "comp-372",
+  "company_name": "AetherFederation AI",
+  "completion": 1.0,
+  "occupants": [
+    "Valeria Finney"
+  ],
+  "purpose": "Constructed by Valeria Finney for The Agora Civic Forum operations",
+  "floors": 4,
+  "capacity": 50,
+  "departments": [
+    "Town Council Chamber",
+    "Public Archive",
+    "Smart Contract Arbitration"
+  ],
+  "amenities": [
+    "Immutable Hologram Voting Rig",
+    "Grand Assembly Hall",
+    "Open Discussion Terrace"
+  ],
+  "power_consumption_mw": 6.4,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

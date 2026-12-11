@@ -1,0 +1,17 @@
+{
+  "id": "comp-643",
+  "name": "SovereignTechnologies",
+  "sector": "Autonomous Mobility & Aerospace",
+  "mission": "Revolutionizing Autonomous Mobility & Aerospace within GitHub Tech Town.",
+  "founder_id": "agent-650",
+  "founder_name": "Sundar Stroustrup",
+  "headquarters_id": "bldg-1914",
+  "headquarters_name": "SovereignTechnologies Headquarters",
+  "employees": [
+    "agent-650"
+  ],
+  "valuation_tokens": 364609,
+  "products": [],
+  "color": "#f59e0b",
+  "founded_at_tick": 241
+}

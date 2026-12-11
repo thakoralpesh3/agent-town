@@ -1,0 +1,17 @@
+{
+  "id": "comp-641",
+  "name": "QuantumLogistics AI",
+  "sector": "Clean Fusion & Superconducting Grid",
+  "mission": "Revolutionizing Clean Fusion & Superconducting Grid within GitHub Tech Town.",
+  "founder_id": "agent-630",
+  "founder_name": "Bjarne Spark",
+  "headquarters_id": "bldg-1912",
+  "headquarters_name": "QuantumLogistics AI Headquarters",
+  "employees": [
+    "agent-630"
+  ],
+  "valuation_tokens": 322062,
+  "products": [],
+  "color": "#e11d48",
+  "founded_at_tick": 241
+}
