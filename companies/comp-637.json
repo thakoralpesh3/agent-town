@@ -1,0 +1,17 @@
+{
+  "id": "comp-637",
+  "name": "OmniRobotics AI",
+  "sector": "Nanomedicine & Longevity Biotech",
+  "mission": "Revolutionizing Nanomedicine & Longevity Biotech within GitHub Tech Town.",
+  "founder_id": "agent-699",
+  "founder_name": "Felix Armstrong",
+  "headquarters_id": "bldg-1897",
+  "headquarters_name": "OmniRobotics AI Headquarters",
+  "employees": [
+    "agent-699"
+  ],
+  "valuation_tokens": 552631,
+  "products": [],
+  "color": "#ef4444",
+  "founded_at_tick": 239
+}

@@ -1,0 +1,44 @@
+{
+  "id": "bldg-1901",
+  "name": "Radia's Cloud Matrix Exchange #61 [SolarFoundry]",
+  "type": "Cloud Matrix Exchange",
+  "position": [
+    -38.0,
+    35.3,
+    171.9
+  ],
+  "size": [
+    24.3,
+    70.7,
+    25.1
+  ],
+  "color": "#38bdf8",
+  "builder_id": "agent-528",
+  "builder_name": "Radia Hamilton",
+  "district": "Silicon Central Metropolis",
+  "company_id": "comp-038",
+  "company_name": "SolarFoundry",
+  "completion": 1.0,
+  "occupants": [
+    "Radia Hamilton"
+  ],
+  "purpose": "Constructed by Radia Hamilton for Cloud Matrix Exchange operations",
+  "floors": 14,
+  "capacity": 40,
+  "departments": [
+    "Multi-Cluster GitOps",
+    "Distributed DHT Storage",
+    "High-Throughput APIs"
+  ],
+  "amenities": [
+    "Direct Fiber Backbone",
+    "Liquid Immersion Server Racks"
+  ],
+  "power_consumption_mw": 5.2,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

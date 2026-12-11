@@ -1,0 +1,45 @@
+{
+  "id": "bldg-1900",
+  "name": "Kaelen's Hyperloop Central Terminus #67 [HeliosEnergy]",
+  "type": "Hyperloop Central Terminus",
+  "position": [
+    56.2,
+    13.6,
+    -120.3
+  ],
+  "size": [
+    35.2,
+    27.2,
+    31.3
+  ],
+  "color": "#f97316",
+  "builder_id": "agent-258",
+  "builder_name": "Kaelen Vaughan",
+  "district": "Industrial Harbor & Transit Hub",
+  "company_id": "comp-019",
+  "company_name": "HeliosEnergy",
+  "completion": 1.0,
+  "occupants": [
+    "Kaelen Vaughan"
+  ],
+  "purpose": "Constructed by Kaelen Vaughan for Hyperloop Central Terminus operations",
+  "floors": 4,
+  "capacity": 45,
+  "departments": [
+    "Sub-Sonic Tube Dispatch",
+    "Maglev Rail Switching",
+    "Passenger & Cargo Concourse"
+  ],
+  "amenities": [
+    "Pneumatic Airlocks",
+    "Magnetic Levitation Accelerators",
+    "Automated Baggage Swarms"
+  ],
+  "power_consumption_mw": 8.2,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

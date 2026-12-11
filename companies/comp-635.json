@@ -1,0 +1,17 @@
+{
+  "id": "comp-635",
+  "name": "ApexDynamics AI",
+  "sector": "Synthetic Ecology & Holo Arts",
+  "mission": "Revolutionizing Synthetic Ecology & Holo Arts within GitHub Tech Town.",
+  "founder_id": "agent-187",
+  "founder_name": "Yoshua Solstice",
+  "headquarters_id": "bldg-1892",
+  "headquarters_name": "ApexDynamics AI Headquarters",
+  "employees": [
+    "agent-187"
+  ],
+  "valuation_tokens": 331813,
+  "products": [],
+  "color": "#10b981",
+  "founded_at_tick": 238
+}

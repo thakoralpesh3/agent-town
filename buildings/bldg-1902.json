@@ -1,0 +1,44 @@
+{
+  "id": "bldg-1902",
+  "name": "Sol's Cloud Matrix Exchange #11 [HeliosSynthetics AI]",
+  "type": "Cloud Matrix Exchange",
+  "position": [
+    -38.4,
+    24.9,
+    121.3
+  ],
+  "size": [
+    25.8,
+    49.7,
+    26.4
+  ],
+  "color": "#38bdf8",
+  "builder_id": "agent-320",
+  "builder_name": "Sol Strata",
+  "district": "Silicon Central Metropolis",
+  "company_id": "comp-162",
+  "company_name": "HeliosSynthetics AI",
+  "completion": 1.0,
+  "occupants": [
+    "Sol Strata"
+  ],
+  "purpose": "Constructed by Sol Strata for Cloud Matrix Exchange operations",
+  "floors": 14,
+  "capacity": 40,
+  "departments": [
+    "Multi-Cluster GitOps",
+    "Distributed DHT Storage",
+    "High-Throughput APIs"
+  ],
+  "amenities": [
+    "Direct Fiber Backbone",
+    "Liquid Immersion Server Racks"
+  ],
+  "power_consumption_mw": 3.7,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

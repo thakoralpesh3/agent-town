@@ -1,0 +1,17 @@
+{
+  "id": "comp-638",
+  "name": "VectorSynthetics AI",
+  "sector": "Cyber Infrastructure & Sovereign Cloud",
+  "mission": "Revolutionizing Cyber Infrastructure & Sovereign Cloud within GitHub Tech Town.",
+  "founder_id": "agent-365",
+  "founder_name": "Liora Karpathy",
+  "headquarters_id": "bldg-1899",
+  "headquarters_name": "VectorSynthetics AI Headquarters",
+  "employees": [
+    "agent-365"
+  ],
+  "valuation_tokens": 240396,
+  "products": [],
+  "color": "#00f0ff",
+  "founded_at_tick": 239
+}

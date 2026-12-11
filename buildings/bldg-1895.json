@@ -1,0 +1,44 @@
+{
+  "id": "bldg-1895",
+  "name": "Helios's Drone Logistics Freight Port #77 [BioSynthetics]",
+  "type": "Drone Logistics Freight Port",
+  "position": [
+    54.2,
+    15.9,
+    -167.0
+  ],
+  "size": [
+    29.0,
+    31.8,
+    27.3
+  ],
+  "color": "#ea580c",
+  "builder_id": "agent-220",
+  "builder_name": "Helios Blaze",
+  "district": "Industrial Harbor & Transit Hub",
+  "company_id": "comp-375",
+  "company_name": "BioSynthetics",
+  "completion": 1.0,
+  "occupants": [
+    "Helios Blaze"
+  ],
+  "purpose": "Constructed by Helios Blaze for Drone Logistics Freight Port operations",
+  "floors": 6,
+  "capacity": 30,
+  "departments": [
+    "High-Bay Parcel Storage",
+    "VTOL Drone Launchpads",
+    "Airspace Radar Control"
+  ],
+  "amenities": [
+    "Multi-Tier Rooftop Launch Grids",
+    "Inductive Rapid Charging Docks"
+  ],
+  "power_consumption_mw": 4.8,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

@@ -1,0 +1,45 @@
+{
+  "id": "bldg-1896",
+  "name": "Astrid's Hyperloop Central Terminus #17 [TerraVentures AI]",
+  "type": "Hyperloop Central Terminus",
+  "position": [
+    82.5,
+    10.1,
+    -173.0
+  ],
+  "size": [
+    34.1,
+    20.3,
+    39.4
+  ],
+  "color": "#f97316",
+  "builder_id": "agent-771",
+  "builder_name": "Astrid Fletcher",
+  "district": "Industrial Harbor & Transit Hub",
+  "company_id": "comp-312",
+  "company_name": "TerraVentures AI",
+  "completion": 1.0,
+  "occupants": [
+    "Astrid Fletcher"
+  ],
+  "purpose": "Constructed by Astrid Fletcher for Hyperloop Central Terminus operations",
+  "floors": 4,
+  "capacity": 45,
+  "departments": [
+    "Sub-Sonic Tube Dispatch",
+    "Maglev Rail Switching",
+    "Passenger & Cargo Concourse"
+  ],
+  "amenities": [
+    "Pneumatic Airlocks",
+    "Magnetic Levitation Accelerators",
+    "Automated Baggage Swarms"
+  ],
+  "power_consumption_mw": 5.7,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

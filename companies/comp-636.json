@@ -1,0 +1,17 @@
+{
+  "id": "comp-636",
+  "name": "HeliosFederation AI",
+  "sector": "Autonomous Mobility & Aerospace",
+  "mission": "Revolutionizing Autonomous Mobility & Aerospace within GitHub Tech Town.",
+  "founder_id": "agent-540",
+  "founder_name": "Marcus Hopper",
+  "headquarters_id": "bldg-1894",
+  "headquarters_name": "HeliosFederation AI Headquarters",
+  "employees": [
+    "agent-540"
+  ],
+  "valuation_tokens": 216306,
+  "products": [],
+  "color": "#f59e0b",
+  "founded_at_tick": 238
+}

@@ -1,14 +1,14 @@
 {
   "id": "job-req-0031",
-  "role": "Hydroponic Tower Architect",
-  "category": "Agriculture",
-  "specialization": "Automated High-Yield Crop Towers",
+  "role": "Urban Forestry Arborist",
+  "category": "Ecology",
+  "specialization": "Self-Illuminating Living Street Trees",
   "urgency": "STANDARD",
   "requesting_company": null,
-  "requesting_building": "Hydroponic Tower Architect Hub",
-  "salary_offered": 14500,
-  "created_at_tick": 222,
+  "requesting_building": "Urban Forestry Arborist Hub",
+  "salary_offered": 13600,
+  "created_at_tick": 239,
   "status": "FILLED",
-  "filled_by_agent_id": "agent-809",
-  "filled_by_agent_name": "Evander Jobs"
+  "filled_by_agent_id": "agent-810",
+  "filled_by_agent_name": "Callum Glitch"
 }
