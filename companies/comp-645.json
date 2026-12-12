@@ -1,0 +1,17 @@
+{
+  "id": "comp-645",
+  "name": "QuantumEnergy AI",
+  "sector": "Clean Fusion & Superconducting Grid",
+  "mission": "Revolutionizing Clean Fusion & Superconducting Grid within GitHub Tech Town.",
+  "founder_id": "agent-659",
+  "founder_name": "Yoshua Brockman",
+  "headquarters_id": "bldg-1922",
+  "headquarters_name": "QuantumEnergy AI Headquarters",
+  "employees": [
+    "agent-659"
+  ],
+  "valuation_tokens": 637643,
+  "products": [],
+  "color": "#e11d48",
+  "founded_at_tick": 243
+}
