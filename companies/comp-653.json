@@ -1,0 +1,17 @@
+{
+  "id": "comp-653",
+  "name": "OmniSystems AI",
+  "sector": "Synthetic Ecology & Holo Arts",
+  "mission": "Revolutionizing Synthetic Ecology & Holo Arts within GitHub Tech Town.",
+  "founder_id": "agent-697",
+  "founder_name": "Noam Cross",
+  "headquarters_id": "bldg-1946",
+  "headquarters_name": "OmniSystems AI Headquarters",
+  "employees": [
+    "agent-697"
+  ],
+  "valuation_tokens": 379357,
+  "products": [],
+  "color": "#10b981",
+  "founded_at_tick": 246
+}

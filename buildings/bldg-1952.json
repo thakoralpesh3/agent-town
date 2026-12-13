@@ -1,0 +1,45 @@
+{
+  "id": "bldg-1952",
+  "name": "Leander's Grand Astronomical Observatory #83 [AetherLogistics]",
+  "type": "Grand Astronomical Observatory",
+  "position": [
+    139.9,
+    15.3,
+    97.4
+  ],
+  "size": [
+    25.5,
+    30.5,
+    22.7
+  ],
+  "color": "#c084fc",
+  "builder_id": "agent-200",
+  "builder_name": "Leander Core",
+  "district": "Quantum Science & University Campus",
+  "company_id": "comp-093",
+  "company_name": "AetherLogistics",
+  "completion": 1.0,
+  "occupants": [
+    "Leander Core"
+  ],
+  "purpose": "Constructed by Leander Core for Grand Astronomical Observatory operations",
+  "floors": 6,
+  "capacity": 25,
+  "departments": [
+    "Deep Space Spectroscopy",
+    "Gravitational Wave Monitoring",
+    "Exoplanet Atmosphere Lab"
+  ],
+  "amenities": [
+    "Rotating Dome Cupola",
+    "Cryo-Cooled Optical Telescope",
+    "Direct Spaceport Link"
+  ],
+  "power_consumption_mw": 8.2,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

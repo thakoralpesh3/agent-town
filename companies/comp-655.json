@@ -1,0 +1,18 @@
+{
+  "id": "comp-655",
+  "name": "SovereignSolutions",
+  "sector": "Autonomous Mobility & Aerospace",
+  "mission": "Revolutionizing Autonomous Mobility & Aerospace within GitHub Tech Town.",
+  "founder_id": "agent-384",
+  "founder_name": "Satoshi Meridian",
+  "headquarters_id": "bldg-1953",
+  "headquarters_name": "SovereignSolutions Headquarters",
+  "employees": [
+    "agent-384",
+    "agent-811"
+  ],
+  "valuation_tokens": 722544,
+  "products": [],
+  "color": "#f59e0b",
+  "founded_at_tick": 247
+}

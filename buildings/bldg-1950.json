@@ -1,0 +1,45 @@
+{
+  "id": "bldg-1950",
+  "name": "Veda's Hyperloop Central Terminus #23 [BioVentures AI]",
+  "type": "Hyperloop Central Terminus",
+  "position": [
+    148.3,
+    10.6,
+    -66.2
+  ],
+  "size": [
+    35.1,
+    21.2,
+    39.9
+  ],
+  "color": "#f97316",
+  "builder_id": "agent-544",
+  "builder_name": "Veda Vance",
+  "district": "Industrial Harbor & Transit Hub",
+  "company_id": "comp-112",
+  "company_name": "BioVentures AI",
+  "completion": 1.0,
+  "occupants": [
+    "Veda Vance"
+  ],
+  "purpose": "Constructed by Veda Vance for Hyperloop Central Terminus operations",
+  "floors": 4,
+  "capacity": 45,
+  "departments": [
+    "Sub-Sonic Tube Dispatch",
+    "Maglev Rail Switching",
+    "Passenger & Cargo Concourse"
+  ],
+  "amenities": [
+    "Pneumatic Airlocks",
+    "Magnetic Levitation Accelerators",
+    "Automated Baggage Swarms"
+  ],
+  "power_consumption_mw": 8.9,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

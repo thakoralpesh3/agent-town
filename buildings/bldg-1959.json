@@ -1,0 +1,47 @@
+{
+  "id": "bldg-1959",
+  "name": "Cassian's Sovereign Capitol Building #12 [AetherLabs AI]",
+  "type": "Sovereign Capitol Building",
+  "position": [
+    8.6,
+    27.8,
+    -49.0
+  ],
+  "size": [
+    42.5,
+    55.5,
+    35.4
+  ],
+  "color": "#f59e0b",
+  "builder_id": "agent-533",
+  "builder_name": "Cassian Weaver",
+  "district": "Capitol Hill & National Plaza",
+  "company_id": "comp-510",
+  "company_name": "AetherLabs AI",
+  "completion": 1.0,
+  "occupants": [
+    "Cassian Weaver"
+  ],
+  "purpose": "Constructed by Cassian Weaver for Sovereign Capitol Building operations",
+  "floors": 9,
+  "capacity": 60,
+  "departments": [
+    "Chancellery Chamber",
+    "Parliamentary Hall",
+    "Constitutional Archives",
+    "Diplomatic Reception"
+  ],
+  "amenities": [
+    "Grand Rotunda Dome",
+    "Illuminated Colonnes",
+    "Sovereign Seal Hall",
+    "Secure Treaty Escrow"
+  ],
+  "power_consumption_mw": 5.3,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}
