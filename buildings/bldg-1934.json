@@ -1,0 +1,44 @@
+{
+  "id": "bldg-1934",
+  "name": "Roxas's Drone Logistics Freight Port #93 [CyberDynamics AI]",
+  "type": "Drone Logistics Freight Port",
+  "position": [
+    129.4,
+    18.1,
+    -84.0
+  ],
+  "size": [
+    30.9,
+    36.2,
+    27.8
+  ],
+  "color": "#ea580c",
+  "builder_id": "agent-141",
+  "builder_name": "Roxas Aurelius",
+  "district": "Industrial Harbor & Transit Hub",
+  "company_id": "comp-094",
+  "company_name": "CyberDynamics AI",
+  "completion": 1.0,
+  "occupants": [
+    "Roxas Aurelius"
+  ],
+  "purpose": "Constructed by Roxas Aurelius for Drone Logistics Freight Port operations",
+  "floors": 6,
+  "capacity": 30,
+  "departments": [
+    "High-Bay Parcel Storage",
+    "VTOL Drone Launchpads",
+    "Airspace Radar Control"
+  ],
+  "amenities": [
+    "Multi-Tier Rooftop Launch Grids",
+    "Inductive Rapid Charging Docks"
+  ],
+  "power_consumption_mw": 2.9,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

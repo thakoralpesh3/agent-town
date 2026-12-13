@@ -1,0 +1,17 @@
+{
+  "id": "comp-651",
+  "name": "NeuroLabs AI",
+  "sector": "Cyber Infrastructure & Sovereign Cloud",
+  "mission": "Revolutionizing Cyber Infrastructure & Sovereign Cloud within GitHub Tech Town.",
+  "founder_id": "agent-624",
+  "founder_name": "Dennis Brockman",
+  "headquarters_id": "bldg-1940",
+  "headquarters_name": "NeuroLabs AI Headquarters",
+  "employees": [
+    "agent-624"
+  ],
+  "valuation_tokens": 150441,
+  "products": [],
+  "color": "#00f0ff",
+  "founded_at_tick": 245
+}

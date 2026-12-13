@@ -1,0 +1,45 @@
+{
+  "id": "bldg-1923",
+  "name": "Woz's Tokamak Fusion Reactor Station #28 [DeepSolutions]",
+  "type": "Tokamak Fusion Reactor Station",
+  "position": [
+    -26.5,
+    12.4,
+    -120.1
+  ],
+  "size": [
+    34.0,
+    24.8,
+    36.0
+  ],
+  "color": "#be123c",
+  "builder_id": "agent-602",
+  "builder_name": "Woz LeCun",
+  "district": "Biosphere Reserve & Fusion Grid",
+  "company_id": "comp-104",
+  "company_name": "DeepSolutions",
+  "completion": 1.0,
+  "occupants": [
+    "Woz LeCun"
+  ],
+  "purpose": "Constructed by Woz LeCun for Tokamak Fusion Reactor Station operations",
+  "floors": 4,
+  "capacity": 30,
+  "departments": [
+    "Magnetic Containment Pod",
+    "Superconducting Grid Dispatch",
+    "Plasma Diagnostics"
+  ],
+  "amenities": [
+    "Toroidal Vacuum Chamber",
+    "Cryo-Containment Ring",
+    "Direct Power Feeder"
+  ],
+  "power_consumption_mw": 4.7,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

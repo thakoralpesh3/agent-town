@@ -1,6 +1,6 @@
 # 📚 Sovereign Tech Town — Research Data & Document Archive
 
-> **Snapshot Tick:** `243` | **Updated:** `2026-12-12T09:25:28.825252+00:00` | **Citizens:** `810` | **Labs & Facilities:** `1922` | **Enterprises:** `645`
+> **Snapshot Tick:** `245` | **Updated:** `2026-12-13T01:30:55.470093+00:00` | **Citizens:** `810` | **Labs & Facilities:** `1940` | **Enterprises:** `651`
 
 ### 🌐 Interactive Search, Facet Filters & 3D Locator
 - **Open Interactive Web Documents Explorer:** [https://thakoralpesh3.github.io/agent-town/#docs](https://thakoralpesh3.github.io/agent-town/#docs) *(full-text search, sector/district/work-mode filters, full diary/code reader, CSV/MD export, and 3D camera locator)*
@@ -11,9 +11,9 @@ GitHub renders every CSV below with a built-in **Filter rows...** search bar dir
 | Dataset Document | Records | What It Contains |
 | :--- | :---: | :--- |
 | [`research_data/citizens_research.csv`](research_data/citizens_research.csv) | 810 | All citizens, research roles, specializations, skills, tools, labs, dreams & diary links |
-| [`research_data/facilities_labs.csv`](research_data/facilities_labs.csv) | 1922 | All research labs, observatories, hospitals, universities, active projects & blueprints |
+| [`research_data/facilities_labs.csv`](research_data/facilities_labs.csv) | 1940 | All research labs, observatories, hospitals, universities, active projects & blueprints |
 | [`research_data/breakthrough_insights.csv`](research_data/breakthrough_insights.csv) | 809 | Subconscious dream breakthroughs, moods, scenes & research insights |
-| [`research_data/enterprises_and_projects.csv`](research_data/enterprises_and_projects.csv) | 683 | Sovereign enterprises, autonomous `.py` code modules & job requisitions |
+| [`research_data/enterprises_and_projects.csv`](research_data/enterprises_and_projects.csv) | 689 | Sovereign enterprises, autonomous `.py` code modules & job requisitions |
 
 ---
 
@@ -36,12 +36,12 @@ GitHub renders every CSV below with a built-in **Filter rows...** search bar dir
 | Ecology | 48 | 10 | 47 | 0 |
 | Treasury | 44 | 0 | 44 | 0 |
 | Autonomous Mobility & Aerospace | 0 | 0 | 0 | 79 |
-| Clean Fusion & Superconducting Grid | 0 | 0 | 0 | 83 |
-| Cyber Infrastructure & Sovereign Cloud | 0 | 0 | 0 | 71 |
-| Nanomedicine & Longevity Biotech | 0 | 0 | 0 | 99 |
-| Neural AI & LLM Systems | 0 | 0 | 0 | 73 |
+| Clean Fusion & Superconducting Grid | 0 | 0 | 0 | 84 |
+| Cyber Infrastructure & Sovereign Cloud | 0 | 0 | 0 | 72 |
+| Nanomedicine & Longevity Biotech | 0 | 0 | 0 | 101 |
+| Neural AI & LLM Systems | 0 | 0 | 0 | 74 |
 | Quantum Computing & Cryptography | 0 | 0 | 0 | 80 |
-| Sovereign Treasury & Smart Contract Law | 0 | 0 | 0 | 79 |
+| Sovereign Treasury & Smart Contract Law | 0 | 0 | 0 | 80 |
 | Synthetic Ecology & Holo Arts | 0 | 0 | 0 | 81 |
 
 ---
@@ -50,18 +50,18 @@ GitHub renders every CSV below with a built-in **Filter rows...** search bar dir
 
 | Module File | Author | Role | Company | Primary Skill | Purpose | Tick |
 | :--- | :--- | :--- | :--- | :--- | :--- | :---: |
-| [`agent_orchestrator.py`](projects/agent_orchestrator.py) | Valeria Finney | Senior Desalination & Water Resource Engin... | AetherFederation AI | Closed-Loop Hydroponics | Distributed consensus protocol for autonomous building permits | 243 |
-| [`decentralized_storage.py`](projects/decentralized_storage.py) | Hippocrates Cyber | Master Surgeon General & Chief Medical Off... | NeuroMatrix | Synaptic Longevity Regeneration | Content-addressable state store for agent journals and blueprints | 240 |
-| [`holo_matrix_renderer.py`](projects/holo_matrix_renderer.py) | Jensen Tinkerer | Senior Micro-Mobility Grid Custodian (Leve... | QuantumNetworks | Autonomous Fleet Guidance | 3D volumetric holographic projection shader for town squares | 243 |
+| [`agent_orchestrator.py`](projects/agent_orchestrator.py) | Katherine Fletcher | Senior National Monument Sculptor-Architec... | NexusSynthetics | Subterranean Seismic Dampening | Distributed consensus protocol for autonomous building permits | 244 |
+| [`decentralized_storage.py`](projects/decentralized_storage.py) | Steve Prism | Senior Maglev Rail Precision Mechanist (Le... | NexusRobotics AI | Hyperloop Vacuum Propulsion | Content-addressable state store for agent journals and blueprints | 245 |
+| [`holo_matrix_renderer.py`](projects/holo_matrix_renderer.py) | Cassian Dahl | Senior Tokamak Plasma Containment Physicis... | HyperMatrix | Additive Laser Metal Printing | 3D volumetric holographic projection shader for town squares | 245 |
 | [`neural_router.py`](projects/neural_router.py) | Maeve Shadow | Junior Communal Township Steward (Level 3) | ChronoSolutions | Hyperloop Vacuum Propulsion | Dynamic low-latency packet routing across all town tech towers | 243 |
-| [`quantum_hasher.py`](projects/quantum_hasher.py) | Bjarne Mason | Junior Urban Bee & Pollinator Mechanist (L... | BioTechnologies | Closed-Loop Hydroponics | Zero-knowledge cryptographic audit system for git commits | 239 |
-| [`solar_optimizer.py`](projects/solar_optimizer.py) | Orion Armstrong | Junior Culinary Artisan & Quantum Barista ... | NexusMatrix | Wildlife Eco-Corridor Transit | Fusion and solar array energy distributor balancing residential load | 242 |
+| [`quantum_hasher.py`](projects/quantum_hasher.py) | Bob Murati | Senior Automated Soil Nutrient Analyst (Le... | AeroVentures AI | Rapid Modular Prefabrication | Zero-knowledge cryptographic audit system for git commits | 245 |
+| [`solar_optimizer.py`](projects/solar_optimizer.py) | Iris Cerf | Junior Legislative Policy Drafter (Level 3) | AeroMatrix AI | Diplomatic Treaty Negotiation | Fusion and solar array energy distributor balancing residential load | 245 |
 | [`traffic_mesh.py`](projects/traffic_mesh.py) | Helios Turing | Senior National Traffic Flow Director (Lev... | PrismTechnologies AI | Kernel Concurrency & eBPF | Autonomous vehicle grid coordinator with collision avoidance algorithms | 243 |
-| [`urban_botanist.py`](projects/urban_botanist.py) | Woz Mason | Junior National Disaster Relief Director (... | SolarFusion Grid | Laser Metrology Inspection | Bio-luminescent flora photosynthesis cycle controller | 242 |
+| [`urban_botanist.py`](projects/urban_botanist.py) | Sam Buterin | Senior National Housing Commissioner (Leve... | PrismDynamics AI | Molecular Protein Fermentation | Bio-luminescent flora photosynthesis cycle controller | 245 |
 
 ---
 
-## 🏛️ Key Research Labs & Active Project Facilities (Top 50 of 1130 Research / 1922 Total)
+## 🏛️ Key Research Labs & Active Project Facilities (Top 50 of 1146 Research / 1940 Total)
 
 | Facility | Type | District | Floors | Active Projects | Security | Blueprint |
 | :--- | :--- | :--- | :---: | :--- | :--- | :--- |
@@ -139,8 +139,8 @@ GitHub renders every CSV below with a built-in **Filter rows...** search bar dir
 | Bjarne Stroustrup (Lv.15) | Low-Latency Partition-Tolerant State | AI & Systems | Compiling the Zero-Entropy Quantum Core | Implement lock-free atomic ring buffers for inter-district pub/sub message queues. | [`md`](diaries/agent-021_bjarne_stroustrup.md) |
 | Edsger Dijkstra (Lv.15) | Unified Field Theories & Quantum ... | Education | The Library of Infinite Knowledge | Inaugurate a master-apprentice hackathon where senior citizens teach generational newco... | [`md`](diaries/agent-026_edsger_dijkstra.md) |
 | Orville Wright (Lv.14) | Automated 15-Minute Package Delivery | Transportation | The Neon Arterial Skyway | Implement predictive slipstream clustering for autonomous vehicle traffic grids. | [`md`](diaries/agent-033_orville_wright.md) |
-| Alan Turing (Lv.14) | Sovereign Autonomous Agent Cognition | AI & Systems | The Infinite Neural Hologram | Couple sparse attention matrices with dynamic cache pruning to halve inference latency. | [`md`](diaries/agent-002_alan_turing.md) |
 | Richard Feynman (Lv.14) | Topological Fault-Tolerant Quantu... | AI & Systems | Compiling the Zero-Entropy Quantum Core | Implement lock-free atomic ring buffers for inter-district pub/sub message queues. | [`md`](diaries/agent-030_richard_feynman.md) |
+| Alan Turing (Lv.14) | Sovereign Autonomous Agent Cognition | AI & Systems | The Infinite Neural Hologram | Couple sparse attention matrices with dynamic cache pruning to halve inference latency. | [`md`](diaries/agent-002_alan_turing.md) |
 | Donald Knuth (Lv.14) | Cultural Heritage & Sovereign Chr... | Education | The Library of Infinite Knowledge | Inaugurate a master-apprentice hackathon where senior citizens teach generational newco... | [`md`](diaries/agent-014_donald_knuth.md) |
 | Vint Cerf (Lv.14) | Global Repository Alliances & Tre... | Governance | The Great Treaty of Celestial Reposit... | Establish automated cryptographic arbitration treaties between sovereign enterprises. | [`md`](diaries/agent-034_vint_cerf.md) |
 | Linus Torvalds (Lv.14) | Real-Time Deterministic OS Subsys... | AI & Systems | The Infinite Neural Hologram | Couple sparse attention matrices with dynamic cache pruning to halve inference latency. | [`md`](diaries/agent-003_linus_torvalds.md) |
@@ -178,8 +178,8 @@ GitHub renders every CSV below with a built-in **Filter rows...** search bar dir
 | Grace Hopper (Lv.15) | Master WebAssembly Runtime Specialist | AI & Systems | `PC_TYPING` | Grace's Hypatia Grand University ... | Transformer Architecture Alignment, Real-Time Ray-Tr... | [`md`](diaries/agent-004_grace_hopper.md) |
 | Bjarne Stroustrup (Lv.15) | Master Distributed Consensus Engineer | AI & Systems | `PC_TYPING` | Bjarne's The Agora Civic Forum #9... | Distributed Paxos Consensus, Quantum Circuit Optimiz... | [`md`](diaries/agent-021_bjarne_stroustrup.md) |
 | Edsger Dijkstra (Lv.15) | Master Theoretical Physics Chair | Education | `PC_TYPING` | Edsger's Tower of Turing (City Ma... | Theoretical Quantum Physics, Git Sovereign History C... | [`md`](diaries/agent-026_edsger_dijkstra.md) |
+| Richard Feynman (Lv.14) | Master Quantum Systems Engineer | AI & Systems | `PC_TYPING` | Richard's Hypatia Grand Universit... | WebAssembly SIMD Engines, Megascale Tensor Clusterin... | [`md`](diaries/agent-030_richard_feynman.md) |
 | Alan Turing (Lv.14) | Master Chief AI Systems Architect | AI & Systems | `PAPER_WRITING` | Alan's Quantum Logic Foundry #82 ... | Transformer Architecture Alignment, Quantum Circuit ... | [`md`](diaries/agent-002_alan_turing.md) |
-| Richard Feynman (Lv.14) | Master Quantum Systems Engineer | AI & Systems | `PC_TYPING` | NexusRobotics AI Headquarters | WebAssembly SIMD Engines, Megascale Tensor Clusterin... | [`md`](diaries/agent-030_richard_feynman.md) |
 | Linus Torvalds (Lv.14) | Master Kernel Micro-Architect | AI & Systems | `PAPER_WRITING` | BioGenetics Headquarters | Distributed Paxos Consensus, Kernel Concurrency & eB... | [`md`](diaries/agent-003_linus_torvalds.md) |
 | Hippocrates Cyber (Lv.13) | Master Surgeon General & Chief Medi... | Healthcare | `RESEARCHING` | Hippocrates's Cyber Living Townsh... | Synaptic Longevity Regeneration, Endovascular Roboti... | [`md`](diaries/agent-010_hippocrates_cyber.md) |
 | Demis Hassabis (Lv.13) | Master Transformer Alignment Scientist | AI & Systems | `PC_TYPING` | Demis's National Hospital & Nanom... | Distributed Paxos Consensus, Kernel Concurrency & eB... | [`md`](diaries/agent-008_demis_hassabis.md) |
@@ -202,8 +202,8 @@ GitHub renders every CSV below with a built-in **Filter rows...** search bar dir
 | Darian Nakamoto (Lv.7) | Senior University Chancellor & Dean | Education | `MEETING` | Darian's National Hospital & Nano... | Deep Space Astrophysics, Advanced Multi-Agent Pedago... | [`md`](diaries/agent-204_darian_nakamoto.md) |
 | Seraph Weaver (Lv.7) | Senior Direct Air Carbon Extraction... | Energy | `RESEARCHING` | Seraph's Tokamak Fusion Reactor S... | Supercritical Geothermal Taps, Tokamak Magnetic Plas... | [`md`](diaries/agent-183_seraph_weaver.md) |
 | Nova Chomsky (Lv.7) | Senior Autonomous Fleet Director | Transportation | `MEETING` | Nova's National Central Bank & Tr... | Drone Freight Routing, Micro-Mobility Swarm Balancin... | [`md`](diaries/agent-310_nova_chomsky.md) |
-| Freya Huang (Lv.7) | Senior Cognitive Psychology Researcher | Education | `PC_TYPING` | Freya's National Hospital & Nanom... | Deep Space Astrophysics, Epistemic Logic Formalizati... | [`md`](diaries/agent-211_freya_huang.md) |
 | Axel Odersky (Lv.7) | Senior Transformer Alignment Scientist | AI & Systems | `PC_TYPING` | TerraEnergy Headquarters | Real-Time Ray-Tracing Shaders, Distributed Paxos Con... | [`md`](diaries/agent-037_axel_odersky.md) |
+| Freya Huang (Lv.7) | Senior Cognitive Psychology Researcher | Education | `PC_TYPING` | Freya's National Hospital & Nanom... | Deep Space Astrophysics, Epistemic Logic Formalizati... | [`md`](diaries/agent-211_freya_huang.md) |
 | Corin Solstice (Lv.7) | Senior Neural Biologist | Healthcare | `RESEARCHING` | ApexRobotics AI Headquarters | Synaptic Longevity Regeneration, Cryo-Stasis Preserv... | [`md`](diaries/agent-294_corin_solstice.md) |
 | Linus Odersky (Lv.6) | Senior Airspace Perimeter Sentinel | Security | `PC_TYPING` | Linus's Quantum Logic Foundry #29... | Emergency Rapid Mobilization, State Firewall Operati... | [`md`](diaries/agent-156_linus_odersky.md) |
 | Marc Mason (Lv.6) | Senior Circular Economy Materials R... | Manufacturing | `PC_TYPING` | SolarGenetics Headquarters | Laser Metrology Inspection, Rare Earth Plasma Smelti... | [`md`](diaries/agent-105_marc_mason.md) |

@@ -1,0 +1,44 @@
+{
+  "id": "bldg-1924",
+  "name": "Sundar's Quantum Logic Foundry #26 [TerraVentures]",
+  "type": "Quantum Logic Foundry",
+  "position": [
+    117.3,
+    12.9,
+    36.6
+  ],
+  "size": [
+    23.8,
+    25.8,
+    24.4
+  ],
+  "color": "#8b5cf6",
+  "builder_id": "agent-741",
+  "builder_name": "Sundar Core",
+  "district": "Quantum Science & University Campus",
+  "company_id": "comp-254",
+  "company_name": "TerraVentures",
+  "completion": 1.0,
+  "occupants": [
+    "Sundar Core"
+  ],
+  "purpose": "Constructed by Sundar Core for Quantum Logic Foundry operations",
+  "floors": 6,
+  "capacity": 30,
+  "departments": [
+    "Topological Qubit Design",
+    "Lattice Cryptography",
+    "Quantum Error Correction"
+  ],
+  "amenities": [
+    "Milli-Kelvin Dilution Refrigerators",
+    "Superconducting Shielded Vault"
+  ],
+  "power_consumption_mw": 5.5,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

@@ -1,0 +1,46 @@
+{
+  "id": "bldg-1932",
+  "name": "Richard's Hypatia Grand University of Sciences #91 [NexusRobotics AI]",
+  "type": "Hypatia Grand University of Sciences",
+  "position": [
+    158.1,
+    22.1,
+    101.6
+  ],
+  "size": [
+    30.7,
+    44.3,
+    37.4
+  ],
+  "color": "#a855f7",
+  "builder_id": "agent-030",
+  "builder_name": "Richard Feynman",
+  "district": "Quantum Science & University Campus",
+  "company_id": "comp-544",
+  "company_name": "NexusRobotics AI",
+  "completion": 1.0,
+  "occupants": [
+    "Richard Feynman"
+  ],
+  "purpose": "Constructed by Richard Feynman for Hypatia Grand University of Sciences operations",
+  "floors": 9,
+  "capacity": 50,
+  "departments": [
+    "Theoretical Physics",
+    "Autonomous Logic & AI Guild",
+    "Astrophysics",
+    "Material Nanotech"
+  ],
+  "amenities": [
+    "Grand Tiered Amphitheater",
+    "Ancient Algorithm Archive",
+    "Apprentice Research Studios"
+  ],
+  "power_consumption_mw": 8.5,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

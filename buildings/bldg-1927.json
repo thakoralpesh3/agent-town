@@ -1,0 +1,45 @@
+{
+  "id": "bldg-1927",
+  "name": "Vector's Cyber Living Township Alpha #18 [DeepEnergy]",
+  "type": "Cyber Living Township Alpha",
+  "position": [
+    -131.6,
+    17.8,
+    -157.6
+  ],
+  "size": [
+    24.2,
+    35.7,
+    26.7
+  ],
+  "color": "#22c55e",
+  "builder_id": "agent-691",
+  "builder_name": "Vector Beacon",
+  "district": "Cyber Living Townships",
+  "company_id": "comp-489",
+  "company_name": "DeepEnergy",
+  "completion": 1.0,
+  "occupants": [
+    "Vector Beacon"
+  ],
+  "purpose": "Constructed by Vector Beacon for Cyber Living Township Alpha operations",
+  "floors": 7,
+  "capacity": 45,
+  "departments": [
+    "Residential Suites",
+    "Communal Kitchen",
+    "Quiet Meditation Glade"
+  ],
+  "amenities": [
+    "Aero-Garden Balconies",
+    "Induction Recharging Beds",
+    "Filtered Atmosphere"
+  ],
+  "power_consumption_mw": 3.7,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

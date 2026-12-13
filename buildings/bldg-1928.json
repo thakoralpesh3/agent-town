@@ -1,0 +1,46 @@
+{
+  "id": "bldg-1928",
+  "name": "Woz's National Hospital & Nanomedical Citadel #64 [NeuroEnergy AI]",
+  "type": "National Hospital & Nanomedical Citadel",
+  "position": [
+    -155.3,
+    25.6,
+    89.4
+  ],
+  "size": [
+    30.9,
+    51.2,
+    30.1
+  ],
+  "color": "#ef4444",
+  "builder_id": "agent-531",
+  "builder_name": "Woz Core",
+  "district": "Health Citadel & Medical Complex",
+  "company_id": "comp-548",
+  "company_name": "NeuroEnergy AI",
+  "completion": 1.0,
+  "occupants": [
+    "Woz Core"
+  ],
+  "purpose": "Constructed by Woz Core for National Hospital & Nanomedical Citadel operations",
+  "floors": 10,
+  "capacity": 55,
+  "departments": [
+    "Emergency Trauma & Triage",
+    "Nanotech Robotic Surgery",
+    "Cellular Regeneration",
+    "Epidemic Control"
+  ],
+  "amenities": [
+    "Rooftop VTOL Helipads",
+    "Cryogenic Stasis Chambers",
+    "Sterile Nanotech Cleanrooms"
+  ],
+  "power_consumption_mw": 7.5,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

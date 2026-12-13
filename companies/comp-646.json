@@ -1,0 +1,17 @@
+{
+  "id": "comp-646",
+  "name": "OmniRobotics AI",
+  "sector": "Neural AI & LLM Systems",
+  "mission": "Revolutionizing Neural AI & LLM Systems within GitHub Tech Town.",
+  "founder_id": "agent-608",
+  "founder_name": "Steve Mercer",
+  "headquarters_id": "bldg-1925",
+  "headquarters_name": "OmniRobotics AI Headquarters",
+  "employees": [
+    "agent-608"
+  ],
+  "valuation_tokens": 480432,
+  "products": [],
+  "color": "#ec4899",
+  "founded_at_tick": 244
+}

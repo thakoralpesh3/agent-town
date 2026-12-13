@@ -1,0 +1,17 @@
+{
+  "id": "comp-649",
+  "name": "AeroFoundry AI",
+  "sector": "Nanomedicine & Longevity Biotech",
+  "mission": "Revolutionizing Nanomedicine & Longevity Biotech within GitHub Tech Town.",
+  "founder_id": "agent-168",
+  "founder_name": "Hal Hopper",
+  "headquarters_id": "bldg-1933",
+  "headquarters_name": "AeroFoundry AI Headquarters",
+  "employees": [
+    "agent-168"
+  ],
+  "valuation_tokens": 497276,
+  "products": [],
+  "color": "#ef4444",
+  "founded_at_tick": 245
+}
