@@ -20,7 +20,7 @@ def commit_town_activity(events: List[Dict[str, Any]], tick: int, push: bool = F
     # Stage files
     paths_to_stage = [
         "state", "docs/data", "buildings", "projects", "diaries",
-        "companies", "commands", "jobs", "research_data", "RESEARCH_ARCHIVE.md",
+        "companies", "commands", "jobs", "research_data", "research_docs", "RESEARCH_ARCHIVE.md",
     ]
     for path in paths_to_stage:
         if os.path.exists(path):

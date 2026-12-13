@@ -1,13 +1,15 @@
 """
 Research & Document Archive Exporter for GitHub Autonomous Tech Town.
-Generates structured, filterable GitHub documents (RESEARCH_ARCHIVE.md, research_data/*.csv)
-and the lightweight web manifest (docs/data/research_manifest.json/.js) on each state save.
+Generates filterwise Markdown documents (research_docs/*, RESEARCH_ARCHIVE.md),
+GitHub-filterable CSV datasets (research_data/*.csv), and the web manifest
+(docs/data/research_manifest.json/.js) on each state save.
 """
 import csv
 import io
 import json
 import os
 import re
+from collections import defaultdict
 from typing import Any, Callable, Dict, List
 
 
@@ -20,6 +22,11 @@ RESEARCH_KEYWORDS = (
     "academy", "university", "medical", "nano", "fusion", "diagnostic",
     "biotech", "genomic", "astronomy", "physics", "cryptograph",
 )
+
+
+def _slug(value: str) -> str:
+    s = re.sub(r"[^a-z0-9]+", "_", (value or "general").lower()).strip("_")
+    return s or "general"
 
 
 def _diary_path(agent: Any) -> str:
@@ -138,30 +145,303 @@ def _build_sector_summary(state: Any) -> List[Dict[str, Any]]:
     return rows
 
 
+def _format_agent_table_md(agents: List[Any], link_prefix: str = "../../") -> List[str]:
+    """Formats complete agent research rows as Markdown table without truncation."""
+    lines = [
+        "| ID | Citizen | Career Title | Mode | Research | Specialization | Workplace | Company | Skills | Breakthrough Insight | Diary |",
+        "| :--- | :--- | :--- | :--- | :---: | :--- | :--- | :--- | :--- | :--- | :---: |",
+    ]
+    for a in sorted(agents, key=lambda x: (-x.level, -x.experience, x.id)):
+        dr = getattr(a, "current_dream", None) or {}
+        dpath = f"{link_prefix}{_diary_path(a)}"
+        res_flag = "🔬" if _is_research_agent(a) else "—"
+        lines.append(
+            f"| `{a.id}` | **{_md_cell(a.name, 32)}** (Lv.{a.level}) | {_md_cell(a.career_title or a.role, 42)} | "
+            f"`{a.work_mode}` | {res_flag} | {_md_cell(a.specialization, 42)} | "
+            f"{_md_cell(a.workplace_name, 38)} | {_md_cell(a.company_name, 30)} | "
+            f"{_md_cell(', '.join(a.skills[:4]), 60)} | {_md_cell(dr.get('subconscious_insight', ''), 95)} | [md]({dpath}) |"
+        )
+    return lines
+
+
+def _write_filterwise_markdown_docs(
+    state: Any,
+    modules: List[Dict[str, Any]],
+    sector_rows: List[Dict[str, Any]],
+    write_fn: Callable[[str, str], None],
+) -> Dict[str, Any]:
+    """Generates complete, zero-truncation filterwise Markdown documents inside research_docs/."""
+    agents = state.agents
+    buildings = state.buildings
+    companies = state.companies
+
+    # 1. Group agents by Sector, Work Mode, and District
+    by_sector: Dict[str, List[Any]] = defaultdict(list)
+    by_mode: Dict[str, List[Any]] = defaultdict(list)
+    for a in agents:
+        by_sector[a.category or "General"].append(a)
+        by_mode[a.work_mode or "PC_TYPING"].append(a)
+
+    bldg_district_by_id = {b.id: (b.district or "Town Core") for b in buildings}
+    bldg_district_by_name = {b.name: (b.district or "Town Core") for b in buildings}
+
+    agents_by_district: Dict[str, List[Any]] = defaultdict(list)
+    for a in agents:
+        dist = bldg_district_by_id.get(a.workplace_id) or bldg_district_by_name.get(a.workplace_name) or "Town Core"
+        agents_by_district[dist].append(a)
+
+    bldgs_by_district: Dict[str, List[Any]] = defaultdict(list)
+    for b in buildings:
+        bldgs_by_district[b.district or "Town Core"].append(b)
+
+    # Generate Sector documents (ALL 810 agents partitioned cleanly)
+    sector_links = []
+    for sector_name in sorted(by_sector.keys()):
+        sec_agents = by_sector[sector_name]
+        slug = _slug(sector_name)
+        rel_path = f"research_docs/by_sector/{slug}.md"
+        res_cnt = sum(1 for a in sec_agents if _is_research_agent(a))
+        ins_cnt = sum(1 for a in sec_agents if (a.current_dream or {}).get("subconscious_insight"))
+        lines = [
+            f"# 🔬 Sector Research Document: {sector_name}",
+            "",
+            f"> **Back to:** [Filterwise Index](../README.md) • [Master Archive](../../RESEARCH_ARCHIVE.md) • [Interactive Web Explorer]({WEB_DOCS_URL})",
+            f"> **Tick:** `{state.tick}` | **Total Agents:** `{len(sec_agents)}` | **Active Researchers:** `{res_cnt}` | **Breakthrough Insights:** `{ins_cnt}`",
+            "",
+            f"## All {len(sec_agents)} Agents in {sector_name}",
+            "",
+            *_format_agent_table_md(sec_agents, link_prefix="../../"),
+            "",
+        ]
+        write_fn(rel_path, "\n".join(lines))
+        sector_links.append((sector_name, rel_path, len(sec_agents), res_cnt, ins_cnt))
+
+    # Generate Work Mode documents
+    mode_links = []
+    for mode_name in sorted(by_mode.keys()):
+        mode_agents = by_mode[mode_name]
+        slug = _slug(mode_name)
+        rel_path = f"research_docs/by_work_mode/{slug}.md"
+        lines = [
+            f"# ⚙️ Work Mode Document: `{mode_name}`",
+            "",
+            f"> **Back to:** [Filterwise Index](../README.md) • [Master Archive](../../RESEARCH_ARCHIVE.md) • [Interactive Web Explorer]({WEB_DOCS_URL})",
+            f"> **Tick:** `{state.tick}` | **Agents in `{mode_name}` Mode:** `{len(mode_agents)}`",
+            "",
+            f"## All {len(mode_agents)} Agents Currently in `{mode_name}`",
+            "",
+            *_format_agent_table_md(mode_agents, link_prefix="../../"),
+            "",
+        ]
+        write_fn(rel_path, "\n".join(lines))
+        mode_links.append((mode_name, rel_path, len(mode_agents)))
+
+    # Generate District documents (all facilities/labs + stationed agents per district)
+    district_links = []
+    for dist_name in sorted(set(bldgs_by_district.keys()) | set(agents_by_district.keys())):
+        dist_bldgs = bldgs_by_district.get(dist_name, [])
+        dist_agents = agents_by_district.get(dist_name, [])
+        slug = _slug(dist_name)
+        rel_path = f"research_docs/by_district/{slug}.md"
+        res_bldgs = [b for b in dist_bldgs if _is_research_building(b)]
+        lines = [
+            f"# 🏛️ District Research Document: {dist_name}",
+            "",
+            f"> **Back to:** [Filterwise Index](../README.md) • [Master Archive](../../RESEARCH_ARCHIVE.md) • [Interactive Web Explorer]({WEB_DOCS_URL})",
+            f"> **Tick:** `{state.tick}` | **Total Facilities:** `{len(dist_bldgs)}` | **Research Labs:** `{len(res_bldgs)}` | **Stationed Agents:** `{len(dist_agents)}`",
+            "",
+            f"## Stationed Agents in {dist_name} ({len(dist_agents)})",
+            "",
+            *_format_agent_table_md(dist_agents, link_prefix="../../"),
+            "",
+            f"## All Facilities & Research Labs in {dist_name} ({len(dist_bldgs)})",
+            "",
+            "| ID | Facility | Type | Floors | Staff | Active Projects | Security | Blueprint |",
+            "| :--- | :--- | :--- | :---: | :---: | :--- | :--- | :---: |",
+        ]
+        for b in sorted(dist_bldgs, key=lambda x: (-len(x.active_projects or []), -x.floors, x.id)):
+            projs = ", ".join(b.active_projects or []) or "—"
+            lines.append(
+                f"| `{b.id}` | {_md_cell(b.name, 46)} | {_md_cell(b.type, 34)} | {b.floors} | "
+                f"{len(b.occupants or [])}/{b.capacity} | {_md_cell(projs, 50)} | {_md_cell(b.security_level, 28)} | [json](../../buildings/{b.id}.json) |"
+            )
+        lines.append("")
+        write_fn(rel_path, "\n".join(lines))
+        district_links.append((dist_name, rel_path, len(dist_bldgs), len(res_bldgs), len(dist_agents)))
+
+    # Generate ALL Research Specialists document (zero cap)
+    research_agents = [a for a in agents if _is_research_agent(a)]
+    write_fn(
+        "research_docs/all_research_specialists.md",
+        "\n".join([
+            "# 🔬 All Active Research & Technical Specialists",
+            "",
+            f"> **Back to:** [Filterwise Index](README.md) • [Master Archive](../RESEARCH_ARCHIVE.md) • [Interactive Web Explorer]({WEB_DOCS_URL})",
+            f"> **Tick:** `{state.tick}` | **Total Research & Lab Specialists Shown:** `{len(research_agents)}` of `{len(agents)}` citizens",
+            "",
+            *_format_agent_table_md(research_agents, link_prefix="../"),
+            "",
+        ]),
+    )
+
+    # Generate ALL Breakthrough Insights document (zero cap)
+    insights = [a for a in agents if (a.current_dream or {}).get("subconscious_insight")]
+    insight_lines = [
+        "# 💡 All Subconscious Breakthrough Insights",
+        "",
+        f"> **Back to:** [Filterwise Index](README.md) • [Master Archive](../RESEARCH_ARCHIVE.md) • [Interactive Web Explorer]({WEB_DOCS_URL})",
+        f"> **Tick:** `{state.tick}` | **Total Insights Shown:** `{len(insights)}`",
+        "",
+        "| ID | Citizen | Sector | Career Title | Dream Title | Mood | Breakthrough Insight | Diary |",
+        "| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :---: |",
+    ]
+    for a in sorted(insights, key=lambda x: (-x.level, -x.experience, x.id)):
+        dr = a.current_dream or {}
+        insight_lines.append(
+            f"| `{a.id}` | **{_md_cell(a.name, 30)}** (Lv.{a.level}) | {_md_cell(a.category, 22)} | "
+            f"{_md_cell(a.career_title or a.role, 36)} | {_md_cell(dr.get('title', ''), 40)} | "
+            f"{_md_cell(dr.get('mood', ''), 20)} | {_md_cell(dr.get('subconscious_insight', ''), 110)} | [md](../{_diary_path(a)}) |"
+        )
+    insight_lines.append("")
+    write_fn("research_docs/all_breakthrough_insights.md", "\n".join(insight_lines))
+
+    # Generate ALL Code Modules document with collapsible Python source
+    mod_lines = [
+        "# 🧪 All Autonomous Code & Research Modules (`projects/`)",
+        "",
+        f"> **Back to:** [Filterwise Index](README.md) • [Master Archive](../RESEARCH_ARCHIVE.md) • [Interactive Web Explorer]({WEB_DOCS_URL})",
+        f"> **Tick:** `{state.tick}` | **Total Modules:** `{len(modules)}`",
+        "",
+        "| Module | Author | Role | Company | Primary Skill | Purpose | Tick |",
+        "| :--- | :--- | :--- | :--- | :--- | :--- | :---: |",
+    ]
+    for m in modules:
+        mod_lines.append(
+            f"| [`{m['filename']}`](../{m['path']}) | {_md_cell(m['author'], 36)} | {_md_cell(m['role'], 42)} | "
+            f"{_md_cell(m['company'], 30)} | {_md_cell(m['primary_skill'], 36)} | {_md_cell(m['purpose'], 85)} | {m['tick']} |"
+        )
+    mod_lines.append("")
+    for m in modules:
+        mod_lines.extend([
+            f"## [`{m['filename']}`](../{m['path']})",
+            f"- **Author:** {m['author']} ({m['role']}) • **Company:** {m['company']} • **Skill:** {m['primary_skill']} • **Tick:** {m['tick']}",
+            f"- **Purpose:** {m['purpose']}",
+            "",
+            "<details><summary>View Source Code</summary>",
+            "",
+            "```python",
+            m["code"].rstrip(),
+            "```",
+            "",
+            "</details>",
+            "",
+        ])
+    write_fn("research_docs/all_code_modules.md", "\n".join(mod_lines))
+
+    # Generate ALL Citizens Directory (all 810 agents in one searchable GitHub Markdown document)
+    write_fn(
+        "research_docs/all_citizens_directory.md",
+        "\n".join([
+            f"# 👥 Complete Directory of All {len(agents)} Citizens & Research Activity",
+            "",
+            f"> **Back to:** [Filterwise Index](README.md) • [Master Archive](../RESEARCH_ARCHIVE.md) • [Interactive Web Explorer]({WEB_DOCS_URL})",
+            f"> **Tick:** `{state.tick}` | **Total Citizens Listed:** `{len(agents)}`",
+            "",
+            *_format_agent_table_md(agents, link_prefix="../"),
+            "",
+        ]),
+    )
+
+    # Generate Master Filterwise README inside research_docs/
+    hub_lines = [
+        "# 📚 Sovereign Tech Town — Filterwise Research Documents Hub",
+        "",
+        f"> **Snapshot Tick:** `{state.tick}` | **Citizens:** `{len(agents)}` | **Active Researchers:** `{len(research_agents)}` | **Facilities & Labs:** `{len(buildings)}` | **Enterprises:** `{len(companies)}`",
+        f"> 🌐 **Interactive Web Search & Multi-Facet Filter UI:** [{WEB_DOCS_URL}]({WEB_DOCS_URL})",
+        "",
+        "Browse **100% of all agent research data** directly inside GitHub using any filter dimension below:",
+        "",
+        "## 1. Complete Unfiltered Master Documents",
+        "| Document | Total Records | Contents |",
+        "| :--- | :---: | :--- |",
+        f"| [`all_research_specialists.md`](all_research_specialists.md) | {len(research_agents)} | Every active researcher, lab scientist, and specialist across all 14 sectors |",
+        f"| [`all_breakthrough_insights.md`](all_breakthrough_insights.md) | {len(insights)} | Every citizen's subconscious dream research insight and mood |",
+        f"| [`all_code_modules.md`](all_code_modules.md) | {len(modules)} | Every autonomous `.py` research module with inline source code |",
+        f"| [`all_citizens_directory.md`](all_citizens_directory.md) | {len(agents)} | Complete unfiltered table of all {len(agents)} citizens with skills, labs & diary links |",
+        "",
+        "## 2. Filter by Sector (14 Documents — All Citizens)",
+        "| Sector | Citizens | Active Researchers | Breakthrough Insights | Document |",
+        "| :--- | :---: | :---: | :---: | :--- |",
+    ]
+    for sec_name, rel_path, tot, res, ins in sector_links:
+        sub = rel_path.replace("research_docs/", "")
+        hub_lines.append(f"| {sec_name} | {tot} | {res} | {ins} | [`{sub}`]({sub}) |")
+
+    hub_lines.extend([
+        "",
+        "## 3. Filter by Work Mode",
+        "| Work Mode | Citizens | Document |",
+        "| :--- | :---: | :--- |",
+    ])
+    for mode_name, rel_path, tot in mode_links:
+        sub = rel_path.replace("research_docs/", "")
+        hub_lines.append(f"| `{mode_name}` | {tot} | [`{sub}`]({sub}) |")
+
+    hub_lines.extend([
+        "",
+        "## 4. Filter by District (Facilities, Labs & Stationed Researchers)",
+        "| District | Facilities | Research Labs | Stationed Agents | Document |",
+        "| :--- | :---: | :---: | :---: | :--- |",
+    ])
+    for dist_name, rel_path, tot_b, res_b, tot_a in district_links:
+        sub = rel_path.replace("research_docs/", "")
+        hub_lines.append(f"| {dist_name} | {tot_b} | {res_b} | {tot_a} | [`{sub}`]({sub}) |")
+
+    hub_lines.append("")
+    write_fn("research_docs/README.md", "\n".join(hub_lines))
+
+    return {
+        "sector_links": sector_links,
+        "mode_links": mode_links,
+        "district_links": district_links,
+        "research_agents_count": len(research_agents),
+        "research_bldgs_count": sum(1 for b in buildings if _is_research_building(b)),
+        "insights_count": len(insights),
+    }
+
+
 def _build_archive_markdown(
     state: Any,
     modules: List[Dict[str, Any]],
     sector_rows: List[Dict[str, Any]],
+    index_meta: Dict[str, Any],
 ) -> str:
     agents = state.agents
     buildings = state.buildings
     companies = state.companies
     jobs = getattr(state, "job_requisitions", []) or []
 
-    research_agents = [a for a in agents if _is_research_agent(a)]
-    research_bldgs = [b for b in buildings if _is_research_building(b)]
-    insights = [
-        a for a in agents
-        if getattr(a, "current_dream", None) and a.current_dream.get("subconscious_insight")
-    ]
+    sector_path_map = {name: rel for name, rel, _, _, _ in index_meta["sector_links"]}
+    res_agents_cnt = index_meta["research_agents_count"]
+    res_bldgs_cnt = index_meta["research_bldgs_count"]
+    insights_cnt = index_meta["insights_count"]
 
     lines = [
         "# 📚 Sovereign Tech Town — Research Data & Document Archive",
         "",
-        f"> **Snapshot Tick:** `{state.tick}` | **Updated:** `{state.timestamp}` | **Citizens:** `{len(agents)}` | **Labs & Facilities:** `{len(buildings)}` | **Enterprises:** `{len(companies)}`",
+        f"> **Snapshot Tick:** `{state.tick}` | **Updated:** `{state.timestamp}` | **Citizens:** `{len(agents)}` | **Active Researchers:** `{res_agents_cnt}` | **Labs & Facilities:** `{len(buildings)}` | **Enterprises:** `{len(companies)}`",
         "",
-        f"### 🌐 Interactive Search, Facet Filters & 3D Locator",
-        f"- **Open Interactive Web Documents Explorer:** [{WEB_DOCS_URL}]({WEB_DOCS_URL}) *(full-text search, sector/district/work-mode filters, full diary/code reader, CSV/MD export, and 3D camera locator)*",
+        "### 🌐 Interactive Search, Facet Filters & 3D Locator",
+        f"- **Interactive Web Documents Explorer:** [{WEB_DOCS_URL}]({WEB_DOCS_URL}) *(full-text search, sector/district/work-mode filters, full diary/code reader, CSV/MD export, and 3D camera locator)*",
+        "- **Complete Filterwise GitHub Markdown Hub (All Citizens & Labs):** [`research_docs/README.md`](research_docs/README.md)",
+        "",
+        "### 📂 Complete Unfiltered GitHub Documents (100% of Records)",
+        "| Document | Records | Description |",
+        "| :--- | :---: | :--- |",
+        f"| [`research_docs/all_research_specialists.md`](research_docs/all_research_specialists.md) | {res_agents_cnt} | All active researchers & technical specialists (no truncation) |",
+        f"| [`research_docs/all_breakthrough_insights.md`](research_docs/all_breakthrough_insights.md) | {insights_cnt} | All subconscious dream research insights & moods |",
+        f"| [`research_docs/all_code_modules.md`](research_docs/all_code_modules.md) | {len(modules)} | All autonomous `.py` modules with inline source code |",
+        f"| [`research_docs/all_citizens_directory.md`](research_docs/all_citizens_directory.md) | {len(agents)} | Complete directory of all {len(agents)} citizens with skills & diary links |",
         "",
         "### 🗂️ GitHub Native Searchable & Filterable Datasets (`.csv`)",
         "GitHub renders every CSV below with a built-in **Filter rows...** search bar directly inside the repository:",
@@ -170,20 +450,42 @@ def _build_archive_markdown(
         "| :--- | :---: | :--- |",
         f"| [`research_data/citizens_research.csv`](research_data/citizens_research.csv) | {len(agents)} | All citizens, research roles, specializations, skills, tools, labs, dreams & diary links |",
         f"| [`research_data/facilities_labs.csv`](research_data/facilities_labs.csv) | {len(buildings)} | All research labs, observatories, hospitals, universities, active projects & blueprints |",
-        f"| [`research_data/breakthrough_insights.csv`](research_data/breakthrough_insights.csv) | {len(insights)} | Subconscious dream breakthroughs, moods, scenes & research insights |",
+        f"| [`research_data/breakthrough_insights.csv`](research_data/breakthrough_insights.csv) | {insights_cnt} | Subconscious dream breakthroughs, moods, scenes & research insights |",
         f"| [`research_data/enterprises_and_projects.csv`](research_data/enterprises_and_projects.csv) | {len(companies) + len(modules) + len(jobs)} | Sovereign enterprises, autonomous `.py` code modules & job requisitions |",
         "",
         "---",
         "",
-        "## 📊 Sector Research Breakdown",
+        "## 📊 Filter by Sector (Click Sector to View All Citizens & Research)",
         "",
-        "| Sector | Citizens | Research / Lab Active | Breakthrough Insights | Enterprises |",
-        "| :--- | :---: | :---: | :---: | :---: |",
+        "| Sector | Citizens | Research / Lab Active | Breakthrough Insights | Enterprises | Filterwise Document |",
+        "| :--- | :---: | :---: | :---: | :---: | :--- |",
     ]
     for r in sector_rows:
+        sec_name = r["sector"]
+        doc_link = f"[Open Sector Doc]({sector_path_map[sec_name]})" if sec_name in sector_path_map else "Enterprise Sector"
         lines.append(
-            f"| {_md_cell(r['sector'])} | {r['citizens']} | {r['researchers']} | {r['insights']} | {r['companies']} |"
+            f"| {_md_cell(sec_name)} | {r['citizens']} | {r['researchers']} | {r['insights']} | {r['companies']} | {doc_link} |"
         )
+
+    lines.extend([
+        "",
+        "## ⚙️ Filter by Work Mode",
+        "",
+        "| Work Mode | Citizens | Filterwise Document |",
+        "| :--- | :---: | :--- |",
+    ])
+    for mode_name, rel_path, tot in index_meta["mode_links"]:
+        lines.append(f"| `{mode_name}` | {tot} | [`{rel_path}`]({rel_path}) |")
+
+    lines.extend([
+        "",
+        "## 🏛️ Filter by District (All Facilities, Research Labs & Stationed Agents)",
+        "",
+        "| District | Facilities | Research Labs | Stationed Agents | Filterwise Document |",
+        "| :--- | :---: | :---: | :---: | :--- |",
+    ])
+    for dist_name, rel_path, tot_b, res_b, tot_a in index_meta["district_links"]:
+        lines.append(f"| {dist_name} | {tot_b} | {res_b} | {tot_a} | [`{rel_path}`]({rel_path}) |")
 
     lines.extend([
         "",
@@ -200,65 +502,6 @@ def _build_archive_markdown(
             f"{_md_cell(m['company'], 35)} | {_md_cell(m['primary_skill'], 40)} | {_md_cell(m['purpose'], 80)} | {m['tick']} |"
         )
 
-    # Top research facilities (prioritize active_projects, then research types)
-    sorted_labs = sorted(
-        research_bldgs,
-        key=lambda b: (len(getattr(b, "active_projects", []) or []), getattr(b, "floors", 0)),
-        reverse=True,
-    )[:50]
-    lines.extend([
-        "",
-        "---",
-        "",
-        f"## 🏛️ Key Research Labs & Active Project Facilities (Top {len(sorted_labs)} of {len(research_bldgs)} Research / {len(buildings)} Total)",
-        "",
-        "| Facility | Type | District | Floors | Active Projects | Security | Blueprint |",
-        "| :--- | :--- | :--- | :---: | :--- | :--- | :--- |",
-    ])
-    for b in sorted_labs:
-        projs = ", ".join(getattr(b, "active_projects", []) or []) or "—"
-        lines.append(
-            f"| {_md_cell(b.name, 48)} | {_md_cell(b.type, 34)} | {_md_cell(b.district, 32)} | "
-            f"{b.floors} | {_md_cell(projs, 55)} | {_md_cell(b.security_level, 30)} | [`{b.id}.json`](buildings/{b.id}.json) |"
-        )
-
-    # Top breakthrough insights (highest level citizens first)
-    top_insights = sorted(insights, key=lambda a: (a.level, a.experience), reverse=True)[:40]
-    lines.extend([
-        "",
-        "---",
-        "",
-        f"## 💡 Subconscious Breakthrough Insights (Top {len(top_insights)} of {len(insights)} Insights)",
-        "",
-        "| Citizen | Specialization | Category | Dream Title | Breakthrough Insight | Diary |",
-        "| :--- | :--- | :--- | :--- | :--- | :--- |",
-    ])
-    for a in top_insights:
-        dr = a.current_dream or {}
-        dpath = _diary_path(a)
-        lines.append(
-            f"| {_md_cell(a.name, 30)} (Lv.{a.level}) | {_md_cell(a.specialization, 36)} | {_md_cell(a.category, 22)} | "
-            f"{_md_cell(dr.get('title', ''), 40)} | {_md_cell(dr.get('subconscious_insight', ''), 90)} | [`md`]({dpath}) |"
-        )
-
-    # Top research specialists
-    top_researchers = sorted(research_agents, key=lambda a: (a.level, a.experience), reverse=True)[:40]
-    lines.extend([
-        "",
-        "---",
-        "",
-        f"## 🔬 Top Research & Technical Specialists (Top {len(top_researchers)} of {len(research_agents)} Active Researchers)",
-        "",
-        "| Citizen | Career Title | Category | Work Mode | Workplace | Skills | Diary |",
-        "| :--- | :--- | :--- | :--- | :--- | :--- | :--- |",
-    ])
-    for a in top_researchers:
-        dpath = _diary_path(a)
-        lines.append(
-            f"| {_md_cell(a.name, 30)} (Lv.{a.level}) | {_md_cell(a.career_title or a.role, 38)} | {_md_cell(a.category, 20)} | "
-            f"`{a.work_mode}` | {_md_cell(a.workplace_name, 36)} | {_md_cell(', '.join(a.skills[:3]), 55)} | [`md`]({dpath}) |"
-        )
-
     # Job Requisitions
     if jobs:
         lines.extend([
@@ -270,13 +513,17 @@ def _build_archive_markdown(
             "| ID | Role Requested | Category | Specialization | Status | Fulfilled By | Manifest |",
             "| :--- | :--- | :--- | :--- | :---: | :--- | :--- |",
         ])
-        for j in reversed(jobs[-50:]):
+        for j in reversed(jobs):
             lines.append(
                 f"| `{j.id}` | {_md_cell(j.role, 36)} | {_md_cell(j.category, 20)} | {_md_cell(j.specialization, 40)} | "
                 f"`{j.status}` | {_md_cell(j.filled_by_agent_name or 'Pending', 28)} | [`{j.id}.json`](jobs/{j.id}.json) |"
             )
 
-    lines.append("")
+    lines.extend([
+        "",
+        f"> Summary metrics: `{res_bldgs_cnt}` of `{len(buildings)}` facilities are active research labs/observatories/hospitals/universities. See [`research_docs/README.md`](research_docs/README.md) for all per-district lab rosters.",
+        "",
+    ])
     return "\n".join(lines)
 
 
@@ -285,7 +532,7 @@ def export_research_documents(
     write_fn: Callable[[str, str], None],
     docs_data_dir: str = "docs/data",
 ) -> None:
-    """Exports web manifest, GitHub-filterable CSVs, and RESEARCH_ARCHIVE.md."""
+    """Exports web manifest, GitHub-filterable CSVs, filterwise research_docs/*, and RESEARCH_ARCHIVE.md."""
     modules = _parse_project_modules("projects")
     dialogues = _load_dialogues("commands/agent_dialogues.json")
     sector_rows = _build_sector_summary(state)
@@ -370,11 +617,14 @@ def export_research_documents(
         ])
     write_fn("research_data/enterprises_and_projects.csv", _csv_string(ent_headers, ent_rows))
 
-    # 5. Markdown Index: RESEARCH_ARCHIVE.md
-    archive_md = _build_archive_markdown(state, modules, sector_rows)
+    # 5. Filterwise Markdown Documents (research_docs/*)
+    index_meta = _write_filterwise_markdown_docs(state, modules, sector_rows, write_fn)
+
+    # 6. Master Archive Index: RESEARCH_ARCHIVE.md
+    archive_md = _build_archive_markdown(state, modules, sector_rows, index_meta)
     write_fn("RESEARCH_ARCHIVE.md", archive_md)
 
-    # 6. Web Manifest for GitHub Pages Interactive Explorer
+    # 7. Web Manifest for GitHub Pages Interactive Explorer
     manifest = {
         "tick": state.tick,
         "timestamp": state.timestamp,
@@ -385,10 +635,10 @@ def export_research_documents(
         "sectors": sector_rows,
         "counts": {
             "citizens": len(state.agents),
-            "researchers": sum(1 for a in state.agents if _is_research_agent(a)),
+            "researchers": index_meta["research_agents_count"],
             "facilities": len(state.buildings),
-            "research_facilities": sum(1 for b in state.buildings if _is_research_building(b)),
-            "insights": len(insight_rows),
+            "research_facilities": index_meta["research_bldgs_count"],
+            "insights": index_meta["insights_count"],
             "projects": len(modules),
             "companies": len(state.companies),
             "jobs": len(getattr(state, "job_requisitions", []) or []),

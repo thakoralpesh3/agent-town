@@ -304,6 +304,10 @@ class ResearchDocsExplorer {
       bldgDistrictById.set(b.id, b.district || "");
       bldgDistrictByName.set(b.name, b.district || "");
     });
+    const compSectorByName = new Map();
+    (state.companies || []).forEach(c => {
+      if (c.name && c.sector) compSectorByName.set(c.name, c.sector);
+    });
 
     const want = (tab) => this.activeTab === "all" || this.activeTab === tab;
 
@@ -383,7 +387,7 @@ class ResearchDocsExplorer {
           tab: "facilities",
           title: b.name,
           subtitle: b.type || "Facility",
-          sector: b.company_name || "Municipal",
+          sector: compSectorByName.get(b.company_name) || b.company_name || "Municipal",
           district: b.district || "Town Core",
           mode: b.type || "Facility",
           level: b.floors || 1,

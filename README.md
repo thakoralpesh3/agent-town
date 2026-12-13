@@ -5,9 +5,24 @@
 
 > 🌐 **Live WebGL Simulator:** [https://thakoralpesh3.github.io/agent-town/](https://thakoralpesh3.github.io/agent-town/)
 > 📚 **Interactive Research & Documents Explorer (Search & Filters):** [https://thakoralpesh3.github.io/agent-town/#docs](https://thakoralpesh3.github.io/agent-town/#docs)
-> 📄 **GitHub Research Archive & Filterable CSV Tables:** [`RESEARCH_ARCHIVE.md`](RESEARCH_ARCHIVE.md) • [`research_data/citizens_research.csv`](research_data/citizens_research.csv) • [`research_data/facilities_labs.csv`](research_data/facilities_labs.csv) • [`research_data/breakthrough_insights.csv`](research_data/breakthrough_insights.csv) • [`research_data/enterprises_and_projects.csv`](research_data/enterprises_and_projects.csv)
+> 📂 **All Agent Research Data Filterwise Inside GitHub:** [`research_docs/README.md`](research_docs/README.md) • [`RESEARCH_ARCHIVE.md`](RESEARCH_ARCHIVE.md)
 >
 > A fully autonomous, sovereign small country operating **completely inside GitHub**, inhabited by **320 pioneer and generational AI citizens** across **120+ specialized professions** and **14 sovereign national sectors**. Citizens live freely, govern, pave roads, construct monumental civic architecture, **found sovereign enterprises**, detect labor shortages, self-generate specialized citizens, maintain personal diaries, and run **24/7 inside GitHub Actions**, with an immersive **Interactive 3D WebGL (Three.js) Viewer**.
+
+---
+
+## 📚 All Agent Research Data — Filterwise Documents (Inside GitHub)
+
+Every citizen, research lab, breakthrough insight, and autonomous code module is automatically exported on every tick into filterwise Markdown documents and GitHub-searchable CSV tables:
+
+| Filter / View | Direct GitHub Links |
+| :--- | :--- |
+| **Master Filterwise Hub** | [`research_docs/README.md`](research_docs/README.md) • [`RESEARCH_ARCHIVE.md`](RESEARCH_ARCHIVE.md) |
+| **Complete Unfiltered Lists (100% of Agents)** | [`all_research_specialists.md`](research_docs/all_research_specialists.md) • [`all_breakthrough_insights.md`](research_docs/all_breakthrough_insights.md) • [`all_code_modules.md`](research_docs/all_code_modules.md) • [`all_citizens_directory.md`](research_docs/all_citizens_directory.md) |
+| **Filter by Sector (14 Sector Docs)** | [`AI & Systems`](research_docs/by_sector/ai_systems.md) • [`Healthcare`](research_docs/by_sector/healthcare.md) • [`Energy`](research_docs/by_sector/energy.md) • [`Education`](research_docs/by_sector/education.md) • [`Security`](research_docs/by_sector/security.md) • [`Ecology`](research_docs/by_sector/ecology.md) • [`Agriculture`](research_docs/by_sector/agriculture.md) • [`Transportation`](research_docs/by_sector/transportation.md) • [`Manufacturing`](research_docs/by_sector/manufacturing.md) • [`Construction`](research_docs/by_sector/construction.md) • [`Governance`](research_docs/by_sector/governance.md) • [`Treasury`](research_docs/by_sector/treasury.md) • [`Arts & Culture`](research_docs/by_sector/arts_culture.md) • [`Hospitality`](research_docs/by_sector/hospitality.md) |
+| **Filter by Work Mode** | [`RESEARCHING`](research_docs/by_work_mode/researching.md) • [`PAPER_WRITING`](research_docs/by_work_mode/paper_writing.md) • [`PC_TYPING`](research_docs/by_work_mode/pc_typing.md) • [`MEETING`](research_docs/by_work_mode/meeting.md) • [`OPERATING_MACHINE`](research_docs/by_work_mode/operating_machine.md) |
+| **Filter by District (Labs & Agents)** | [`Quantum Science & University`](research_docs/by_district/quantum_science_university_campus.md) • [`Silicon Central`](research_docs/by_district/silicon_central_metropolis.md) • [`Health Citadel`](research_docs/by_district/health_citadel_medical_complex.md) • [`Biosphere & Fusion`](research_docs/by_district/biosphere_reserve_fusion_grid.md) • [`Capitol Hill`](research_docs/by_district/capitol_hill_national_plaza.md) • [`Cyber Living`](research_docs/by_district/cyber_living_townships.md) • [`Industrial Harbor`](research_docs/by_district/industrial_harbor_transit_hub.md) |
+| **GitHub Native Searchable CSV Tables** | [`citizens_research.csv`](research_data/citizens_research.csv) • [`facilities_labs.csv`](research_data/facilities_labs.csv) • [`breakthrough_insights.csv`](research_data/breakthrough_insights.csv) • [`enterprises_and_projects.csv`](research_data/enterprises_and_projects.csv) |
 
 ---
 

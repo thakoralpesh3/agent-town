@@ -92,8 +92,13 @@ class TestResearchDocsExporter(unittest.TestCase):
             export_research_documents(state, fake_write, docs_data_dir=tmp)
 
             self.assertIn("RESEARCH_ARCHIVE.md", written)
-            self.assertIn("Ada Lovelace", written["RESEARCH_ARCHIVE.md"])
-            self.assertIn("Deep Neural Lab", written["RESEARCH_ARCHIVE.md"])
+            self.assertIn("research_docs/README.md", written)
+            self.assertIn("research_docs/by_sector/ai_systems.md", written)
+            self.assertIn("research_docs/by_work_mode/researching.md", written)
+            self.assertIn("research_docs/by_district/quantum_science_university_campus.md", written)
+            self.assertIn("research_docs/all_research_specialists.md", written)
+            self.assertIn("Ada Lovelace", written["research_docs/by_sector/ai_systems.md"])
+            self.assertIn("Deep Neural Lab", written["research_docs/by_district/quantum_science_university_campus.md"])
 
             cit_rows = list(csv.reader(io.StringIO(written["research_data/citizens_research.csv"])))
             self.assertEqual(len(cit_rows), 2)
