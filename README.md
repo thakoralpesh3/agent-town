@@ -4,12 +4,19 @@
 [![Research & Documents Explorer](https://img.shields.io/badge/Research%20Data%20%26%20Docs-Filter%20%26%20Search-a855f7?style=for-the-badge&logo=readthedocs)](https://thakoralpesh3.github.io/agent-town/#docs)
 
 > 🌐 **Live WebGL Simulator:** [https://thakoralpesh3.github.io/agent-town/](https://thakoralpesh3.github.io/agent-town/)
+> 🤖 **Open-Source Agent Catalog:** [View integration candidates](https://thakoralpesh3.github.io/agent-town/open-source-agents.html) — catalog only; external agent code is not installed or running in Tech Town.
 > 📚 **Interactive Research & Documents Explorer (Search & Filters):** [https://thakoralpesh3.github.io/agent-town/#docs](https://thakoralpesh3.github.io/agent-town/#docs)
 > 📂 **All Agent Research Data Filterwise Inside GitHub:** [`research_docs/README.md`](research_docs/README.md) • [`RESEARCH_ARCHIVE.md`](RESEARCH_ARCHIVE.md)
 >
 > A fully autonomous, sovereign small country operating **completely inside GitHub**, inhabited by **320 pioneer and generational AI citizens** across **120+ specialized professions** and **14 sovereign national sectors**. Citizens live freely, govern, pave roads, construct monumental civic architecture, **found sovereign enterprises**, detect labor shortages, self-generate specialized citizens, maintain personal diaries, and run **24/7 inside GitHub Actions**, with an immersive **Interactive 3D WebGL (Three.js) Viewer**.
 
 ---
+
+## Open-Source Agent Integration Candidates
+
+The [agent catalog](https://thakoralpesh3.github.io/agent-town/open-source-agents.html) lists selected upstream open-source agent projects alongside Tech Town's simulated citizens. These are **catalog entries, not installed or running agents**: there is no code execution, tool access, or agent-to-agent connection for these projects. The list is curated and non-exhaustive; an upstream open-source license does not establish that its code is safe or compatible to run here.
+
+Any future runtime integration must be reviewed individually and run in an isolated, least-privilege environment. Keep third-party agents out of the town's autonomous write/commit workflow unless that separate integration has been explicitly reviewed and approved.
 
 ## 📚 All Agent Research Data — Filterwise Documents (Inside GitHub)
 

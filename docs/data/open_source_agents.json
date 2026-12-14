@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "integration_status": "catalog-only",
+  "runtime_enabled": false,
+  "message": "These projects are listed for evaluation only. Their code is not installed, executed, or connected to Tech Town agents.",
+  "agents": [
+    {
+      "id": "openhands",
+      "name": "OpenHands",
+      "repository": "OpenHands/OpenHands",
+      "url": "https://github.com/OpenHands/OpenHands",
+      "type": "Software-development agent platform",
+      "license": "MIT",
+      "upstream_status": "active",
+      "summary": "Open-source platform for AI-driven software development."
+    },
+    {
+      "id": "swe-agent",
+      "name": "SWE-agent",
+      "repository": "SWE-agent/SWE-agent",
+      "url": "https://github.com/SWE-agent/SWE-agent",
+      "type": "Software-issue agent",
+      "license": "MIT",
+      "upstream_status": "active",
+      "summary": "Agent project for software issue resolution. Any execution requires an isolated runtime and review."
+    },
+    {
+      "id": "crewai",
+      "name": "CrewAI",
+      "repository": "crewAIInc/crewAI",
+      "url": "https://github.com/crewAIInc/crewAI",
+      "type": "Multi-agent orchestration framework",
+      "license": "MIT",
+      "upstream_status": "active",
+      "summary": "Framework for defining role-based agent teams and workflows."
+    },
+    {
+      "id": "metagpt",
+      "name": "MetaGPT",
+      "repository": "FoundationAgents/MetaGPT",
+      "url": "https://github.com/FoundationAgents/MetaGPT",
+      "type": "Multi-agent software-workflow framework",
+      "license": "MIT",
+      "upstream_status": "active",
+      "summary": "Multi-agent framework oriented around software-development workflows."
+    },
+    {
+      "id": "agentscope",
+      "name": "AgentScope",
+      "repository": "agentscope-ai/agentscope",
+      "url": "https://github.com/agentscope-ai/agentscope",
+      "type": "Multi-agent development framework",
+      "license": "Apache-2.0",
+      "upstream_status": "active",
+      "summary": "Framework for building and observing multi-agent applications."
+    },
+    {
+      "id": "letta",
+      "name": "Letta",
+      "repository": "letta-ai/letta",
+      "url": "https://github.com/letta-ai/letta",
+      "type": "Stateful agent platform",
+      "license": "Apache-2.0",
+      "upstream_status": "active",
+      "summary": "Platform for stateful agents with persistent memory."
+    },
+    {
+      "id": "microsoft-autogen",
+      "name": "Microsoft AutoGen",
+      "repository": "microsoft/autogen",
+      "url": "https://github.com/microsoft/autogen",
+      "type": "Agentic-AI framework",
+      "license": "CC-BY-4.0",
+      "upstream_status": "archived",
+      "summary": "Archived upstream framework for agentic AI; not recommended for a new integration."
+    }
+  ]
+}
