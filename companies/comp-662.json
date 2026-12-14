@@ -1,0 +1,17 @@
+{
+  "id": "comp-662",
+  "name": "AxiomVentures",
+  "sector": "Cyber Infrastructure & Sovereign Cloud",
+  "mission": "Revolutionizing Cyber Infrastructure & Sovereign Cloud within GitHub Tech Town.",
+  "founder_id": "agent-332",
+  "founder_name": "Ada Tinkerer",
+  "headquarters_id": "bldg-1968",
+  "headquarters_name": "AxiomVentures Headquarters",
+  "employees": [
+    "agent-332"
+  ],
+  "valuation_tokens": 663703,
+  "products": [],
+  "color": "#00f0ff",
+  "founded_at_tick": 248
+}

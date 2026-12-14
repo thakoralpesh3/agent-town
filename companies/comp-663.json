@@ -1,0 +1,17 @@
+{
+  "id": "comp-663",
+  "name": "HyperIntell",
+  "sector": "Cyber Infrastructure & Sovereign Cloud",
+  "mission": "Revolutionizing Cyber Infrastructure & Sovereign Cloud within GitHub Tech Town.",
+  "founder_id": "agent-355",
+  "founder_name": "Maeve Shadow",
+  "headquarters_id": "bldg-1969",
+  "headquarters_name": "HyperIntell Headquarters",
+  "employees": [
+    "agent-355"
+  ],
+  "valuation_tokens": 400916,
+  "products": [],
+  "color": "#00f0ff",
+  "founded_at_tick": 248
+}

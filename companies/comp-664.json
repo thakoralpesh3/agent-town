@@ -1,0 +1,18 @@
+{
+  "id": "comp-664",
+  "name": "AetherLogistics AI",
+  "sector": "Autonomous Mobility & Aerospace",
+  "mission": "Revolutionizing Autonomous Mobility & Aerospace within GitHub Tech Town.",
+  "founder_id": "agent-231",
+  "founder_name": "Ronan Synapse",
+  "headquarters_id": "bldg-1970",
+  "headquarters_name": "AetherLogistics AI Headquarters",
+  "employees": [
+    "agent-231",
+    "agent-812"
+  ],
+  "valuation_tokens": 191809,
+  "products": [],
+  "color": "#f59e0b",
+  "founded_at_tick": 249
+}

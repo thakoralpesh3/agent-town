@@ -1,14 +1,14 @@
 {
   "id": "job-req-0031",
-  "role": "National Housing Commissioner",
-  "category": "Hospitality",
-  "specialization": "Guaranteed Premium Citizen Housing",
+  "role": "Hyperloop Vacuum Track Engineer",
+  "category": "Transportation",
+  "specialization": "Sub-Sonic Inter-City Transit Tubes",
   "urgency": "STANDARD",
   "requesting_company": null,
-  "requesting_building": "National Housing Commissioner Hub",
-  "salary_offered": 16500,
-  "created_at_tick": 246,
+  "requesting_building": "Hyperloop Vacuum Track Engineer Hub",
+  "salary_offered": 17000,
+  "created_at_tick": 248,
   "status": "FILLED",
-  "filled_by_agent_id": "agent-811",
-  "filled_by_agent_name": "Corin Berners-Lee"
+  "filled_by_agent_id": "agent-812",
+  "filled_by_agent_name": "Geoffrey van Rossum"
 }

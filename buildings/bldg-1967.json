@@ -1,0 +1,44 @@
+{
+  "id": "bldg-1967",
+  "name": "Demis's Drone Logistics Freight Port #51 [AetherFederation]",
+  "type": "Drone Logistics Freight Port",
+  "position": [
+    94.0,
+    19.4,
+    -100.2
+  ],
+  "size": [
+    25.3,
+    38.9,
+    23.9
+  ],
+  "color": "#ea580c",
+  "builder_id": "agent-663",
+  "builder_name": "Demis DeFi",
+  "district": "Industrial Harbor & Transit Hub",
+  "company_id": "comp-113",
+  "company_name": "AetherFederation",
+  "completion": 1.0,
+  "occupants": [
+    "Demis DeFi"
+  ],
+  "purpose": "Constructed by Demis DeFi for Drone Logistics Freight Port operations",
+  "floors": 6,
+  "capacity": 30,
+  "departments": [
+    "High-Bay Parcel Storage",
+    "VTOL Drone Launchpads",
+    "Airspace Radar Control"
+  ],
+  "amenities": [
+    "Multi-Tier Rooftop Launch Grids",
+    "Inductive Rapid Charging Docks"
+  ],
+  "power_consumption_mw": 7.4,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

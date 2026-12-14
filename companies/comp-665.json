@@ -1,0 +1,17 @@
+{
+  "id": "comp-665",
+  "name": "StellarLabs AI",
+  "sector": "Clean Fusion & Superconducting Grid",
+  "mission": "Revolutionizing Clean Fusion & Superconducting Grid within GitHub Tech Town.",
+  "founder_id": "agent-621",
+  "founder_name": "Leon Liskov",
+  "headquarters_id": "bldg-1974",
+  "headquarters_name": "StellarLabs AI Headquarters",
+  "employees": [
+    "agent-621"
+  ],
+  "valuation_tokens": 188753,
+  "products": [],
+  "color": "#e11d48",
+  "founded_at_tick": 249
+}
