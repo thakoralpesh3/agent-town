@@ -1,0 +1,17 @@
+{
+  "id": "comp-669",
+  "name": "AxiomRobotics AI",
+  "sector": "Clean Fusion & Superconducting Grid",
+  "mission": "Revolutionizing Clean Fusion & Superconducting Grid within GitHub Tech Town.",
+  "founder_id": "agent-628",
+  "founder_name": "Guido Sutskever",
+  "headquarters_id": "bldg-1981",
+  "headquarters_name": "AxiomRobotics AI Headquarters",
+  "employees": [
+    "agent-628"
+  ],
+  "valuation_tokens": 522470,
+  "products": [],
+  "color": "#e11d48",
+  "founded_at_tick": 250
+}

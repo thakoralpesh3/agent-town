@@ -1,0 +1,17 @@
+{
+  "id": "comp-668",
+  "name": "StellarSystems",
+  "sector": "Nanomedicine & Longevity Biotech",
+  "mission": "Revolutionizing Nanomedicine & Longevity Biotech within GitHub Tech Town.",
+  "founder_id": "agent-300",
+  "founder_name": "Aria Flux",
+  "headquarters_id": "bldg-1979",
+  "headquarters_name": "StellarSystems Headquarters",
+  "employees": [
+    "agent-300"
+  ],
+  "valuation_tokens": 251263,
+  "products": [],
+  "color": "#ef4444",
+  "founded_at_tick": 250
+}

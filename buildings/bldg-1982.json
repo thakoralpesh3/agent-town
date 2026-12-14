@@ -1,0 +1,45 @@
+{
+  "id": "bldg-1982",
+  "name": "Callum's The Agora Civic Forum #51 [SynapseGenetics]",
+  "type": "The Agora Civic Forum",
+  "position": [
+    -97.1,
+    13.1,
+    -50.4
+  ],
+  "size": [
+    32.2,
+    26.2,
+    30.8
+  ],
+  "color": "#eab308",
+  "builder_id": "agent-656",
+  "builder_name": "Callum Kahn",
+  "district": "Cyber Living Townships",
+  "company_id": "comp-357",
+  "company_name": "SynapseGenetics",
+  "completion": 1.0,
+  "occupants": [
+    "Callum Kahn"
+  ],
+  "purpose": "Constructed by Callum Kahn for The Agora Civic Forum operations",
+  "floors": 4,
+  "capacity": 50,
+  "departments": [
+    "Town Council Chamber",
+    "Public Archive",
+    "Smart Contract Arbitration"
+  ],
+  "amenities": [
+    "Immutable Hologram Voting Rig",
+    "Grand Assembly Hall",
+    "Open Discussion Terrace"
+  ],
+  "power_consumption_mw": 2.7,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

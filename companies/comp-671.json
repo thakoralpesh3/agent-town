@@ -1,0 +1,17 @@
+{
+  "id": "comp-671",
+  "name": "TerraMatrix AI",
+  "sector": "Synthetic Ecology & Holo Arts",
+  "mission": "Revolutionizing Synthetic Ecology & Holo Arts within GitHub Tech Town.",
+  "founder_id": "agent-718",
+  "founder_name": "Yann Hickey",
+  "headquarters_id": "bldg-1986",
+  "headquarters_name": "TerraMatrix AI Headquarters",
+  "employees": [
+    "agent-718"
+  ],
+  "valuation_tokens": 466804,
+  "products": [],
+  "color": "#10b981",
+  "founded_at_tick": 251
+}

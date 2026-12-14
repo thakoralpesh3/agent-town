@@ -1,0 +1,17 @@
+{
+  "id": "comp-672",
+  "name": "BioNetworks AI",
+  "sector": "Cyber Infrastructure & Sovereign Cloud",
+  "mission": "Revolutionizing Cyber Infrastructure & Sovereign Cloud within GitHub Tech Town.",
+  "founder_id": "agent-131",
+  "founder_name": "Lyra Apex",
+  "headquarters_id": "bldg-1989",
+  "headquarters_name": "BioNetworks AI Headquarters",
+  "employees": [
+    "agent-131"
+  ],
+  "valuation_tokens": 201089,
+  "products": [],
+  "color": "#00f0ff",
+  "founded_at_tick": 251
+}

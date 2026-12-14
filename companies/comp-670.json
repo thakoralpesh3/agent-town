@@ -1,0 +1,17 @@
+{
+  "id": "comp-670",
+  "name": "NeuroLabs AI",
+  "sector": "Autonomous Mobility & Aerospace",
+  "mission": "Revolutionizing Autonomous Mobility & Aerospace within GitHub Tech Town.",
+  "founder_id": "agent-410",
+  "founder_name": "Sylvia Vex",
+  "headquarters_id": "bldg-1983",
+  "headquarters_name": "NeuroLabs AI Headquarters",
+  "employees": [
+    "agent-410"
+  ],
+  "valuation_tokens": 642318,
+  "products": [],
+  "color": "#f59e0b",
+  "founded_at_tick": 250
+}
