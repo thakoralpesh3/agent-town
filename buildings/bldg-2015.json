@@ -1,0 +1,44 @@
+{
+  "id": "bldg-2015",
+  "name": "Alexander's Cloud Matrix Exchange #29 [AeroCyber Mobility]",
+  "type": "Cloud Matrix Exchange",
+  "position": [
+    -20.4,
+    27.1,
+    121.0
+  ],
+  "size": [
+    23.1,
+    54.1,
+    20.0
+  ],
+  "color": "#38bdf8",
+  "builder_id": "agent-556",
+  "builder_name": "Alexander Node",
+  "district": "Silicon Central Metropolis",
+  "company_id": "comp-006",
+  "company_name": "AeroCyber Mobility",
+  "completion": 1.0,
+  "occupants": [
+    "Alexander Node"
+  ],
+  "purpose": "Constructed by Alexander Node for Cloud Matrix Exchange operations",
+  "floors": 14,
+  "capacity": 40,
+  "departments": [
+    "Multi-Cluster GitOps",
+    "Distributed DHT Storage",
+    "High-Throughput APIs"
+  ],
+  "amenities": [
+    "Direct Fiber Backbone",
+    "Liquid Immersion Server Racks"
+  ],
+  "power_consumption_mw": 7.3,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

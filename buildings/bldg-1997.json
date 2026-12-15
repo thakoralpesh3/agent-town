@@ -1,0 +1,44 @@
+{
+  "id": "bldg-1997",
+  "name": "Florence's Biosphere Atmospheric Scrubber #51 [BioLabs]",
+  "type": "Biosphere Atmospheric Scrubber",
+  "position": [
+    -7.1,
+    15.5,
+    -142.9
+  ],
+  "size": [
+    23.8,
+    30.9,
+    21.3
+  ],
+  "color": "#10b981",
+  "builder_id": "agent-029",
+  "builder_name": "Florence Nightingale",
+  "district": "Biosphere Reserve & Fusion Grid",
+  "company_id": "comp-047",
+  "company_name": "BioLabs",
+  "completion": 1.0,
+  "occupants": [
+    "Florence Nightingale"
+  ],
+  "purpose": "Constructed by Florence Nightingale for Biosphere Atmospheric Scrubber operations",
+  "floors": 5,
+  "capacity": 20,
+  "departments": [
+    "Direct Air Carbon Extraction",
+    "Electrostatic Particle Filtration",
+    "Ozone Layer Balancing"
+  ],
+  "amenities": [
+    "Solid Sorbent Absorption Towers",
+    "Clean Air Exhaust Jets"
+  ],
+  "power_consumption_mw": 7.7,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

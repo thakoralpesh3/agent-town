@@ -1,0 +1,45 @@
+{
+  "id": "bldg-2005",
+  "name": "Kairo's Grand Astronomical Observatory #10 [AeroSynthetics]",
+  "type": "Grand Astronomical Observatory",
+  "position": [
+    65.1,
+    19.9,
+    76.7
+  ],
+  "size": [
+    28.7,
+    39.8,
+    23.8
+  ],
+  "color": "#c084fc",
+  "builder_id": "agent-734",
+  "builder_name": "Kairo Johnson",
+  "district": "Quantum Science & University Campus",
+  "company_id": "comp-140",
+  "company_name": "AeroSynthetics",
+  "completion": 1.0,
+  "occupants": [
+    "Kairo Johnson"
+  ],
+  "purpose": "Constructed by Kairo Johnson for Grand Astronomical Observatory operations",
+  "floors": 6,
+  "capacity": 25,
+  "departments": [
+    "Deep Space Spectroscopy",
+    "Gravitational Wave Monitoring",
+    "Exoplanet Atmosphere Lab"
+  ],
+  "amenities": [
+    "Rotating Dome Cupola",
+    "Cryo-Cooled Optical Telescope",
+    "Direct Spaceport Link"
+  ],
+  "power_consumption_mw": 8.1,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

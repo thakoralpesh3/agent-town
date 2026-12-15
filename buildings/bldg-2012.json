@@ -1,0 +1,46 @@
+{
+  "id": "bldg-2012",
+  "name": "Nexus's Hypatia Grand University of Sciences #55 [VectorLogistics]",
+  "type": "Hypatia Grand University of Sciences",
+  "position": [
+    65.8,
+    24.4,
+    64.6
+  ],
+  "size": [
+    32.7,
+    48.8,
+    38.1
+  ],
+  "color": "#a855f7",
+  "builder_id": "agent-394",
+  "builder_name": "Nexus Blaze",
+  "district": "Quantum Science & University Campus",
+  "company_id": "comp-081",
+  "company_name": "VectorLogistics",
+  "completion": 1.0,
+  "occupants": [
+    "Nexus Blaze"
+  ],
+  "purpose": "Constructed by Nexus Blaze for Hypatia Grand University of Sciences operations",
+  "floors": 9,
+  "capacity": 50,
+  "departments": [
+    "Theoretical Physics",
+    "Autonomous Logic & AI Guild",
+    "Astrophysics",
+    "Material Nanotech"
+  ],
+  "amenities": [
+    "Grand Tiered Amphitheater",
+    "Ancient Algorithm Archive",
+    "Apprentice Research Studios"
+  ],
+  "power_consumption_mw": 5.0,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

@@ -1,0 +1,17 @@
+{
+  "id": "comp-676",
+  "name": "PrismRobotics AI",
+  "sector": "Quantum Computing & Cryptography",
+  "mission": "Revolutionizing Quantum Computing & Cryptography within GitHub Tech Town.",
+  "founder_id": "agent-113",
+  "founder_name": "Rune Flux",
+  "headquarters_id": "bldg-2006",
+  "headquarters_name": "PrismRobotics AI Headquarters",
+  "employees": [
+    "agent-113"
+  ],
+  "valuation_tokens": 606458,
+  "products": [],
+  "color": "#8b5cf6",
+  "founded_at_tick": 252
+}

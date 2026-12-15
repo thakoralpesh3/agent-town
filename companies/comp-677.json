@@ -1,0 +1,17 @@
+{
+  "id": "comp-677",
+  "name": "TerraSolutions AI",
+  "sector": "Autonomous Mobility & Aerospace",
+  "mission": "Revolutionizing Autonomous Mobility & Aerospace within GitHub Tech Town.",
+  "founder_id": "agent-479",
+  "founder_name": "Orion Armstrong",
+  "headquarters_id": "bldg-2009",
+  "headquarters_name": "TerraSolutions AI Headquarters",
+  "employees": [
+    "agent-479"
+  ],
+  "valuation_tokens": 685270,
+  "products": [],
+  "color": "#f59e0b",
+  "founded_at_tick": 253
+}

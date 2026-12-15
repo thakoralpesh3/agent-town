@@ -1,0 +1,17 @@
+{
+  "id": "comp-680",
+  "name": "ApexTechnologies AI",
+  "sector": "Neural AI & LLM Systems",
+  "mission": "Revolutionizing Neural AI & LLM Systems within GitHub Tech Town.",
+  "founder_id": "agent-644",
+  "founder_name": "Iris Cerf",
+  "headquarters_id": "bldg-2013",
+  "headquarters_name": "ApexTechnologies AI Headquarters",
+  "employees": [
+    "agent-644"
+  ],
+  "valuation_tokens": 277639,
+  "products": [],
+  "color": "#ec4899",
+  "founded_at_tick": 253
+}

@@ -1,0 +1,44 @@
+{
+  "id": "bldg-2007",
+  "name": "Kaelen's Drone Logistics Freight Port #31 [AeroFederation]",
+  "type": "Drone Logistics Freight Port",
+  "position": [
+    70.4,
+    14.2,
+    -55.7
+  ],
+  "size": [
+    26.0,
+    28.4,
+    24.9
+  ],
+  "color": "#ea580c",
+  "builder_id": "agent-452",
+  "builder_name": "Kaelen Franklin",
+  "district": "Industrial Harbor & Transit Hub",
+  "company_id": "comp-078",
+  "company_name": "AeroFederation",
+  "completion": 1.0,
+  "occupants": [
+    "Kaelen Franklin"
+  ],
+  "purpose": "Constructed by Kaelen Franklin for Drone Logistics Freight Port operations",
+  "floors": 6,
+  "capacity": 30,
+  "departments": [
+    "High-Bay Parcel Storage",
+    "VTOL Drone Launchpads",
+    "Airspace Radar Control"
+  ],
+  "amenities": [
+    "Multi-Tier Rooftop Launch Grids",
+    "Inductive Rapid Charging Docks"
+  ],
+  "power_consumption_mw": 4.9,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}
