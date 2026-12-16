@@ -1,0 +1,17 @@
+{
+  "id": "comp-687",
+  "name": "BioVentures AI",
+  "sector": "Neural AI & LLM Systems",
+  "mission": "Revolutionizing Neural AI & LLM Systems within GitHub Tech Town.",
+  "founder_id": "agent-464",
+  "founder_name": "Tim Dijkstra",
+  "headquarters_id": "bldg-2036",
+  "headquarters_name": "BioVentures AI Headquarters",
+  "employees": [
+    "agent-464"
+  ],
+  "valuation_tokens": 726941,
+  "products": [],
+  "color": "#ec4899",
+  "founded_at_tick": 256
+}

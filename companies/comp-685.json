@@ -1,0 +1,18 @@
+{
+  "id": "comp-685",
+  "name": "AxiomVentures AI",
+  "sector": "Quantum Computing & Cryptography",
+  "mission": "Revolutionizing Quantum Computing & Cryptography within GitHub Tech Town.",
+  "founder_id": "agent-208",
+  "founder_name": "Nexus Meridian",
+  "headquarters_id": "bldg-2033",
+  "headquarters_name": "AxiomVentures AI Headquarters",
+  "employees": [
+    "agent-208",
+    "agent-813"
+  ],
+  "valuation_tokens": 557997,
+  "products": [],
+  "color": "#8b5cf6",
+  "founded_at_tick": 256
+}

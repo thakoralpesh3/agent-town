@@ -1,0 +1,17 @@
+{
+  "id": "comp-688",
+  "name": "BioSynthetics AI",
+  "sector": "Clean Fusion & Superconducting Grid",
+  "mission": "Revolutionizing Clean Fusion & Superconducting Grid within GitHub Tech Town.",
+  "founder_id": "agent-418",
+  "founder_name": "Freya Nightingale",
+  "headquarters_id": "bldg-2039",
+  "headquarters_name": "BioSynthetics AI Headquarters",
+  "employees": [
+    "agent-418"
+  ],
+  "valuation_tokens": 417944,
+  "products": [],
+  "color": "#e11d48",
+  "founded_at_tick": 257
+}

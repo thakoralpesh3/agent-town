@@ -1,0 +1,45 @@
+{
+  "id": "bldg-2037",
+  "name": "Sam's Tower of Turing (City Mainframe) #66 [StellarLabs]",
+  "type": "Tower of Turing (City Mainframe)",
+  "position": [
+    35.9,
+    30.9,
+    167.6
+  ],
+  "size": [
+    24.7,
+    61.8,
+    27.8
+  ],
+  "color": "#00f0ff",
+  "builder_id": "agent-739",
+  "builder_name": "Sam Perlman",
+  "district": "Silicon Central Metropolis",
+  "company_id": "comp-009",
+  "company_name": "StellarLabs",
+  "completion": 1.0,
+  "occupants": [
+    "Sam Perlman"
+  ],
+  "purpose": "Constructed by Sam Perlman for Tower of Turing (City Mainframe) operations",
+  "floors": 16,
+  "capacity": 50,
+  "departments": [
+    "Kernel Architecture",
+    "Low-Latency Networks",
+    "System Security Division"
+  ],
+  "amenities": [
+    "Quantum Server Core",
+    "High-Bandwidth Laser Uplink",
+    "Penthouse War Room"
+  ],
+  "power_consumption_mw": 5.6,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

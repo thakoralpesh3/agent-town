@@ -1,0 +1,47 @@
+{
+  "id": "bldg-2041",
+  "name": "Darian's Sovereign Capitol Building #93 [AetherFederation AI]",
+  "type": "Sovereign Capitol Building",
+  "position": [
+    53.1,
+    19.0,
+    64.2
+  ],
+  "size": [
+    42.9,
+    37.9,
+    38.7
+  ],
+  "color": "#f59e0b",
+  "builder_id": "agent-619",
+  "builder_name": "Darian Chomsky",
+  "district": "Capitol Hill & National Plaza",
+  "company_id": "comp-533",
+  "company_name": "AetherFederation AI",
+  "completion": 1.0,
+  "occupants": [
+    "Darian Chomsky"
+  ],
+  "purpose": "Constructed by Darian Chomsky for Sovereign Capitol Building operations",
+  "floors": 9,
+  "capacity": 60,
+  "departments": [
+    "Chancellery Chamber",
+    "Parliamentary Hall",
+    "Constitutional Archives",
+    "Diplomatic Reception"
+  ],
+  "amenities": [
+    "Grand Rotunda Dome",
+    "Illuminated Colonnes",
+    "Sovereign Seal Hall",
+    "Secure Treaty Escrow"
+  ],
+  "power_consumption_mw": 4.4,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}
