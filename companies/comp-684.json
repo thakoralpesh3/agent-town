@@ -1,0 +1,17 @@
+{
+  "id": "comp-684",
+  "name": "TerraLogistics AI",
+  "sector": "Neural AI & LLM Systems",
+  "mission": "Revolutionizing Neural AI & LLM Systems within GitHub Tech Town.",
+  "founder_id": "agent-313",
+  "founder_name": "Dante Kahn",
+  "headquarters_id": "bldg-2031",
+  "headquarters_name": "TerraLogistics AI Headquarters",
+  "employees": [
+    "agent-313"
+  ],
+  "valuation_tokens": 408859,
+  "products": [],
+  "color": "#ec4899",
+  "founded_at_tick": 255
+}

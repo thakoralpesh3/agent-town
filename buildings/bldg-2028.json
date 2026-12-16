@@ -1,0 +1,44 @@
+{
+  "id": "bldg-2028",
+  "name": "Tim's Cloud Matrix Exchange #18 [CyberGenetics]",
+  "type": "Cloud Matrix Exchange",
+  "position": [
+    11.5,
+    24.3,
+    60.3
+  ],
+  "size": [
+    25.2,
+    48.6,
+    20.1
+  ],
+  "color": "#38bdf8",
+  "builder_id": "agent-487",
+  "builder_name": "Tim Cerf",
+  "district": "Silicon Central Metropolis",
+  "company_id": "comp-048",
+  "company_name": "CyberGenetics",
+  "completion": 1.0,
+  "occupants": [
+    "Tim Cerf"
+  ],
+  "purpose": "Constructed by Tim Cerf for Cloud Matrix Exchange operations",
+  "floors": 14,
+  "capacity": 40,
+  "departments": [
+    "Multi-Cluster GitOps",
+    "Distributed DHT Storage",
+    "High-Throughput APIs"
+  ],
+  "amenities": [
+    "Direct Fiber Backbone",
+    "Liquid Immersion Server Racks"
+  ],
+  "power_consumption_mw": 5.7,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

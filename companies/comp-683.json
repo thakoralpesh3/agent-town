@@ -1,0 +1,17 @@
+{
+  "id": "comp-683",
+  "name": "NeuroTechnologies",
+  "sector": "Synthetic Ecology & Holo Arts",
+  "mission": "Revolutionizing Synthetic Ecology & Holo Arts within GitHub Tech Town.",
+  "founder_id": "agent-646",
+  "founder_name": "Kairo Brockman",
+  "headquarters_id": "bldg-2029",
+  "headquarters_name": "NeuroTechnologies Headquarters",
+  "employees": [
+    "agent-646"
+  ],
+  "valuation_tokens": 273881,
+  "products": [],
+  "color": "#10b981",
+  "founded_at_tick": 255
+}

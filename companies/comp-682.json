@@ -1,0 +1,17 @@
+{
+  "id": "comp-682",
+  "name": "TerraLogistics AI",
+  "sector": "Quantum Computing & Cryptography",
+  "mission": "Revolutionizing Quantum Computing & Cryptography within GitHub Tech Town.",
+  "founder_id": "agent-008",
+  "founder_name": "Demis Hassabis",
+  "headquarters_id": "bldg-2019",
+  "headquarters_name": "TerraLogistics AI Headquarters",
+  "employees": [
+    "agent-008"
+  ],
+  "valuation_tokens": 333447,
+  "products": [],
+  "color": "#8b5cf6",
+  "founded_at_tick": 254
+}

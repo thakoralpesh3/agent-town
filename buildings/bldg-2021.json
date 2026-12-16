@@ -1,0 +1,45 @@
+{
+  "id": "bldg-2021",
+  "name": "Nick's Cyber Living Township Beta #75 [SynapseSynthetics AI]",
+  "type": "Cyber Living Township Beta",
+  "position": [
+    -53.1,
+    16.7,
+    -43.7
+  ],
+  "size": [
+    24.8,
+    33.5,
+    24.5
+  ],
+  "color": "#16a34a",
+  "builder_id": "agent-648",
+  "builder_name": "Nick Mason",
+  "district": "Cyber Living Townships",
+  "company_id": "comp-507",
+  "company_name": "SynapseSynthetics AI",
+  "completion": 1.0,
+  "occupants": [
+    "Nick Mason"
+  ],
+  "purpose": "Constructed by Nick Mason for Cyber Living Township Beta operations",
+  "floors": 7,
+  "capacity": 45,
+  "departments": [
+    "Residential Living",
+    "Private Study Modules",
+    "Biometric Circadian Suites"
+  ],
+  "amenities": [
+    "Living Mycelium Soil Mesh",
+    "Acoustic Noise Cloak",
+    "Community Dining Hall"
+  ],
+  "power_consumption_mw": 2.9,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

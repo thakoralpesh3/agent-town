@@ -1,14 +1,14 @@
 {
   "id": "job-req-0031",
-  "role": "Hyperloop Vacuum Track Engineer",
+  "role": "VTOL Airspace Traffic Controller",
   "category": "Transportation",
-  "specialization": "Sub-Sonic Inter-City Transit Tubes",
+  "specialization": "Dense Urban Aerial Mobility",
   "urgency": "STANDARD",
   "requesting_company": null,
-  "requesting_building": "Hyperloop Vacuum Track Engineer Hub",
-  "salary_offered": 17000,
-  "created_at_tick": 248,
+  "requesting_building": "VTOL Airspace Traffic Controller Hub",
+  "salary_offered": 15800,
+  "created_at_tick": 255,
   "status": "FILLED",
-  "filled_by_agent_id": "agent-812",
-  "filled_by_agent_name": "Geoffrey van Rossum"
+  "filled_by_agent_id": "agent-813",
+  "filled_by_agent_name": "Seraph Prism"
 }
