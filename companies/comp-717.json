@@ -1,0 +1,17 @@
+{
+  "id": "comp-717",
+  "name": "NexusGenetics AI",
+  "sector": "Cyber Infrastructure & Sovereign Cloud",
+  "mission": "Revolutionizing Cyber Infrastructure & Sovereign Cloud within GitHub Tech Town.",
+  "founder_id": "agent-638",
+  "founder_name": "Liora Lovelace",
+  "headquarters_id": "bldg-2104",
+  "headquarters_name": "NexusGenetics AI Headquarters",
+  "employees": [
+    "agent-638"
+  ],
+  "valuation_tokens": 510317,
+  "products": [],
+  "color": "#00f0ff",
+  "founded_at_tick": 265
+}

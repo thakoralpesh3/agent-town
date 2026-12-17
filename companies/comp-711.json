@@ -1,0 +1,17 @@
+{
+  "id": "comp-711",
+  "name": "NeuroLogistics AI",
+  "sector": "Autonomous Mobility & Aerospace",
+  "mission": "Revolutionizing Autonomous Mobility & Aerospace within GitHub Tech Town.",
+  "founder_id": "agent-466",
+  "founder_name": "Freya Thompson",
+  "headquarters_id": "bldg-2092",
+  "headquarters_name": "NeuroLogistics AI Headquarters",
+  "employees": [
+    "agent-466"
+  ],
+  "valuation_tokens": 622216,
+  "products": [],
+  "color": "#f59e0b",
+  "founded_at_tick": 264
+}

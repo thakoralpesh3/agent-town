@@ -1,0 +1,17 @@
+{
+  "id": "comp-709",
+  "name": "CyberFederation AI",
+  "sector": "Neural AI & LLM Systems",
+  "mission": "Revolutionizing Neural AI & LLM Systems within GitHub Tech Town.",
+  "founder_id": "agent-183",
+  "founder_name": "Seraph Weaver",
+  "headquarters_id": "bldg-2088",
+  "headquarters_name": "CyberFederation AI Headquarters",
+  "employees": [
+    "agent-183"
+  ],
+  "valuation_tokens": 198953,
+  "products": [],
+  "color": "#ec4899",
+  "founded_at_tick": 264
+}

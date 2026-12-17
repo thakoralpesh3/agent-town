@@ -1,0 +1,17 @@
+{
+  "id": "comp-712",
+  "name": "HeliosSystems AI",
+  "sector": "Synthetic Ecology & Holo Arts",
+  "mission": "Revolutionizing Synthetic Ecology & Holo Arts within GitHub Tech Town.",
+  "founder_id": "agent-224",
+  "founder_name": "Sundar Prism",
+  "headquarters_id": "bldg-2096",
+  "headquarters_name": "HeliosSystems AI Headquarters",
+  "employees": [
+    "agent-224"
+  ],
+  "valuation_tokens": 628595,
+  "products": [],
+  "color": "#10b981",
+  "founded_at_tick": 265
+}

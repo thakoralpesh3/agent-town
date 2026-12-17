@@ -1,0 +1,46 @@
+{
+  "id": "bldg-2091",
+  "name": "Ilya's National Central Bank & Treasury #56 [ApexTechnologies]",
+  "type": "National Central Bank & Treasury",
+  "position": [
+    14.9,
+    21.4,
+    -49.0
+  ],
+  "size": [
+    33.8,
+    42.9,
+    30.6
+  ],
+  "color": "#eab308",
+  "builder_id": "agent-140",
+  "builder_name": "Ilya Buterin",
+  "district": "Capitol Hill & National Plaza",
+  "company_id": "comp-153",
+  "company_name": "ApexTechnologies",
+  "completion": 1.0,
+  "occupants": [
+    "Ilya Buterin"
+  ],
+  "purpose": "Constructed by Ilya Buterin for National Central Bank & Treasury operations",
+  "floors": 8,
+  "capacity": 45,
+  "departments": [
+    "Sovereign Wealth Reserve",
+    "Algorithmic Monetary Core",
+    "DeFi Liquidity Hub",
+    "Bond Issuance"
+  ],
+  "amenities": [
+    "Deep Underground Cold Vault",
+    "Quantum Key Distribution Link",
+    "Dynamic Exchange Floor"
+  ],
+  "power_consumption_mw": 7.1,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

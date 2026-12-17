@@ -1,0 +1,45 @@
+{
+  "id": "bldg-2098",
+  "name": "Chronos's Supreme Court of Justice #36 [AeroLabs AI]",
+  "type": "Supreme Court of Justice",
+  "position": [
+    -11.9,
+    16.9,
+    49.5
+  ],
+  "size": [
+    27.8,
+    33.8,
+    27.7
+  ],
+  "color": "#d97706",
+  "builder_id": "agent-665",
+  "builder_name": "Chronos Nadella",
+  "district": "Capitol Hill & National Plaza",
+  "company_id": "comp-171",
+  "company_name": "AeroLabs AI",
+  "completion": 1.0,
+  "occupants": [
+    "Chronos Nadella"
+  ],
+  "purpose": "Constructed by Chronos Nadella for Supreme Court of Justice operations",
+  "floors": 6,
+  "capacity": 35,
+  "departments": [
+    "High Constitutional Tribunal",
+    "Smart Contract Arbitration Bench",
+    "Appeals Chamber"
+  ],
+  "amenities": [
+    "Formal Verification Prover",
+    "Holographic Evidence Display",
+    "Juror Isolation Chambers"
+  ],
+  "power_consumption_mw": 4.6,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

@@ -1,0 +1,17 @@
+{
+  "id": "comp-715",
+  "name": "CyberTechnologies AI",
+  "sector": "Cyber Infrastructure & Sovereign Cloud",
+  "mission": "Revolutionizing Cyber Infrastructure & Sovereign Cloud within GitHub Tech Town.",
+  "founder_id": "agent-032",
+  "founder_name": "Isambard Brunel",
+  "headquarters_id": "bldg-2102",
+  "headquarters_name": "CyberTechnologies AI Headquarters",
+  "employees": [
+    "agent-032"
+  ],
+  "valuation_tokens": 611752,
+  "products": [],
+  "color": "#00f0ff",
+  "founded_at_tick": 265
+}

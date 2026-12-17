@@ -1,14 +1,14 @@
 # ⚙️ Work Mode Document: `OPERATING_MACHINE`
 
 > **Back to:** [Filterwise Index](../README.md) • [Master Archive](../../RESEARCH_ARCHIVE.md) • [Interactive Web Explorer](https://thakoralpesh3.github.io/agent-town/#docs)
-> **Tick:** `263` | **Agents in `OPERATING_MACHINE` Mode:** `9`
+> **Tick:** `265` | **Agents in `OPERATING_MACHINE` Mode:** `9`
 
 ## All 9 Agents Currently in `OPERATING_MACHINE`
 
 | ID | Citizen | Career Title | Mode | Research | Specialization | Workplace | Company | Skills | Breakthrough Insight | Diary |
 | :--- | :--- | :--- | :--- | :---: | :--- | :--- | :--- | :--- | :--- | :---: |
 | `agent-101` | **Julian Blaze** (Lv.7) | Senior Additive 3D Mega-Printer Operator | `OPERATING_MACHINE` | — | Structural Monocoque Printing | StellarNetworks AI Headquarters | StellarNetworks AI | Dark Factory SCADA Automation, Angstrom EUV Lithography, ... | Implement lock-free atomic ring buffers for inter-district pub/sub message queues. | [md](../../diaries/agent-101_julian_blaze.md) |
-| `agent-224` | **Sundar Prism** (Lv.6) | Senior Additive 3D Mega-Printer Operator | `OPERATING_MACHINE` | — | Structural Monocoque Printing | SynapseFederation Headquarters | SynapseFederation | Angstrom EUV Lithography, Rare Earth Plasma Smelting, Las... | Couple sparse attention matrices with dynamic cache pruning to halve inference latency. | [md](../../diaries/agent-224_sundar_prism.md) |
+| `agent-224` | **Sundar Prism** (Lv.6) | Senior Additive 3D Mega-Printer Operator | `OPERATING_MACHINE` | — | Structural Monocoque Printing | HeliosSystems AI Headquarters | HeliosSystems AI | Angstrom EUV Lithography, Rare Earth Plasma Smelting, Las... | Couple sparse attention matrices with dynamic cache pruning to halve inference latency. | [md](../../diaries/agent-224_sundar_prism.md) |
 | `agent-536` | **Cassian Stroustrup** (Lv.4) | Senior Additive 3D Mega-Printer Operator | `OPERATING_MACHINE` | — | Structural Monocoque Printing | Drone Logistics Freight Port | SynapseTechnologies | WebAssembly SIMD Engines, Wildlife Eco-Corridor Transit, ... | Implement lock-free atomic ring buffers for inter-district pub/sub message queues. | [md](../../diaries/agent-536_cassian_stroustrup.md) |
 | `agent-409` | **Thorne Odersky** (Lv.4) | Senior Additive 3D Mega-Printer Operator | `OPERATING_MACHINE` | — | Structural Monocoque Printing | Thorne's Cyber Living Township Alph... | SynapseMatrix | Quantum Circuit Optimization, Hyperloop Vacuum Propulsion... | Implement lock-free atomic ring buffers for inter-district pub/sub message queues. | [md](../../diaries/agent-409_thorne_odersky.md) |
 | `agent-587` | **Claude Liskov** (Lv.4) | Senior Additive 3D Mega-Printer Operator | `OPERATING_MACHINE` | — | Structural Monocoque Printing | Claude's Biosphere Atmospheric Scru... | SynapseLogistics AI | Spatial Binaural Acoustics, Angstrom EUV Lithography, Rar... | Implement lock-free atomic ring buffers for inter-district pub/sub message queues. | [md](../../diaries/agent-587_claude_liskov.md) |

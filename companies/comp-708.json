@@ -1,0 +1,17 @@
+{
+  "id": "comp-708",
+  "name": "QuantumLabs AI",
+  "sector": "Autonomous Mobility & Aerospace",
+  "mission": "Revolutionizing Autonomous Mobility & Aerospace within GitHub Tech Town.",
+  "founder_id": "agent-547",
+  "founder_name": "Radia Karpathy",
+  "headquarters_id": "bldg-2087",
+  "headquarters_name": "QuantumLabs AI Headquarters",
+  "employees": [
+    "agent-547"
+  ],
+  "valuation_tokens": 671554,
+  "products": [],
+  "color": "#f59e0b",
+  "founded_at_tick": 264
+}
