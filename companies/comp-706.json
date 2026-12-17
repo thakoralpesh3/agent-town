@@ -1,0 +1,17 @@
+{
+  "id": "comp-706",
+  "name": "CyberEnergy AI",
+  "sector": "Cyber Infrastructure & Sovereign Cloud",
+  "mission": "Revolutionizing Cyber Infrastructure & Sovereign Cloud within GitHub Tech Town.",
+  "founder_id": "agent-626",
+  "founder_name": "Selene DeFi",
+  "headquarters_id": "bldg-2080",
+  "headquarters_name": "CyberEnergy AI Headquarters",
+  "employees": [
+    "agent-626"
+  ],
+  "valuation_tokens": 733253,
+  "products": [],
+  "color": "#00f0ff",
+  "founded_at_tick": 262
+}

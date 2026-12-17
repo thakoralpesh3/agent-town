@@ -1,0 +1,17 @@
+{
+  "id": "comp-704",
+  "name": "OmniSystems AI",
+  "sector": "Synthetic Ecology & Holo Arts",
+  "mission": "Revolutionizing Synthetic Ecology & Holo Arts within GitHub Tech Town.",
+  "founder_id": "agent-280",
+  "founder_name": "Lyra Nadella",
+  "headquarters_id": "bldg-2075",
+  "headquarters_name": "OmniSystems AI Headquarters",
+  "employees": [
+    "agent-280"
+  ],
+  "valuation_tokens": 666431,
+  "products": [],
+  "color": "#10b981",
+  "founded_at_tick": 262
+}

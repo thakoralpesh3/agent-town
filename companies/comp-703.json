@@ -1,0 +1,17 @@
+{
+  "id": "comp-703",
+  "name": "NexusFederation AI",
+  "sector": "Clean Fusion & Superconducting Grid",
+  "mission": "Revolutionizing Clean Fusion & Superconducting Grid within GitHub Tech Town.",
+  "founder_id": "agent-338",
+  "founder_name": "Barbara Perlman",
+  "headquarters_id": "bldg-2074",
+  "headquarters_name": "NexusFederation AI Headquarters",
+  "employees": [
+    "agent-338"
+  ],
+  "valuation_tokens": 256240,
+  "products": [],
+  "color": "#e11d48",
+  "founded_at_tick": 262
+}

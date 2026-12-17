@@ -1,0 +1,17 @@
+{
+  "id": "comp-707",
+  "name": "HyperGenetics AI",
+  "sector": "Neural AI & LLM Systems",
+  "mission": "Revolutionizing Neural AI & LLM Systems within GitHub Tech Town.",
+  "founder_id": "agent-538",
+  "founder_name": "Martin Tinkerer",
+  "headquarters_id": "bldg-2084",
+  "headquarters_name": "HyperGenetics AI Headquarters",
+  "employees": [
+    "agent-538"
+  ],
+  "valuation_tokens": 276103,
+  "products": [],
+  "color": "#ec4899",
+  "founded_at_tick": 263
+}
