@@ -1,0 +1,45 @@
+{
+  "id": "bldg-2114",
+  "name": "Rowan's Tokamak Fusion Reactor Station #62 [AeroMatrix]",
+  "type": "Tokamak Fusion Reactor Station",
+  "position": [
+    -12.7,
+    11.6,
+    -102.0
+  ],
+  "size": [
+    31.9,
+    23.2,
+    33.4
+  ],
+  "color": "#be123c",
+  "builder_id": "agent-507",
+  "builder_name": "Rowan Tinkerer",
+  "district": "Biosphere Reserve & Fusion Grid",
+  "company_id": "comp-354",
+  "company_name": "AeroMatrix",
+  "completion": 1.0,
+  "occupants": [
+    "Rowan Tinkerer"
+  ],
+  "purpose": "Constructed by Rowan Tinkerer for Tokamak Fusion Reactor Station operations",
+  "floors": 4,
+  "capacity": 30,
+  "departments": [
+    "Magnetic Containment Pod",
+    "Superconducting Grid Dispatch",
+    "Plasma Diagnostics"
+  ],
+  "amenities": [
+    "Toroidal Vacuum Chamber",
+    "Cryo-Containment Ring",
+    "Direct Power Feeder"
+  ],
+  "power_consumption_mw": 6.5,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

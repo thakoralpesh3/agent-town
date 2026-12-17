@@ -1,0 +1,17 @@
+{
+  "id": "comp-721",
+  "name": "DeepGenetics AI",
+  "sector": "Synthetic Ecology & Holo Arts",
+  "mission": "Revolutionizing Synthetic Ecology & Holo Arts within GitHub Tech Town.",
+  "founder_id": "agent-444",
+  "founder_name": "Sam Lovelace",
+  "headquarters_id": "bldg-2113",
+  "headquarters_name": "DeepGenetics AI Headquarters",
+  "employees": [
+    "agent-444"
+  ],
+  "valuation_tokens": 711619,
+  "products": [],
+  "color": "#10b981",
+  "founded_at_tick": 266
+}

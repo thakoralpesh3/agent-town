@@ -1,0 +1,44 @@
+{
+  "id": "bldg-2111",
+  "name": "Mary's Cloud Matrix Exchange #79 [SolarNetworks AI]",
+  "type": "Cloud Matrix Exchange",
+  "position": [
+    -61.4,
+    26.7,
+    154.5
+  ],
+  "size": [
+    24.8,
+    53.4,
+    23.2
+  ],
+  "color": "#38bdf8",
+  "builder_id": "agent-111",
+  "builder_name": "Mary Andreessen",
+  "district": "Silicon Central Metropolis",
+  "company_id": "comp-089",
+  "company_name": "SolarNetworks AI",
+  "completion": 1.0,
+  "occupants": [
+    "Mary Andreessen"
+  ],
+  "purpose": "Constructed by Mary Andreessen for Cloud Matrix Exchange operations",
+  "floors": 14,
+  "capacity": 40,
+  "departments": [
+    "Multi-Cluster GitOps",
+    "Distributed DHT Storage",
+    "High-Throughput APIs"
+  ],
+  "amenities": [
+    "Direct Fiber Backbone",
+    "Liquid Immersion Server Racks"
+  ],
+  "power_consumption_mw": 7.8,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

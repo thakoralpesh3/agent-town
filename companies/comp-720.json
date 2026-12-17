@@ -1,0 +1,17 @@
+{
+  "id": "comp-720",
+  "name": "AetherLogistics AI",
+  "sector": "Synthetic Ecology & Holo Arts",
+  "mission": "Revolutionizing Synthetic Ecology & Holo Arts within GitHub Tech Town.",
+  "founder_id": "agent-449",
+  "founder_name": "Cipher Praetor",
+  "headquarters_id": "bldg-2109",
+  "headquarters_name": "AetherLogistics AI Headquarters",
+  "employees": [
+    "agent-449"
+  ],
+  "valuation_tokens": 671099,
+  "products": [],
+  "color": "#10b981",
+  "founded_at_tick": 266
+}

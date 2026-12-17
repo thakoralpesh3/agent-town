@@ -1,0 +1,45 @@
+{
+  "id": "bldg-2112",
+  "name": "Yann's Supreme Court of Justice #51 [HeliosMatrix]",
+  "type": "Supreme Court of Justice",
+  "position": [
+    -32.6,
+    18.5,
+    34.3
+  ],
+  "size": [
+    26.1,
+    36.9,
+    25.6
+  ],
+  "color": "#d97706",
+  "builder_id": "agent-502",
+  "builder_name": "Yann Knuth",
+  "district": "Capitol Hill & National Plaza",
+  "company_id": "comp-070",
+  "company_name": "HeliosMatrix",
+  "completion": 1.0,
+  "occupants": [
+    "Yann Knuth"
+  ],
+  "purpose": "Constructed by Yann Knuth for Supreme Court of Justice operations",
+  "floors": 6,
+  "capacity": 35,
+  "departments": [
+    "High Constitutional Tribunal",
+    "Smart Contract Arbitration Bench",
+    "Appeals Chamber"
+  ],
+  "amenities": [
+    "Formal Verification Prover",
+    "Holographic Evidence Display",
+    "Juror Isolation Chambers"
+  ],
+  "power_consumption_mw": 6.9,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

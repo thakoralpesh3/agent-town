@@ -1,0 +1,46 @@
+{
+  "id": "bldg-2110",
+  "name": "Echo's Hypatia Grand University of Sciences #90 [SynapseVentures]",
+  "type": "Hypatia Grand University of Sciences",
+  "position": [
+    150.0,
+    26.1,
+    -18.8
+  ],
+  "size": [
+    34.1,
+    52.3,
+    38.5
+  ],
+  "color": "#a855f7",
+  "builder_id": "agent-490",
+  "builder_name": "Echo Neumann",
+  "district": "Quantum Science & University Campus",
+  "company_id": "comp-091",
+  "company_name": "SynapseVentures",
+  "completion": 1.0,
+  "occupants": [
+    "Echo Neumann"
+  ],
+  "purpose": "Constructed by Echo Neumann for Hypatia Grand University of Sciences operations",
+  "floors": 9,
+  "capacity": 50,
+  "departments": [
+    "Theoretical Physics",
+    "Autonomous Logic & AI Guild",
+    "Astrophysics",
+    "Material Nanotech"
+  ],
+  "amenities": [
+    "Grand Tiered Amphitheater",
+    "Ancient Algorithm Archive",
+    "Apprentice Research Studios"
+  ],
+  "power_consumption_mw": 8.6,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

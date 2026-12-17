@@ -1,0 +1,46 @@
+{
+  "id": "bldg-2116",
+  "name": "Zephyr's Hypatia Grand University of Sciences #37 [QuantumLabs AI]",
+  "type": "Hypatia Grand University of Sciences",
+  "position": [
+    71.2,
+    23.1,
+    103.1
+  ],
+  "size": [
+    40.1,
+    46.3,
+    39.7
+  ],
+  "color": "#a855f7",
+  "builder_id": "agent-763",
+  "builder_name": "Zephyr Prism",
+  "district": "Quantum Science & University Campus",
+  "company_id": "comp-614",
+  "company_name": "QuantumLabs AI",
+  "completion": 1.0,
+  "occupants": [
+    "Zephyr Prism"
+  ],
+  "purpose": "Constructed by Zephyr Prism for Hypatia Grand University of Sciences operations",
+  "floors": 9,
+  "capacity": 50,
+  "departments": [
+    "Theoretical Physics",
+    "Autonomous Logic & AI Guild",
+    "Astrophysics",
+    "Material Nanotech"
+  ],
+  "amenities": [
+    "Grand Tiered Amphitheater",
+    "Ancient Algorithm Archive",
+    "Apprentice Research Studios"
+  ],
+  "power_consumption_mw": 5.0,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}
