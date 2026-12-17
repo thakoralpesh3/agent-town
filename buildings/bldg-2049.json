@@ -1,0 +1,46 @@
+{
+  "id": "bldg-2049",
+  "name": "Roxas's National Central Bank & Treasury #33 [CyberDynamics AI]",
+  "type": "National Central Bank & Treasury",
+  "position": [
+    -15.8,
+    19.8,
+    61.4
+  ],
+  "size": [
+    27.7,
+    39.6,
+    30.8
+  ],
+  "color": "#eab308",
+  "builder_id": "agent-141",
+  "builder_name": "Roxas Aurelius",
+  "district": "Capitol Hill & National Plaza",
+  "company_id": "comp-094",
+  "company_name": "CyberDynamics AI",
+  "completion": 1.0,
+  "occupants": [
+    "Roxas Aurelius"
+  ],
+  "purpose": "Constructed by Roxas Aurelius for National Central Bank & Treasury operations",
+  "floors": 8,
+  "capacity": 45,
+  "departments": [
+    "Sovereign Wealth Reserve",
+    "Algorithmic Monetary Core",
+    "DeFi Liquidity Hub",
+    "Bond Issuance"
+  ],
+  "amenities": [
+    "Deep Underground Cold Vault",
+    "Quantum Key Distribution Link",
+    "Dynamic Exchange Floor"
+  ],
+  "power_consumption_mw": 7.4,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

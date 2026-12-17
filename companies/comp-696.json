@@ -1,0 +1,17 @@
+{
+  "id": "comp-696",
+  "name": "SynapseFoundry AI",
+  "sector": "Neural AI & LLM Systems",
+  "mission": "Revolutionizing Neural AI & LLM Systems within GitHub Tech Town.",
+  "founder_id": "agent-635",
+  "founder_name": "Sol Odersky",
+  "headquarters_id": "bldg-2059",
+  "headquarters_name": "SynapseFoundry AI Headquarters",
+  "employees": [
+    "agent-635"
+  ],
+  "valuation_tokens": 458364,
+  "products": [],
+  "color": "#ec4899",
+  "founded_at_tick": 259
+}

@@ -1,0 +1,44 @@
+{
+  "id": "bldg-2042",
+  "name": "Marie's Shannon Information Spire #29 [AeroCyber Mobility]",
+  "type": "Shannon Information Spire",
+  "position": [
+    26.3,
+    32.7,
+    112.6
+  ],
+  "size": [
+    17.3,
+    65.4,
+    20.4
+  ],
+  "color": "#0284c7",
+  "builder_id": "agent-022",
+  "builder_name": "Marie Curie",
+  "district": "Silicon Central Metropolis",
+  "company_id": "comp-006",
+  "company_name": "AeroCyber Mobility",
+  "completion": 1.0,
+  "occupants": [
+    "Marie Curie"
+  ],
+  "purpose": "Constructed by Marie Curie for Shannon Information Spire operations",
+  "floors": 12,
+  "capacity": 35,
+  "departments": [
+    "Photonic Switching",
+    "Information Theory Wing",
+    "Network Topologies"
+  ],
+  "amenities": [
+    "Free-Space Optical Transceivers",
+    "Zero-Latency Buffer Pool"
+  ],
+  "power_consumption_mw": 7.8,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

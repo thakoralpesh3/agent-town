@@ -1,0 +1,17 @@
+{
+  "id": "comp-692",
+  "name": "SynapseGenetics AI",
+  "sector": "Quantum Computing & Cryptography",
+  "mission": "Revolutionizing Quantum Computing & Cryptography within GitHub Tech Town.",
+  "founder_id": "agent-420",
+  "founder_name": "Rich Brockman",
+  "headquarters_id": "bldg-2048",
+  "headquarters_name": "SynapseGenetics AI Headquarters",
+  "employees": [
+    "agent-420"
+  ],
+  "valuation_tokens": 668215,
+  "products": [],
+  "color": "#8b5cf6",
+  "founded_at_tick": 258
+}

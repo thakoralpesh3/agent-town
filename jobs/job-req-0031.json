@@ -1,14 +1,14 @@
 {
   "id": "job-req-0031",
-  "role": "Photorealistic 3D Shader Engineer",
-  "category": "AI & Systems",
-  "specialization": "Real-Time Volumetric Urban Visualization",
+  "role": "Urban Bee & Pollinator Mechanist",
+  "category": "Agriculture",
+  "specialization": "Bio-Hybrid Pollination Networks",
   "urgency": "STANDARD",
   "requesting_company": null,
-  "requesting_building": "Photorealistic 3D Shader Engineer Hub",
-  "salary_offered": 15500,
-  "created_at_tick": 257,
+  "requesting_building": "Urban Bee & Pollinator Mechanist Hub",
+  "salary_offered": 13600,
+  "created_at_tick": 258,
   "status": "FILLED",
-  "filled_by_agent_id": "agent-814",
-  "filled_by_agent_name": "Fei-Fei Vaughan"
+  "filled_by_agent_id": "agent-815",
+  "filled_by_agent_name": "Satoshi Sovereign"
 }

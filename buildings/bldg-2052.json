@@ -1,0 +1,45 @@
+{
+  "id": "bldg-2052",
+  "name": "Demis's Cyber Living Township Beta #20 [AetherFederation]",
+  "type": "Cyber Living Township Beta",
+  "position": [
+    -120.2,
+    18.5,
+    -127.3
+  ],
+  "size": [
+    28.8,
+    37.0,
+    30.7
+  ],
+  "color": "#16a34a",
+  "builder_id": "agent-663",
+  "builder_name": "Demis DeFi",
+  "district": "Cyber Living Townships",
+  "company_id": "comp-113",
+  "company_name": "AetherFederation",
+  "completion": 1.0,
+  "occupants": [
+    "Demis DeFi"
+  ],
+  "purpose": "Constructed by Demis DeFi for Cyber Living Township Beta operations",
+  "floors": 7,
+  "capacity": 45,
+  "departments": [
+    "Residential Living",
+    "Private Study Modules",
+    "Biometric Circadian Suites"
+  ],
+  "amenities": [
+    "Living Mycelium Soil Mesh",
+    "Acoustic Noise Cloak",
+    "Community Dining Hall"
+  ],
+  "power_consumption_mw": 6.7,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

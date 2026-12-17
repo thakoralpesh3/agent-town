@@ -1,0 +1,17 @@
+{
+  "id": "comp-694",
+  "name": "NeuroNetworks AI",
+  "sector": "Quantum Computing & Cryptography",
+  "mission": "Revolutionizing Quantum Computing & Cryptography within GitHub Tech Town.",
+  "founder_id": "agent-504",
+  "founder_name": "Diana Armstrong",
+  "headquarters_id": "bldg-2056",
+  "headquarters_name": "NeuroNetworks AI Headquarters",
+  "employees": [
+    "agent-504"
+  ],
+  "valuation_tokens": 164213,
+  "products": [],
+  "color": "#8b5cf6",
+  "founded_at_tick": 259
+}
