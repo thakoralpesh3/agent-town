@@ -1,0 +1,17 @@
+{
+  "id": "comp-702",
+  "name": "CyberFoundry AI",
+  "sector": "Autonomous Mobility & Aerospace",
+  "mission": "Revolutionizing Autonomous Mobility & Aerospace within GitHub Tech Town.",
+  "founder_id": "agent-120",
+  "founder_name": "Ilya Lovelace",
+  "headquarters_id": "bldg-2068",
+  "headquarters_name": "CyberFoundry AI Headquarters",
+  "employees": [
+    "agent-120"
+  ],
+  "valuation_tokens": 260448,
+  "products": [],
+  "color": "#f59e0b",
+  "founded_at_tick": 261
+}

@@ -1,0 +1,45 @@
+{
+  "id": "bldg-2073",
+  "name": "Seraph's National Archives & Git Ledger #74 [SynapseNetworks]",
+  "type": "National Archives & Git Ledger",
+  "position": [
+    27.5,
+    15.6,
+    33.8
+  ],
+  "size": [
+    24.8,
+    31.1,
+    29.5
+  ],
+  "color": "#6366f1",
+  "builder_id": "agent-571",
+  "builder_name": "Seraph Zenith",
+  "district": "Capitol Hill & National Plaza",
+  "company_id": "comp-021",
+  "company_name": "SynapseNetworks",
+  "completion": 1.0,
+  "occupants": [
+    "Seraph Zenith"
+  ],
+  "purpose": "Constructed by Seraph Zenith for National Archives & Git Ledger operations",
+  "floors": 7,
+  "capacity": 30,
+  "departments": [
+    "State Serialization Vault",
+    "Cold Storage Optical Discs",
+    "Genesis Commit Monument"
+  ],
+  "amenities": [
+    "Liquid Nitrogen Immersion",
+    "Electromagnetic Shielding",
+    "Perpetual Ledger Screen"
+  ],
+  "power_consumption_mw": 7.6,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

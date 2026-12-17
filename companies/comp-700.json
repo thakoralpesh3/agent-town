@@ -1,0 +1,17 @@
+{
+  "id": "comp-700",
+  "name": "HyperMatrix AI",
+  "sector": "Quantum Computing & Cryptography",
+  "mission": "Revolutionizing Quantum Computing & Cryptography within GitHub Tech Town.",
+  "founder_id": "agent-360",
+  "founder_name": "Sora Strata",
+  "headquarters_id": "bldg-2066",
+  "headquarters_name": "HyperMatrix AI Headquarters",
+  "employees": [
+    "agent-360"
+  ],
+  "valuation_tokens": 418345,
+  "products": [],
+  "color": "#8b5cf6",
+  "founded_at_tick": 260
+}

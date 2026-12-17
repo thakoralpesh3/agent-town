@@ -1,0 +1,17 @@
+{
+  "id": "comp-699",
+  "name": "CyberNetworks AI",
+  "sector": "Synthetic Ecology & Holo Arts",
+  "mission": "Revolutionizing Synthetic Ecology & Holo Arts within GitHub Tech Town.",
+  "founder_id": "agent-019",
+  "founder_name": "Hestia Nexus",
+  "headquarters_id": "bldg-2064",
+  "headquarters_name": "CyberNetworks AI Headquarters",
+  "employees": [
+    "agent-019"
+  ],
+  "valuation_tokens": 591421,
+  "products": [],
+  "color": "#10b981",
+  "founded_at_tick": 260
+}
