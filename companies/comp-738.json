@@ -1,0 +1,17 @@
+{
+  "id": "comp-738",
+  "name": "SolarFederation AI",
+  "sector": "Nanomedicine & Longevity Biotech",
+  "mission": "Revolutionizing Nanomedicine & Longevity Biotech within GitHub Tech Town.",
+  "founder_id": "agent-048",
+  "founder_name": "Sol Vanguard",
+  "headquarters_id": "bldg-2156",
+  "headquarters_name": "SolarFederation AI Headquarters",
+  "employees": [
+    "agent-048"
+  ],
+  "valuation_tokens": 688996,
+  "products": [],
+  "color": "#ef4444",
+  "founded_at_tick": 273
+}

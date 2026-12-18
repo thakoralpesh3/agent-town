@@ -1,0 +1,45 @@
+{
+  "id": "bldg-2161",
+  "name": "Donald's Cyber Living Township Beta #54 [SolarNetworks]",
+  "type": "Cyber Living Township Beta",
+  "position": [
+    -26.9,
+    14.0,
+    -44.5
+  ],
+  "size": [
+    29.6,
+    28.0,
+    28.9
+  ],
+  "color": "#16a34a",
+  "builder_id": "agent-184",
+  "builder_name": "Donald Foundry",
+  "district": "Cyber Living Townships",
+  "company_id": "comp-050",
+  "company_name": "SolarNetworks",
+  "completion": 1.0,
+  "occupants": [
+    "Donald Foundry"
+  ],
+  "purpose": "Constructed by Donald Foundry for Cyber Living Township Beta operations",
+  "floors": 7,
+  "capacity": 45,
+  "departments": [
+    "Residential Living",
+    "Private Study Modules",
+    "Biometric Circadian Suites"
+  ],
+  "amenities": [
+    "Living Mycelium Soil Mesh",
+    "Acoustic Noise Cloak",
+    "Community Dining Hall"
+  ],
+  "power_consumption_mw": 5.2,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

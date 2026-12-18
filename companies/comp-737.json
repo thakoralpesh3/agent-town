@@ -1,0 +1,17 @@
+{
+  "id": "comp-737",
+  "name": "DeepDynamics AI",
+  "sector": "Quantum Computing & Cryptography",
+  "mission": "Revolutionizing Quantum Computing & Cryptography within GitHub Tech Town.",
+  "founder_id": "agent-636",
+  "founder_name": "Zane Lamport",
+  "headquarters_id": "bldg-2154",
+  "headquarters_name": "DeepDynamics AI Headquarters",
+  "employees": [
+    "agent-636"
+  ],
+  "valuation_tokens": 300378,
+  "products": [],
+  "color": "#8b5cf6",
+  "founded_at_tick": 272
+}

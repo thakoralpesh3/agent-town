@@ -1,0 +1,17 @@
+{
+  "id": "comp-739",
+  "name": "AetherSolutions",
+  "sector": "Neural AI & LLM Systems",
+  "mission": "Revolutionizing Neural AI & LLM Systems within GitHub Tech Town.",
+  "founder_id": "agent-015",
+  "founder_name": "Hypatia Alexandria",
+  "headquarters_id": "bldg-2157",
+  "headquarters_name": "AetherSolutions Headquarters",
+  "employees": [
+    "agent-015"
+  ],
+  "valuation_tokens": 554821,
+  "products": [],
+  "color": "#ec4899",
+  "founded_at_tick": 273
+}

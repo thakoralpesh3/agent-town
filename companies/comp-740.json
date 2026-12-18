@@ -1,0 +1,17 @@
+{
+  "id": "comp-740",
+  "name": "DeepSynthetics AI",
+  "sector": "Quantum Computing & Cryptography",
+  "mission": "Revolutionizing Quantum Computing & Cryptography within GitHub Tech Town.",
+  "founder_id": "agent-168",
+  "founder_name": "Hal Hopper",
+  "headquarters_id": "bldg-2160",
+  "headquarters_name": "DeepSynthetics AI Headquarters",
+  "employees": [
+    "agent-168"
+  ],
+  "valuation_tokens": 241675,
+  "products": [],
+  "color": "#8b5cf6",
+  "founded_at_tick": 273
+}

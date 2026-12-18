@@ -1,0 +1,17 @@
+{
+  "id": "comp-741",
+  "name": "OmniVentures AI",
+  "sector": "Autonomous Mobility & Aerospace",
+  "mission": "Revolutionizing Autonomous Mobility & Aerospace within GitHub Tech Town.",
+  "founder_id": "agent-223",
+  "founder_name": "Zephyr Cartographer",
+  "headquarters_id": "bldg-2162",
+  "headquarters_name": "OmniVentures AI Headquarters",
+  "employees": [
+    "agent-223"
+  ],
+  "valuation_tokens": 350808,
+  "products": [],
+  "color": "#f59e0b",
+  "founded_at_tick": 273
+}

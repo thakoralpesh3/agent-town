@@ -1,0 +1,17 @@
+{
+  "id": "comp-736",
+  "name": "HeliosFederation AI",
+  "sector": "Nanomedicine & Longevity Biotech",
+  "mission": "Revolutionizing Nanomedicine & Longevity Biotech within GitHub Tech Town.",
+  "founder_id": "agent-815",
+  "founder_name": "Satoshi Sovereign",
+  "headquarters_id": "bldg-2152",
+  "headquarters_name": "HeliosFederation AI Headquarters",
+  "employees": [
+    "agent-815"
+  ],
+  "valuation_tokens": 197821,
+  "products": [],
+  "color": "#ef4444",
+  "founded_at_tick": 272
+}
