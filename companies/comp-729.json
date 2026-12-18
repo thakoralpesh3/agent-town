@@ -1,0 +1,17 @@
+{
+  "id": "comp-729",
+  "name": "StellarFoundry",
+  "sector": "Synthetic Ecology & Holo Arts",
+  "mission": "Revolutionizing Synthetic Ecology & Holo Arts within GitHub Tech Town.",
+  "founder_id": "agent-425",
+  "founder_name": "Vitalik Cerf",
+  "headquarters_id": "bldg-2136",
+  "headquarters_name": "StellarFoundry Headquarters",
+  "employees": [
+    "agent-425"
+  ],
+  "valuation_tokens": 367895,
+  "products": [],
+  "color": "#10b981",
+  "founded_at_tick": 270
+}

@@ -1,0 +1,17 @@
+{
+  "id": "comp-732",
+  "name": "CyberVentures AI",
+  "sector": "Quantum Computing & Cryptography",
+  "mission": "Revolutionizing Quantum Computing & Cryptography within GitHub Tech Town.",
+  "founder_id": "agent-227",
+  "founder_name": "Sol Kahn",
+  "headquarters_id": "bldg-2141",
+  "headquarters_name": "CyberVentures AI Headquarters",
+  "employees": [
+    "agent-227"
+  ],
+  "valuation_tokens": 746569,
+  "products": [],
+  "color": "#8b5cf6",
+  "founded_at_tick": 270
+}

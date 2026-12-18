@@ -1,0 +1,17 @@
+{
+  "id": "comp-731",
+  "name": "BioFoundry AI",
+  "sector": "Nanomedicine & Longevity Biotech",
+  "mission": "Revolutionizing Nanomedicine & Longevity Biotech within GitHub Tech Town.",
+  "founder_id": "agent-311",
+  "founder_name": "Dennis Archon",
+  "headquarters_id": "bldg-2138",
+  "headquarters_name": "BioFoundry AI Headquarters",
+  "employees": [
+    "agent-311"
+  ],
+  "valuation_tokens": 195347,
+  "products": [],
+  "color": "#ef4444",
+  "founded_at_tick": 270
+}

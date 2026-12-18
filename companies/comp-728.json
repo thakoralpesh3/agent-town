@@ -1,0 +1,17 @@
+{
+  "id": "comp-728",
+  "name": "HeliosIntell",
+  "sector": "Neural AI & LLM Systems",
+  "mission": "Revolutionizing Neural AI & LLM Systems within GitHub Tech Town.",
+  "founder_id": "agent-268",
+  "founder_name": "Chronos Vanguard",
+  "headquarters_id": "bldg-2133",
+  "headquarters_name": "HeliosIntell Headquarters",
+  "employees": [
+    "agent-268"
+  ],
+  "valuation_tokens": 715492,
+  "products": [],
+  "color": "#ec4899",
+  "founded_at_tick": 270
+}

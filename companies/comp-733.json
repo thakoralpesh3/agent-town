@@ -1,0 +1,17 @@
+{
+  "id": "comp-733",
+  "name": "QuantumLabs AI",
+  "sector": "Cyber Infrastructure & Sovereign Cloud",
+  "mission": "Revolutionizing Cyber Infrastructure & Sovereign Cloud within GitHub Tech Town.",
+  "founder_id": "agent-616",
+  "founder_name": "Brendan Vaughan",
+  "headquarters_id": "bldg-2142",
+  "headquarters_name": "QuantumLabs AI Headquarters",
+  "employees": [
+    "agent-616"
+  ],
+  "valuation_tokens": 736890,
+  "products": [],
+  "color": "#00f0ff",
+  "founded_at_tick": 270
+}

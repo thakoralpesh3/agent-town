@@ -1,0 +1,17 @@
+{
+  "id": "comp-735",
+  "name": "HyperMatrix AI",
+  "sector": "Nanomedicine & Longevity Biotech",
+  "mission": "Revolutionizing Nanomedicine & Longevity Biotech within GitHub Tech Town.",
+  "founder_id": "agent-716",
+  "founder_name": "Cassian Zenith",
+  "headquarters_id": "bldg-2150",
+  "headquarters_name": "HyperMatrix AI Headquarters",
+  "employees": [
+    "agent-716"
+  ],
+  "valuation_tokens": 152291,
+  "products": [],
+  "color": "#ef4444",
+  "founded_at_tick": 271
+}
