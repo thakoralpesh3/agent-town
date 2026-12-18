@@ -1,0 +1,46 @@
+{
+  "id": "bldg-2130",
+  "name": "Marcus's Hypatia Grand University of Sciences #98 [OpenKernel Federation]",
+  "type": "Hypatia Grand University of Sciences",
+  "position": [
+    60.6,
+    20.6,
+    103.5
+  ],
+  "size": [
+    31.8,
+    41.2,
+    39.7
+  ],
+  "color": "#a855f7",
+  "builder_id": "agent-053",
+  "builder_name": "Marcus Lovelace",
+  "district": "Quantum Science & University Campus",
+  "company_id": "comp-002",
+  "company_name": "OpenKernel Federation",
+  "completion": 1.0,
+  "occupants": [
+    "Marcus Lovelace"
+  ],
+  "purpose": "Constructed by Marcus Lovelace for Hypatia Grand University of Sciences operations",
+  "floors": 9,
+  "capacity": 50,
+  "departments": [
+    "Theoretical Physics",
+    "Autonomous Logic & AI Guild",
+    "Astrophysics",
+    "Material Nanotech"
+  ],
+  "amenities": [
+    "Grand Tiered Amphitheater",
+    "Ancient Algorithm Archive",
+    "Apprentice Research Studios"
+  ],
+  "power_consumption_mw": 8.4,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

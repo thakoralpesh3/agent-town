@@ -1,0 +1,17 @@
+{
+  "id": "comp-727",
+  "name": "QuantumSynthetics AI",
+  "sector": "Cyber Infrastructure & Sovereign Cloud",
+  "mission": "Revolutionizing Cyber Infrastructure & Sovereign Cloud within GitHub Tech Town.",
+  "founder_id": "agent-270",
+  "founder_name": "Cyrus Weaver",
+  "headquarters_id": "bldg-2129",
+  "headquarters_name": "QuantumSynthetics AI Headquarters",
+  "employees": [
+    "agent-270"
+  ],
+  "valuation_tokens": 227156,
+  "products": [],
+  "color": "#00f0ff",
+  "founded_at_tick": 269
+}

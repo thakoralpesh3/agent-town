@@ -1,0 +1,17 @@
+{
+  "id": "comp-726",
+  "name": "BioLabs AI",
+  "sector": "Autonomous Mobility & Aerospace",
+  "mission": "Revolutionizing Autonomous Mobility & Aerospace within GitHub Tech Town.",
+  "founder_id": "agent-223",
+  "founder_name": "Zephyr Cartographer",
+  "headquarters_id": "bldg-2127",
+  "headquarters_name": "BioLabs AI Headquarters",
+  "employees": [
+    "agent-223"
+  ],
+  "valuation_tokens": 661165,
+  "products": [],
+  "color": "#f59e0b",
+  "founded_at_tick": 268
+}

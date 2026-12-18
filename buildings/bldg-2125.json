@@ -1,0 +1,44 @@
+{
+  "id": "bldg-2125",
+  "name": "Julian's Cloud Matrix Exchange #96 [StellarNetworks AI]",
+  "type": "Cloud Matrix Exchange",
+  "position": [
+    -66.3,
+    26.2,
+    177.6
+  ],
+  "size": [
+    20.6,
+    52.4,
+    20.3
+  ],
+  "color": "#38bdf8",
+  "builder_id": "agent-101",
+  "builder_name": "Julian Blaze",
+  "district": "Silicon Central Metropolis",
+  "company_id": "comp-599",
+  "company_name": "StellarNetworks AI",
+  "completion": 1.0,
+  "occupants": [
+    "Julian Blaze"
+  ],
+  "purpose": "Constructed by Julian Blaze for Cloud Matrix Exchange operations",
+  "floors": 14,
+  "capacity": 40,
+  "departments": [
+    "Multi-Cluster GitOps",
+    "Distributed DHT Storage",
+    "High-Throughput APIs"
+  ],
+  "amenities": [
+    "Direct Fiber Backbone",
+    "Liquid Immersion Server Racks"
+  ],
+  "power_consumption_mw": 5.0,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

@@ -1,0 +1,45 @@
+{
+  "id": "bldg-2131",
+  "name": "Alexander's Cyber Living Township Alpha #53 [NexusSolutions]",
+  "type": "Cyber Living Township Alpha",
+  "position": [
+    -48.4,
+    14.5,
+    -79.7
+  ],
+  "size": [
+    28.1,
+    28.9,
+    27.2
+  ],
+  "color": "#22c55e",
+  "builder_id": "agent-234",
+  "builder_name": "Alexander Node",
+  "district": "Cyber Living Townships",
+  "company_id": "comp-168",
+  "company_name": "NexusSolutions",
+  "completion": 1.0,
+  "occupants": [
+    "Alexander Node"
+  ],
+  "purpose": "Constructed by Alexander Node for Cyber Living Township Alpha operations",
+  "floors": 7,
+  "capacity": 45,
+  "departments": [
+    "Residential Suites",
+    "Communal Kitchen",
+    "Quiet Meditation Glade"
+  ],
+  "amenities": [
+    "Aero-Garden Balconies",
+    "Induction Recharging Beds",
+    "Filtered Atmosphere"
+  ],
+  "power_consumption_mw": 4.4,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}
