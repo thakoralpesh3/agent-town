@@ -1,0 +1,45 @@
+{
+  "id": "bldg-2164",
+  "name": "Steve's National Archives & Git Ledger #18 [AeroGenetics]",
+  "type": "National Archives & Git Ledger",
+  "position": [
+    -20.8,
+    16.6,
+    16.0
+  ],
+  "size": [
+    26.0,
+    33.2,
+    27.7
+  ],
+  "color": "#6366f1",
+  "builder_id": "agent-085",
+  "builder_name": "Steve Hickey",
+  "district": "Capitol Hill & National Plaza",
+  "company_id": "comp-656",
+  "company_name": "AeroGenetics",
+  "completion": 1.0,
+  "occupants": [
+    "Steve Hickey"
+  ],
+  "purpose": "Constructed by Steve Hickey for National Archives & Git Ledger operations",
+  "floors": 7,
+  "capacity": 30,
+  "departments": [
+    "State Serialization Vault",
+    "Cold Storage Optical Discs",
+    "Genesis Commit Monument"
+  ],
+  "amenities": [
+    "Liquid Nitrogen Immersion",
+    "Electromagnetic Shielding",
+    "Perpetual Ledger Screen"
+  ],
+  "power_consumption_mw": 7.4,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

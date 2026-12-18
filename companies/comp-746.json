@@ -1,0 +1,18 @@
+{
+  "id": "comp-746",
+  "name": "HeliosRobotics AI",
+  "sector": "Neural AI & LLM Systems",
+  "mission": "Revolutionizing Neural AI & LLM Systems within GitHub Tech Town.",
+  "founder_id": "agent-595",
+  "founder_name": "Rich Thompson",
+  "headquarters_id": "bldg-2178",
+  "headquarters_name": "HeliosRobotics AI Headquarters",
+  "employees": [
+    "agent-595",
+    "agent-816"
+  ],
+  "valuation_tokens": 472948,
+  "products": [],
+  "color": "#ec4899",
+  "founded_at_tick": 275
+}

@@ -1,0 +1,46 @@
+{
+  "id": "bldg-2177",
+  "name": "Dennis's National Hospital & Nanomedical Citadel #48 [NeuroLabs AI]",
+  "type": "National Hospital & Nanomedical Citadel",
+  "position": [
+    -130.0,
+    18.7,
+    11.1
+  ],
+  "size": [
+    31.5,
+    37.4,
+    38.2
+  ],
+  "color": "#ef4444",
+  "builder_id": "agent-624",
+  "builder_name": "Dennis Brockman",
+  "district": "Health Citadel & Medical Complex",
+  "company_id": "comp-651",
+  "company_name": "NeuroLabs AI",
+  "completion": 1.0,
+  "occupants": [
+    "Dennis Brockman"
+  ],
+  "purpose": "Constructed by Dennis Brockman for National Hospital & Nanomedical Citadel operations",
+  "floors": 10,
+  "capacity": 55,
+  "departments": [
+    "Emergency Trauma & Triage",
+    "Nanotech Robotic Surgery",
+    "Cellular Regeneration",
+    "Epidemic Control"
+  ],
+  "amenities": [
+    "Rooftop VTOL Helipads",
+    "Cryogenic Stasis Chambers",
+    "Sterile Nanotech Cleanrooms"
+  ],
+  "power_consumption_mw": 5.4,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

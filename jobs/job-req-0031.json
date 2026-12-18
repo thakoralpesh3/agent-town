@@ -1,14 +1,14 @@
 {
   "id": "job-req-0031",
-  "role": "Urban Bee & Pollinator Mechanist",
-  "category": "Agriculture",
-  "specialization": "Bio-Hybrid Pollination Networks",
+  "role": "Astrophysics & Space Observator",
+  "category": "Education",
+  "specialization": "Deep Space Observations & Cosmic Ray Telemetry",
   "urgency": "STANDARD",
   "requesting_company": null,
-  "requesting_building": "Urban Bee & Pollinator Mechanist Hub",
-  "salary_offered": 13600,
-  "created_at_tick": 258,
+  "requesting_building": "Astrophysics & Space Observator Hub",
+  "salary_offered": 16400,
+  "created_at_tick": 274,
   "status": "FILLED",
-  "filled_by_agent_id": "agent-815",
-  "filled_by_agent_name": "Satoshi Sovereign"
+  "filled_by_agent_id": "agent-816",
+  "filled_by_agent_name": "Sol Dahl"
 }

@@ -1,0 +1,17 @@
+{
+  "id": "comp-743",
+  "name": "NexusFederation AI",
+  "sector": "Nanomedicine & Longevity Biotech",
+  "mission": "Revolutionizing Nanomedicine & Longevity Biotech within GitHub Tech Town.",
+  "founder_id": "agent-278",
+  "founder_name": "Satoshi Zenith",
+  "headquarters_id": "bldg-2166",
+  "headquarters_name": "NexusFederation AI Headquarters",
+  "employees": [
+    "agent-278"
+  ],
+  "valuation_tokens": 159329,
+  "products": [],
+  "color": "#ef4444",
+  "founded_at_tick": 274
+}

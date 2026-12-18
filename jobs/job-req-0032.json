@@ -1,14 +1,14 @@
 {
   "id": "job-req-0032",
-  "role": "Chief Town Historian & Git Archivist",
-  "category": "Education",
-  "specialization": "Cultural Heritage & Sovereign Chronicle",
+  "role": "Molecular Nutrition Synthesizer",
+  "category": "Hospitality",
+  "specialization": "Personalized High-Performance Nutrition",
   "urgency": "STANDARD",
   "requesting_company": null,
-  "requesting_building": "Chief Town Historian & Git Archivist Hub",
-  "salary_offered": 14500,
-  "created_at_tick": 109,
+  "requesting_building": "Molecular Nutrition Synthesizer Hub",
+  "salary_offered": 14200,
+  "created_at_tick": 275,
   "status": "FILLED",
-  "filled_by_agent_id": "agent-648",
-  "filled_by_agent_name": "Nick Mason"
+  "filled_by_agent_id": "agent-817",
+  "filled_by_agent_name": "Mary Szabo"
 }

@@ -1,0 +1,45 @@
+{
+  "id": "bldg-2174",
+  "name": "Dorothy's Grand Astronomical Observatory #18 [SynapseSynthetics AI]",
+  "type": "Grand Astronomical Observatory",
+  "position": [
+    59.9,
+    20.6,
+    28.3
+  ],
+  "size": [
+    22.5,
+    41.2,
+    22.1
+  ],
+  "color": "#c084fc",
+  "builder_id": "agent-127",
+  "builder_name": "Dorothy Meridian",
+  "district": "Quantum Science & University Campus",
+  "company_id": "comp-057",
+  "company_name": "SynapseSynthetics AI",
+  "completion": 1.0,
+  "occupants": [
+    "Dorothy Meridian"
+  ],
+  "purpose": "Constructed by Dorothy Meridian for Grand Astronomical Observatory operations",
+  "floors": 6,
+  "capacity": 25,
+  "departments": [
+    "Deep Space Spectroscopy",
+    "Gravitational Wave Monitoring",
+    "Exoplanet Atmosphere Lab"
+  ],
+  "amenities": [
+    "Rotating Dome Cupola",
+    "Cryo-Cooled Optical Telescope",
+    "Direct Spaceport Link"
+  ],
+  "power_consumption_mw": 5.9,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

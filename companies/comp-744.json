@@ -1,0 +1,17 @@
+{
+  "id": "comp-744",
+  "name": "CyberSolutions AI",
+  "sector": "Neural AI & LLM Systems",
+  "mission": "Revolutionizing Neural AI & LLM Systems within GitHub Tech Town.",
+  "founder_id": "agent-206",
+  "founder_name": "Cassian Hopper",
+  "headquarters_id": "bldg-2168",
+  "headquarters_name": "CyberSolutions AI Headquarters",
+  "employees": [
+    "agent-206"
+  ],
+  "valuation_tokens": 713655,
+  "products": [],
+  "color": "#ec4899",
+  "founded_at_tick": 274
+}

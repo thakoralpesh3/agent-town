@@ -1,0 +1,17 @@
+{
+  "id": "comp-742",
+  "name": "AetherMatrix AI",
+  "sector": "Neural AI & LLM Systems",
+  "mission": "Revolutionizing Neural AI & LLM Systems within GitHub Tech Town.",
+  "founder_id": "agent-611",
+  "founder_name": "Edsger Thorne",
+  "headquarters_id": "bldg-2165",
+  "headquarters_name": "AetherMatrix AI Headquarters",
+  "employees": [
+    "agent-611"
+  ],
+  "valuation_tokens": 499999,
+  "products": [],
+  "color": "#ec4899",
+  "founded_at_tick": 274
+}
