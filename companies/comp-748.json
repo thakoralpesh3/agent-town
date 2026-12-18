@@ -1,0 +1,18 @@
+{
+  "id": "comp-748",
+  "name": "StellarDynamics AI",
+  "sector": "Nanomedicine & Longevity Biotech",
+  "mission": "Revolutionizing Nanomedicine & Longevity Biotech within GitHub Tech Town.",
+  "founder_id": "agent-316",
+  "founder_name": "Talia Li",
+  "headquarters_id": "bldg-2180",
+  "headquarters_name": "StellarDynamics AI Headquarters",
+  "employees": [
+    "agent-316",
+    "agent-817"
+  ],
+  "valuation_tokens": 711214,
+  "products": [],
+  "color": "#ef4444",
+  "founded_at_tick": 276
+}

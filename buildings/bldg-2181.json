@@ -1,0 +1,45 @@
+{
+  "id": "bldg-2181",
+  "name": "Leon's Autonomous Vehicle Mega-Plant #12 [PrismRobotics]",
+  "type": "Autonomous Vehicle Mega-Plant",
+  "position": [
+    111.8,
+    14.6,
+    -178.1
+  ],
+  "size": [
+    38.1,
+    29.1,
+    35.9
+  ],
+  "color": "#f59e0b",
+  "builder_id": "agent-749",
+  "builder_name": "Leon Thorne",
+  "district": "Industrial Harbor & Transit Hub",
+  "company_id": "comp-554",
+  "company_name": "PrismRobotics",
+  "completion": 1.0,
+  "occupants": [
+    "Leon Thorne"
+  ],
+  "purpose": "Constructed by Leon Thorne for Autonomous Vehicle Mega-Plant operations",
+  "floors": 5,
+  "capacity": 40,
+  "departments": [
+    "Robotic Chassis Stamping",
+    "Avionics Calibration",
+    "Induction Drive Assembly"
+  ],
+  "amenities": [
+    "Automated Gantry Cranes",
+    "High-Speed Induction Dyno Track",
+    "Paint Spray Booths"
+  ],
+  "power_consumption_mw": 3.3,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

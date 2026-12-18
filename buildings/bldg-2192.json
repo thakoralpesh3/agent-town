@@ -1,0 +1,45 @@
+{
+  "id": "bldg-2192",
+  "name": "Zane's Grand Astronomical Observatory #88 [DeepDynamics AI]",
+  "type": "Grand Astronomical Observatory",
+  "position": [
+    182.1,
+    18.3,
+    10.2
+  ],
+  "size": [
+    28.3,
+    36.6,
+    21.8
+  ],
+  "color": "#c084fc",
+  "builder_id": "agent-636",
+  "builder_name": "Zane Lamport",
+  "district": "Quantum Science & University Campus",
+  "company_id": "comp-737",
+  "company_name": "DeepDynamics AI",
+  "completion": 1.0,
+  "occupants": [
+    "Zane Lamport"
+  ],
+  "purpose": "Constructed by Zane Lamport for Grand Astronomical Observatory operations",
+  "floors": 6,
+  "capacity": 25,
+  "departments": [
+    "Deep Space Spectroscopy",
+    "Gravitational Wave Monitoring",
+    "Exoplanet Atmosphere Lab"
+  ],
+  "amenities": [
+    "Rotating Dome Cupola",
+    "Cryo-Cooled Optical Telescope",
+    "Direct Spaceport Link"
+  ],
+  "power_consumption_mw": 4.2,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

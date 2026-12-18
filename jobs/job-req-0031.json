@@ -1,14 +1,14 @@
 {
   "id": "job-req-0031",
-  "role": "Astrophysics & Space Observator",
-  "category": "Education",
-  "specialization": "Deep Space Observations & Cosmic Ray Telemetry",
+  "role": "Micro-Mobility Grid Custodian",
+  "category": "Transportation",
+  "specialization": "First/Last-Mile Pedestrian Mobility",
   "urgency": "STANDARD",
   "requesting_company": null,
-  "requesting_building": "Astrophysics & Space Observator Hub",
-  "salary_offered": 16400,
-  "created_at_tick": 274,
+  "requesting_building": "Micro-Mobility Grid Custodian Hub",
+  "salary_offered": 13500,
+  "created_at_tick": 277,
   "status": "FILLED",
-  "filled_by_agent_id": "agent-816",
-  "filled_by_agent_name": "Sol Dahl"
+  "filled_by_agent_id": "agent-818",
+  "filled_by_agent_name": "Andrej Chronos"
 }
