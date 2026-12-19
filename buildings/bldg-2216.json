@@ -1,0 +1,45 @@
+{
+  "id": "bldg-2216",
+  "name": "Lyra's Hydroponic Agricultural Biodome #47 [OmniSystems AI]",
+  "type": "Hydroponic Agricultural Biodome",
+  "position": [
+    -29.8,
+    9.3,
+    -188.2
+  ],
+  "size": [
+    37.7,
+    18.6,
+    36.7
+  ],
+  "color": "#16a34a",
+  "builder_id": "agent-280",
+  "builder_name": "Lyra Nadella",
+  "district": "Biosphere Reserve & Fusion Grid",
+  "company_id": "comp-704",
+  "company_name": "OmniSystems AI",
+  "completion": 1.0,
+  "occupants": [
+    "Lyra Nadella"
+  ],
+  "purpose": "Constructed by Lyra Nadella for Hydroponic Agricultural Biodome operations",
+  "floors": 3,
+  "capacity": 35,
+  "departments": [
+    "Vertical Aeroponics Towers",
+    "Nutrient Mist Laboratory",
+    "Photosynthesis Optimization"
+  ],
+  "amenities": [
+    "Geodesic Glass Dome",
+    "Automated Harvesting Gantry",
+    "Micro-Climate Regulators"
+  ],
+  "power_consumption_mw": 5.9,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

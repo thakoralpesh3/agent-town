@@ -1,0 +1,46 @@
+{
+  "id": "bldg-2222",
+  "name": "Tim's National Central Bank & Treasury #47 [CyberGenetics]",
+  "type": "National Central Bank & Treasury",
+  "position": [
+    32.1,
+    17.6,
+    -14.7
+  ],
+  "size": [
+    34.6,
+    35.2,
+    27.4
+  ],
+  "color": "#eab308",
+  "builder_id": "agent-487",
+  "builder_name": "Tim Cerf",
+  "district": "Capitol Hill & National Plaza",
+  "company_id": "comp-048",
+  "company_name": "CyberGenetics",
+  "completion": 1.0,
+  "occupants": [
+    "Tim Cerf"
+  ],
+  "purpose": "Constructed by Tim Cerf for National Central Bank & Treasury operations",
+  "floors": 8,
+  "capacity": 45,
+  "departments": [
+    "Sovereign Wealth Reserve",
+    "Algorithmic Monetary Core",
+    "DeFi Liquidity Hub",
+    "Bond Issuance"
+  ],
+  "amenities": [
+    "Deep Underground Cold Vault",
+    "Quantum Key Distribution Link",
+    "Dynamic Exchange Floor"
+  ],
+  "power_consumption_mw": 6.1,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

@@ -1,0 +1,17 @@
+{
+  "id": "comp-758",
+  "name": "NeuroIntell AI",
+  "sector": "Synthetic Ecology & Holo Arts",
+  "mission": "Revolutionizing Synthetic Ecology & Holo Arts within GitHub Tech Town.",
+  "founder_id": "agent-170",
+  "founder_name": "Seraph Finney",
+  "headquarters_id": "bldg-2225",
+  "headquarters_name": "NeuroIntell AI Headquarters",
+  "employees": [
+    "agent-170"
+  ],
+  "valuation_tokens": 718645,
+  "products": [],
+  "color": "#10b981",
+  "founded_at_tick": 283
+}

@@ -1,0 +1,17 @@
+{
+  "id": "comp-757",
+  "name": "PrismIntell AI",
+  "sector": "Quantum Computing & Cryptography",
+  "mission": "Revolutionizing Quantum Computing & Cryptography within GitHub Tech Town.",
+  "founder_id": "agent-429",
+  "founder_name": "Sol Vanguard",
+  "headquarters_id": "bldg-2221",
+  "headquarters_name": "PrismIntell AI Headquarters",
+  "employees": [
+    "agent-429"
+  ],
+  "valuation_tokens": 203010,
+  "products": [],
+  "color": "#8b5cf6",
+  "founded_at_tick": 282
+}
