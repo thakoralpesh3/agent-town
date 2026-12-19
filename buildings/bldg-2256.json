@@ -1,0 +1,44 @@
+{
+  "id": "bldg-2256",
+  "name": "Demis's Biosphere Atmospheric Scrubber #81 [DeepDynamics AI]",
+  "type": "Biosphere Atmospheric Scrubber",
+  "position": [
+    45.0,
+    18.2,
+    -135.3
+  ],
+  "size": [
+    19.2,
+    36.3,
+    19.4
+  ],
+  "color": "#10b981",
+  "builder_id": "agent-413",
+  "builder_name": "Demis Cyber",
+  "district": "Biosphere Reserve & Fusion Grid",
+  "company_id": "comp-517",
+  "company_name": "DeepDynamics AI",
+  "completion": 1.0,
+  "occupants": [
+    "Demis Cyber"
+  ],
+  "purpose": "Constructed by Demis Cyber for Biosphere Atmospheric Scrubber operations",
+  "floors": 5,
+  "capacity": 20,
+  "departments": [
+    "Direct Air Carbon Extraction",
+    "Electrostatic Particle Filtration",
+    "Ozone Layer Balancing"
+  ],
+  "amenities": [
+    "Solid Sorbent Absorption Towers",
+    "Clean Air Exhaust Jets"
+  ],
+  "power_consumption_mw": 7.1,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

@@ -1,0 +1,17 @@
+{
+  "id": "comp-767",
+  "name": "BioEnergy AI",
+  "sector": "Nanomedicine & Longevity Biotech",
+  "mission": "Revolutionizing Nanomedicine & Longevity Biotech within GitHub Tech Town.",
+  "founder_id": "agent-784",
+  "founder_name": "Sam Core",
+  "headquarters_id": "bldg-2253",
+  "headquarters_name": "BioEnergy AI Headquarters",
+  "employees": [
+    "agent-784"
+  ],
+  "valuation_tokens": 326504,
+  "products": [],
+  "color": "#ef4444",
+  "founded_at_tick": 286
+}

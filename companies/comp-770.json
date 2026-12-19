@@ -1,0 +1,17 @@
+{
+  "id": "comp-770",
+  "name": "ChronoVentures AI",
+  "sector": "Cyber Infrastructure & Sovereign Cloud",
+  "mission": "Revolutionizing Cyber Infrastructure & Sovereign Cloud within GitHub Tech Town.",
+  "founder_id": "agent-164",
+  "founder_name": "Leon Torvalds",
+  "headquarters_id": "bldg-2258",
+  "headquarters_name": "ChronoVentures AI Headquarters",
+  "employees": [
+    "agent-164"
+  ],
+  "valuation_tokens": 388088,
+  "products": [],
+  "color": "#00f0ff",
+  "founded_at_tick": 287
+}

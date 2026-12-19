@@ -1,0 +1,17 @@
+{
+  "id": "comp-771",
+  "name": "ApexEnergy AI",
+  "sector": "Neural AI & LLM Systems",
+  "mission": "Revolutionizing Neural AI & LLM Systems within GitHub Tech Town.",
+  "founder_id": "agent-793",
+  "founder_name": "Sylvia Aurelius",
+  "headquarters_id": "bldg-2259",
+  "headquarters_name": "ApexEnergy AI Headquarters",
+  "employees": [
+    "agent-793"
+  ],
+  "valuation_tokens": 465232,
+  "products": [],
+  "color": "#ec4899",
+  "founded_at_tick": 287
+}

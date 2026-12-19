@@ -1,0 +1,17 @@
+{
+  "id": "comp-772",
+  "name": "StellarVentures AI",
+  "sector": "Neural AI & LLM Systems",
+  "mission": "Revolutionizing Neural AI & LLM Systems within GitHub Tech Town.",
+  "founder_id": "agent-470",
+  "founder_name": "Orion Prism",
+  "headquarters_id": "bldg-2267",
+  "headquarters_name": "StellarVentures AI Headquarters",
+  "employees": [
+    "agent-470"
+  ],
+  "valuation_tokens": 357430,
+  "products": [],
+  "color": "#ec4899",
+  "founded_at_tick": 287
+}

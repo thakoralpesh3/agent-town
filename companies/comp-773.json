@@ -1,0 +1,17 @@
+{
+  "id": "comp-773",
+  "name": "OmniFoundry",
+  "sector": "Synthetic Ecology & Holo Arts",
+  "mission": "Revolutionizing Synthetic Ecology & Holo Arts within GitHub Tech Town.",
+  "founder_id": "agent-593",
+  "founder_name": "Corin Lamport",
+  "headquarters_id": "bldg-2269",
+  "headquarters_name": "OmniFoundry Headquarters",
+  "employees": [
+    "agent-593"
+  ],
+  "valuation_tokens": 623003,
+  "products": [],
+  "color": "#10b981",
+  "founded_at_tick": 287
+}

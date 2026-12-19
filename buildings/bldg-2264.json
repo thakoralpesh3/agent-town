@@ -1,0 +1,47 @@
+{
+  "id": "bldg-2264",
+  "name": "Steve's Sovereign Capitol Building #96 [CyberLogistics AI]",
+  "type": "Sovereign Capitol Building",
+  "position": [
+    -5.5,
+    18.2,
+    63.3
+  ],
+  "size": [
+    41.1,
+    36.3,
+    35.8
+  ],
+  "color": "#f59e0b",
+  "builder_id": "agent-324",
+  "builder_name": "Steve Smith",
+  "district": "Capitol Hill & National Plaza",
+  "company_id": "comp-453",
+  "company_name": "CyberLogistics AI",
+  "completion": 1.0,
+  "occupants": [
+    "Steve Smith"
+  ],
+  "purpose": "Constructed by Steve Smith for Sovereign Capitol Building operations",
+  "floors": 9,
+  "capacity": 60,
+  "departments": [
+    "Chancellery Chamber",
+    "Parliamentary Hall",
+    "Constitutional Archives",
+    "Diplomatic Reception"
+  ],
+  "amenities": [
+    "Grand Rotunda Dome",
+    "Illuminated Colonnes",
+    "Sovereign Seal Hall",
+    "Secure Treaty Escrow"
+  ],
+  "power_consumption_mw": 4.3,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

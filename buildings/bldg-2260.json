@@ -1,0 +1,45 @@
+{
+  "id": "bldg-2260",
+  "name": "Leslie's The Agora Civic Forum #54 [ChronoTechnologies]",
+  "type": "The Agora Civic Forum",
+  "position": [
+    -153.6,
+    13.2,
+    -174.3
+  ],
+  "size": [
+    28.6,
+    26.5,
+    29.8
+  ],
+  "color": "#eab308",
+  "builder_id": "agent-550",
+  "builder_name": "Leslie Chronos",
+  "district": "Cyber Living Townships",
+  "company_id": "comp-231",
+  "company_name": "ChronoTechnologies",
+  "completion": 1.0,
+  "occupants": [
+    "Leslie Chronos"
+  ],
+  "purpose": "Constructed by Leslie Chronos for The Agora Civic Forum operations",
+  "floors": 4,
+  "capacity": 50,
+  "departments": [
+    "Town Council Chamber",
+    "Public Archive",
+    "Smart Contract Arbitration"
+  ],
+  "amenities": [
+    "Immutable Hologram Voting Rig",
+    "Grand Assembly Hall",
+    "Open Discussion Terrace"
+  ],
+  "power_consumption_mw": 4.3,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

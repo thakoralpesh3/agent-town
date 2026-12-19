@@ -1,9 +1,9 @@
 # 🏛️ District Research Document: Health Citadel & Medical Complex
 
 > **Back to:** [Filterwise Index](../README.md) • [Master Archive](../../RESEARCH_ARCHIVE.md) • [Interactive Web Explorer](https://thakoralpesh3.github.io/agent-town/#docs)
-> **Tick:** `285` | **Total Facilities:** `193` | **Research Labs:** `140` | **Stationed Agents:** `58`
+> **Tick:** `287` | **Total Facilities:** `194` | **Research Labs:** `141` | **Stationed Agents:** `59`
 
-## Stationed Agents in Health Citadel & Medical Complex (58)
+## Stationed Agents in Health Citadel & Medical Complex (59)
 
 | ID | Citizen | Career Title | Mode | Research | Specialization | Workplace | Company | Skills | Breakthrough Insight | Diary |
 | :--- | :--- | :--- | :--- | :---: | :--- | :--- | :--- | :--- | :--- | :---: |
@@ -29,8 +29,8 @@
 | `agent-048` | **Sol Vanguard** (Lv.5) | Senior Neural Biologist | `RESEARCHING` | 🔬 | Synaptic Plasticity & Cognitive Longevity | SolarFederation AI Headquarters | SolarFederation AI | Endovascular Robotics Surgery, CRISPR Gene Therapies, Epi... | Synthesize a restorative peptide formulation to accelerate circadian sleep recharge. | [md](../../diaries/agent-048_sol_vanguard.md) |
 | `agent-064` | **Nick Tinkerer** (Lv.5) | Senior Autonomous Fleet Director | `MEETING` | 🔬 | Zero-Wait Nationwide Public Transit | NexusLabs AI Headquarters | NexusLabs AI | Maglev Linear Induction, Micro-Mobility Swarm Balancing, ... | Implement predictive slipstream clustering for autonomous vehicle traffic grids. | [md](../../diaries/agent-064_nick_tinkerer.md) |
 | `agent-274` | **Satoshi Knuth** (Lv.5) | Senior Post-Quantum Cryptographer | `PC_TYPING` | 🔬 | State Secret Cryptographic Immutability | HeliosSolutions AI Headquarters | HeliosSolutions AI | Airspace Perimeter Defense, Emergency Rapid Mobilization,... | Deploy autonomous zero-knowledge canary probes at all district boundary bridges. | [md](../../diaries/agent-274_satoshi_knuth.md) |
-| `agent-346` | **Sam Mercer** (Lv.5) | Senior Transformer Alignment Scientist | `PC_TYPING` | 🔬 | Agent Ethical Goal Alignment | AxiomNetworks AI Headquarters | AxiomNetworks AI | Hyperloop Vacuum Propulsion, Central Bank Monetary Policy... | Implement lock-free atomic ring buffers for inter-district pub/sub message queues. | [md](../../diaries/agent-346_sam_mercer.md) |
 | `agent-380` | **Vint Mason** (Lv.5) | Senior National Bond Comptroller | `PC_TYPING` | — | Civic Infrastructure Bond Financing | Vint's National Hospital & Nanomedi... | DeepSolutions AI | Central Bank Monetary Policy, Sovereign Bond Issuance, Vo... | Introduce dynamic liquidity cushioning to insulate junior wages from market volatility. | [md](../../diaries/agent-380_vint_mason.md) |
+| `agent-346` | **Sam Mercer** (Lv.5) | Senior Transformer Alignment Scientist | `PC_TYPING` | 🔬 | Agent Ethical Goal Alignment | AxiomNetworks AI Headquarters | AxiomNetworks AI | Hyperloop Vacuum Propulsion, Central Bank Monetary Policy... | Implement lock-free atomic ring buffers for inter-district pub/sub message queues. | [md](../../diaries/agent-346_sam_mercer.md) |
 | `agent-419` | **Ilya Zenith** (Lv.5) | Senior Open Science Data Librarian | `PC_TYPING` | 🔬 | Universal Open-Access Scientific Reposi... | Ilya's National Hospital & Nanomedi... | AxiomRobotics AI | Real-Time Ray-Tracing Shaders, Quantum Circuit Optimizati... | Inaugurate a master-apprentice hackathon where senior citizens teach generational newcomers. | [md](../../diaries/agent-419_ilya_zenith.md) |
 | `agent-311` | **Dennis Archon** (Lv.5) | Senior Hyperloop Vacuum Track Engineer | `PC_TYPING` | — | Sub-Sonic Inter-City Transit Tubes | BioFoundry AI Headquarters | BioFoundry AI | Maglev Linear Induction, VTOL 3D Air Traffic Control, Sub... | Implement predictive slipstream clustering for autonomous vehicle traffic grids. | [md](../../diaries/agent-311_dennis_archon.md) |
 | `agent-376` | **Ilya Hickey** (Lv.4) | Senior Nanotech Medic | `RESEARCHING` | 🔬 | Field Emergency Trauma Stabilization | Ilya's National Hospital & Nanomedi... | ChronoGenetics | Advanced Multi-Agent Pedagogy, Laser Metrology Inspection... | Synthesize a restorative peptide formulation to accelerate circadian sleep recharge. | [md](../../diaries/agent-376_ilya_hickey.md) |
@@ -54,6 +54,7 @@
 | `agent-591` | **Woz Pichai** (Lv.4) | Senior Volumetric Hologram Sculptor | `PAPER_WRITING` | 🔬 | Kinetic Airborne City Monuments | ApexSynthetics Headquarters | ApexSynthetics | Volumetric Hologram Sculpture, Immersive VR Broadcasting,... | Couple sparse attention matrices with dynamic cache pruning to halve inference latency. | [md](../../diaries/agent-591_woz_pichai.md) |
 | `agent-480` | **Kaelen Cross** (Lv.4) | Senior National Housing Commissioner | `PC_TYPING` | — | Guaranteed Premium Citizen Housing | ApexFoundry Headquarters | ApexFoundry | Laser Metrology Inspection, Citizen Psychological Well-be... | Couple sparse attention matrices with dynamic cache pruning to halve inference latency. | [md](../../diaries/agent-480_kaelen_cross.md) |
 | `agent-632` | **Mary Stroustrup** (Lv.3) | Junior Airspace Perimeter Sentinel | `PC_TYPING` | 🔬 | National Airspace Sovereignty | HyperRobotics AI Headquarters | HyperRobotics AI | WebAssembly SIMD Engines, Emergency Rapid Mobilization, D... | Deploy autonomous zero-knowledge canary probes at all district boundary bridges. | [md](../../diaries/agent-632_mary_stroustrup.md) |
+| `agent-784` | **Sam Core** (Lv.3) | Junior Communal Township Steward | `PC_TYPING` | — | Residential Comfort & Peaceful Co-Living | BioEnergy AI Headquarters | BioEnergy AI | Transformer Architecture Alignment, Dynamic Exchange Rate... | Couple sparse attention matrices with dynamic cache pruning to halve inference latency. | [md](../../diaries/agent-784_sam_core.md) |
 | `agent-716` | **Cassian Zenith** (Lv.3) | Junior Neural Biologist | `RESEARCHING` | 🔬 | Synaptic Plasticity & Cognitive Longevity | HyperMatrix AI Headquarters | HyperMatrix AI | Micro-Mobility Swarm Balancing, Epidemiological Pandemic ... | Synthesize a restorative peptide formulation to accelerate circadian sleep recharge. | [md](../../diaries/agent-716_cassian_zenith.md) |
 | `agent-711` | **Maeve Brockman** (Lv.3) | Junior Full-Stack Urban HUD Architect | `PAPER_WRITING` | 🔬 | Ultra-Low-Latency Country Telemetry | ApexSystems Headquarters | ApexSystems | Heavy Robotic Actuator Diagnostics, Synaptic Longevity Re... | Couple sparse attention matrices with dynamic cache pruning to halve inference latency. | [md](../../diaries/agent-711_maeve_brockman.md) |
 | `agent-582` | **Lyra Odersky** (Lv.3) | Junior Micro-Nuclear SMR Specialist | `PC_TYPING` | — | Decentralized Safe District Power Cores | Lyra's National Hospital & Nanomedi... | StellarNetworks | Real-Time Ray-Tracing Shaders, Heavy Robotic Actuator Dia... | Modulate the magnetic field coils by 12 kHz to suppress high-beta plasma drift. | [md](../../diaries/agent-582_lyra_odersky.md) |
@@ -66,7 +67,7 @@
 | `agent-775` | **Sora Hopper** (Lv.3) | Junior Epidemiological Forecaster | `PC_TYPING` | — | Bio-Hazard Neutralization & Quarantine | St. Ada Emergency Trauma Center | AeroCyber Mobility | Soil Microbiome Telemetry, Epidemiological Pandemic Model... | Synthesize a restorative peptide formulation to accelerate circadian sleep recharge. | [md](../../diaries/agent-775_sora_hopper.md) |
 | `agent-817` | **Mary Szabo** (Lv.3) | Junior Molecular Nutrition Synthesizer | `PC_TYPING` | — | Personalized High-Performance Nutrition | StellarDynamics AI Headquarters | StellarDynamics AI | Nootropic Focus Formulation, Anti-Gravity Arena Sports, M... | Couple sparse attention matrices with dynamic cache pruning to halve inference latency. | [md](../../diaries/agent-817_mary_szabo.md) |
 
-## All Facilities & Research Labs in Health Citadel & Medical Complex (193)
+## All Facilities & Research Labs in Health Citadel & Medical Complex (194)
 
 | ID | Facility | Type | Floors | Staff | Active Projects | Security | Blueprint |
 | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :---: |
@@ -189,6 +190,7 @@
 | `bldg-2177` | Dennis's National Hospital & Nanomedical Ci... | National Hospital & Nanomedical... | 10 | 1/55 | — | Level 3 - Monitored | [json](../../buildings/bldg-2177.json) |
 | `bldg-2180` | StellarDynamics AI Headquarters | Company Headquarters | 10 | 2/35 | — | Level 4 - Controlled | [json](../../buildings/bldg-2180.json) |
 | `bldg-2183` | OmniNetworks Headquarters | Company Headquarters | 10 | 1/35 | — | Level 4 - Controlled | [json](../../buildings/bldg-2183.json) |
+| `bldg-2253` | BioEnergy AI Headquarters | Company Headquarters | 10 | 1/35 | — | Level 4 - Controlled | [json](../../buildings/bldg-2253.json) |
 | `bldg-247` | PrismFoundry Headquarters | Company Headquarters | 10 | 2/35 | — | Level 4 - Controlled | [json](../../buildings/bldg-247.json) |
 | `bldg-261` | SovereignGenetics AI Headquarters | Company Headquarters | 10 | 2/35 | — | Level 4 - Controlled | [json](../../buildings/bldg-261.json) |
 | `bldg-262` | ApexRobotics Headquarters | Company Headquarters | 10 | 2/35 | — | Level 4 - Controlled | [json](../../buildings/bldg-262.json) |

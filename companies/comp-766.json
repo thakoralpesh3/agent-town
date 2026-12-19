@@ -1,0 +1,17 @@
+{
+  "id": "comp-766",
+  "name": "OmniNetworks AI",
+  "sector": "Cyber Infrastructure & Sovereign Cloud",
+  "mission": "Revolutionizing Cyber Infrastructure & Sovereign Cloud within GitHub Tech Town.",
+  "founder_id": "agent-203",
+  "founder_name": "Sam Berners-Lee",
+  "headquarters_id": "bldg-2252",
+  "headquarters_name": "OmniNetworks AI Headquarters",
+  "employees": [
+    "agent-203"
+  ],
+  "valuation_tokens": 497373,
+  "products": [],
+  "color": "#00f0ff",
+  "founded_at_tick": 286
+}

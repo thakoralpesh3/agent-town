@@ -1,0 +1,17 @@
+{
+  "id": "comp-768",
+  "name": "ApexSystems AI",
+  "sector": "Quantum Computing & Cryptography",
+  "mission": "Revolutionizing Quantum Computing & Cryptography within GitHub Tech Town.",
+  "founder_id": "agent-223",
+  "founder_name": "Zephyr Cartographer",
+  "headquarters_id": "bldg-2254",
+  "headquarters_name": "ApexSystems AI Headquarters",
+  "employees": [
+    "agent-223"
+  ],
+  "valuation_tokens": 218376,
+  "products": [],
+  "color": "#8b5cf6",
+  "founded_at_tick": 286
+}

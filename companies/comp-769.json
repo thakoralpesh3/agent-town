@@ -1,0 +1,17 @@
+{
+  "id": "comp-769",
+  "name": "HyperIntell AI",
+  "sector": "Autonomous Mobility & Aerospace",
+  "mission": "Revolutionizing Autonomous Mobility & Aerospace within GitHub Tech Town.",
+  "founder_id": "agent-357",
+  "founder_name": "Evander Finney",
+  "headquarters_id": "bldg-2257",
+  "headquarters_name": "HyperIntell AI Headquarters",
+  "employees": [
+    "agent-357"
+  ],
+  "valuation_tokens": 572002,
+  "products": [],
+  "color": "#f59e0b",
+  "founded_at_tick": 286
+}
