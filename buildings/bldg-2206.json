@@ -1,0 +1,45 @@
+{
+  "id": "bldg-2206",
+  "name": "Kira's Grand Astronomical Observatory #92 [ApexDynamics]",
+  "type": "Grand Astronomical Observatory",
+  "position": [
+    128.3,
+    18.5,
+    15.3
+  ],
+  "size": [
+    24.7,
+    37.0,
+    27.0
+  ],
+  "color": "#c084fc",
+  "builder_id": "agent-207",
+  "builder_name": "Kira Core",
+  "district": "Quantum Science & University Campus",
+  "company_id": "comp-034",
+  "company_name": "ApexDynamics",
+  "completion": 1.0,
+  "occupants": [
+    "Kira Core"
+  ],
+  "purpose": "Constructed by Kira Core for Grand Astronomical Observatory operations",
+  "floors": 6,
+  "capacity": 25,
+  "departments": [
+    "Deep Space Spectroscopy",
+    "Gravitational Wave Monitoring",
+    "Exoplanet Atmosphere Lab"
+  ],
+  "amenities": [
+    "Rotating Dome Cupola",
+    "Cryo-Cooled Optical Telescope",
+    "Direct Spaceport Link"
+  ],
+  "power_consumption_mw": 8.0,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

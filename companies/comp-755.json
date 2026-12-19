@@ -1,0 +1,17 @@
+{
+  "id": "comp-755",
+  "name": "NeuroIntell",
+  "sector": "Synthetic Ecology & Holo Arts",
+  "mission": "Revolutionizing Synthetic Ecology & Holo Arts within GitHub Tech Town.",
+  "founder_id": "agent-789",
+  "founder_name": "Evander Sagan",
+  "headquarters_id": "bldg-2213",
+  "headquarters_name": "NeuroIntell Headquarters",
+  "employees": [
+    "agent-789"
+  ],
+  "valuation_tokens": 225555,
+  "products": [],
+  "color": "#10b981",
+  "founded_at_tick": 281
+}

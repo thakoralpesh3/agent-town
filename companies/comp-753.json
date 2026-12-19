@@ -1,0 +1,18 @@
+{
+  "id": "comp-753",
+  "name": "StellarRobotics AI",
+  "sector": "Neural AI & LLM Systems",
+  "mission": "Revolutionizing Neural AI & LLM Systems within GitHub Tech Town.",
+  "founder_id": "agent-767",
+  "founder_name": "Ronan Armstrong",
+  "headquarters_id": "bldg-2209",
+  "headquarters_name": "StellarRobotics AI Headquarters",
+  "employees": [
+    "agent-767",
+    "agent-819"
+  ],
+  "valuation_tokens": 453090,
+  "products": [],
+  "color": "#ec4899",
+  "founded_at_tick": 281
+}

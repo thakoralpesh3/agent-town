@@ -1,14 +1,14 @@
 {
   "id": "job-req-0031",
-  "role": "Material Science Nanotechnologist",
+  "role": "Chief Town Historian & Git Archivist",
   "category": "Education",
-  "specialization": "Superconducting Room-Temp Metamaterials",
+  "specialization": "Cultural Heritage & Sovereign Chronicle",
   "urgency": "STANDARD",
   "requesting_company": null,
-  "requesting_building": "Material Science Nanotechnologist Hub",
-  "salary_offered": 16800,
-  "created_at_tick": 278,
+  "requesting_building": "Chief Town Historian & Git Archivist Hub",
+  "salary_offered": 14500,
+  "created_at_tick": 281,
   "status": "FILLED",
-  "filled_by_agent_id": "agent-819",
-  "filled_by_agent_name": "Noam Lovelace"
+  "filled_by_agent_id": "agent-820",
+  "filled_by_agent_name": "Linus Frost"
 }

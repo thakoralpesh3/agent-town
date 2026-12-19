@@ -1,0 +1,45 @@
+{
+  "id": "bldg-2215",
+  "name": "Rob's Hydroponic Agricultural Biodome #82 [StellarLabs]",
+  "type": "Hydroponic Agricultural Biodome",
+  "position": [
+    7.3,
+    11.5,
+    -197.3
+  ],
+  "size": [
+    34.8,
+    22.9,
+    35.4
+  ],
+  "color": "#16a34a",
+  "builder_id": "agent-721",
+  "builder_name": "Rob Perlman",
+  "district": "Biosphere Reserve & Fusion Grid",
+  "company_id": "comp-009",
+  "company_name": "StellarLabs",
+  "completion": 1.0,
+  "occupants": [
+    "Rob Perlman"
+  ],
+  "purpose": "Constructed by Rob Perlman for Hydroponic Agricultural Biodome operations",
+  "floors": 3,
+  "capacity": 35,
+  "departments": [
+    "Vertical Aeroponics Towers",
+    "Nutrient Mist Laboratory",
+    "Photosynthesis Optimization"
+  ],
+  "amenities": [
+    "Geodesic Glass Dome",
+    "Automated Harvesting Gantry",
+    "Micro-Climate Regulators"
+  ],
+  "power_consumption_mw": 6.2,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

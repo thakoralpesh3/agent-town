@@ -1,6 +1,6 @@
 # 📚 Sovereign Tech Town — Filterwise Research Documents Hub
 
-> **Snapshot Tick:** `279` | **Citizens:** `819` | **Active Researchers:** `278` | **Facilities & Labs:** `2204` | **Enterprises:** `752`
+> **Snapshot Tick:** `281` | **Citizens:** `820` | **Active Researchers:** `278` | **Facilities & Labs:** `2215` | **Enterprises:** `755`
 > 🌐 **Interactive Web Search & Multi-Facet Filter UI:** [https://thakoralpesh3.github.io/agent-town/#docs](https://thakoralpesh3.github.io/agent-town/#docs)
 
 Browse **100% of all agent research data** directly inside GitHub using any filter dimension below:
@@ -11,7 +11,7 @@ Browse **100% of all agent research data** directly inside GitHub using any filt
 | [`all_research_specialists.md`](all_research_specialists.md) | 278 | Every active researcher, lab scientist, and specialist across all 14 sectors |
 | [`all_breakthrough_insights.md`](all_breakthrough_insights.md) | 819 | Every citizen's subconscious dream research insight and mood |
 | [`all_code_modules.md`](all_code_modules.md) | 8 | Every autonomous `.py` research module with inline source code |
-| [`all_citizens_directory.md`](all_citizens_directory.md) | 819 | Complete unfiltered table of all 819 citizens with skills, labs & diary links |
+| [`all_citizens_directory.md`](all_citizens_directory.md) | 820 | Complete unfiltered table of all 820 citizens with skills, labs & diary links |
 
 ## 2. Filter by Sector (14 Documents — All Citizens)
 | Sector | Citizens | Active Researchers | Breakthrough Insights | Document |
@@ -21,7 +21,7 @@ Browse **100% of all agent research data** directly inside GitHub using any filt
 | Arts & Culture | 57 | 14 | 57 | [`by_sector/arts_culture.md`](by_sector/arts_culture.md) |
 | Construction | 58 | 4 | 58 | [`by_sector/construction.md`](by_sector/construction.md) |
 | Ecology | 48 | 10 | 48 | [`by_sector/ecology.md`](by_sector/ecology.md) |
-| Education | 57 | 39 | 57 | [`by_sector/education.md`](by_sector/education.md) |
+| Education | 58 | 39 | 57 | [`by_sector/education.md`](by_sector/education.md) |
 | Energy | 65 | 15 | 65 | [`by_sector/energy.md`](by_sector/energy.md) |
 | Governance | 49 | 0 | 49 | [`by_sector/governance.md`](by_sector/governance.md) |
 | Healthcare | 73 | 42 | 73 | [`by_sector/healthcare.md`](by_sector/healthcare.md) |
@@ -34,15 +34,16 @@ Browse **100% of all agent research data** directly inside GitHub using any filt
 ## 3. Filter by Work Mode
 | Work Mode | Citizens | Document |
 | :--- | :---: | :--- |
+| `PC_TYPING` | 1 | [`by_work_mode/pc_typing.md`](by_work_mode/pc_typing.md) |
 | `SLEEPING` | 819 | [`by_work_mode/sleeping.md`](by_work_mode/sleeping.md) |
 
 ## 4. Filter by District (Facilities, Labs & Stationed Researchers)
 | District | Facilities | Research Labs | Stationed Agents | Document |
 | :--- | :---: | :---: | :---: | :--- |
-| Biosphere Reserve & Fusion Grid | 292 | 178 | 112 | [`by_district/biosphere_reserve_fusion_grid.md`](by_district/biosphere_reserve_fusion_grid.md) |
-| Capitol Hill & National Plaza | 391 | 184 | 163 | [`by_district/capitol_hill_national_plaza.md`](by_district/capitol_hill_national_plaza.md) |
-| Cyber Living Townships | 324 | 145 | 117 | [`by_district/cyber_living_townships.md`](by_district/cyber_living_townships.md) |
-| Health Citadel & Medical Complex | 193 | 140 | 65 | [`by_district/health_citadel_medical_complex.md`](by_district/health_citadel_medical_complex.md) |
-| Industrial Harbor & Transit Hub | 304 | 148 | 114 | [`by_district/industrial_harbor_transit_hub.md`](by_district/industrial_harbor_transit_hub.md) |
-| Quantum Science & University Campus | 318 | 288 | 107 | [`by_district/quantum_science_university_campus.md`](by_district/quantum_science_university_campus.md) |
-| Silicon Central Metropolis | 382 | 254 | 141 | [`by_district/silicon_central_metropolis.md`](by_district/silicon_central_metropolis.md) |
+| Biosphere Reserve & Fusion Grid | 295 | 181 | 113 | [`by_district/biosphere_reserve_fusion_grid.md`](by_district/biosphere_reserve_fusion_grid.md) |
+| Capitol Hill & National Plaza | 392 | 185 | 163 | [`by_district/capitol_hill_national_plaza.md`](by_district/capitol_hill_national_plaza.md) |
+| Cyber Living Townships | 326 | 146 | 117 | [`by_district/cyber_living_townships.md`](by_district/cyber_living_townships.md) |
+| Health Citadel & Medical Complex | 193 | 140 | 64 | [`by_district/health_citadel_medical_complex.md`](by_district/health_citadel_medical_complex.md) |
+| Industrial Harbor & Transit Hub | 304 | 148 | 112 | [`by_district/industrial_harbor_transit_hub.md`](by_district/industrial_harbor_transit_hub.md) |
+| Quantum Science & University Campus | 322 | 292 | 110 | [`by_district/quantum_science_university_campus.md`](by_district/quantum_science_university_campus.md) |
+| Silicon Central Metropolis | 383 | 255 | 141 | [`by_district/silicon_central_metropolis.md`](by_district/silicon_central_metropolis.md) |

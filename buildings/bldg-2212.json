@@ -1,0 +1,45 @@
+{
+  "id": "bldg-2212",
+  "name": "Yann's Grand Astronomical Observatory #83 [TerraMatrix AI]",
+  "type": "Grand Astronomical Observatory",
+  "position": [
+    166.7,
+    19.7,
+    104.5
+  ],
+  "size": [
+    23.4,
+    39.5,
+    24.3
+  ],
+  "color": "#c084fc",
+  "builder_id": "agent-718",
+  "builder_name": "Yann Hickey",
+  "district": "Quantum Science & University Campus",
+  "company_id": "comp-671",
+  "company_name": "TerraMatrix AI",
+  "completion": 1.0,
+  "occupants": [
+    "Yann Hickey"
+  ],
+  "purpose": "Constructed by Yann Hickey for Grand Astronomical Observatory operations",
+  "floors": 6,
+  "capacity": 25,
+  "departments": [
+    "Deep Space Spectroscopy",
+    "Gravitational Wave Monitoring",
+    "Exoplanet Atmosphere Lab"
+  ],
+  "amenities": [
+    "Rotating Dome Cupola",
+    "Cryo-Cooled Optical Telescope",
+    "Direct Spaceport Link"
+  ],
+  "power_consumption_mw": 6.3,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}
