@@ -1,14 +1,14 @@
 {
   "id": "job-req-0031",
-  "role": "Micro-Mobility Grid Custodian",
-  "category": "Transportation",
-  "specialization": "First/Last-Mile Pedestrian Mobility",
+  "role": "Material Science Nanotechnologist",
+  "category": "Education",
+  "specialization": "Superconducting Room-Temp Metamaterials",
   "urgency": "STANDARD",
   "requesting_company": null,
-  "requesting_building": "Micro-Mobility Grid Custodian Hub",
-  "salary_offered": 13500,
-  "created_at_tick": 277,
+  "requesting_building": "Material Science Nanotechnologist Hub",
+  "salary_offered": 16800,
+  "created_at_tick": 278,
   "status": "FILLED",
-  "filled_by_agent_id": "agent-818",
-  "filled_by_agent_name": "Andrej Chronos"
+  "filled_by_agent_id": "agent-819",
+  "filled_by_agent_name": "Noam Lovelace"
 }
