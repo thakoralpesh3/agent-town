@@ -1,0 +1,17 @@
+{
+  "id": "comp-759",
+  "name": "ChronoEnergy AI",
+  "sector": "Cyber Infrastructure & Sovereign Cloud",
+  "mission": "Revolutionizing Cyber Infrastructure & Sovereign Cloud within GitHub Tech Town.",
+  "founder_id": "agent-226",
+  "founder_name": "Kira Sterling",
+  "headquarters_id": "bldg-2230",
+  "headquarters_name": "ChronoEnergy AI Headquarters",
+  "employees": [
+    "agent-226"
+  ],
+  "valuation_tokens": 452312,
+  "products": [],
+  "color": "#00f0ff",
+  "founded_at_tick": 284
+}

@@ -1,0 +1,17 @@
+{
+  "id": "comp-763",
+  "name": "SolarFederation AI",
+  "sector": "Quantum Computing & Cryptography",
+  "mission": "Revolutionizing Quantum Computing & Cryptography within GitHub Tech Town.",
+  "founder_id": "agent-163",
+  "founder_name": "Satya Turing",
+  "headquarters_id": "bldg-2240",
+  "headquarters_name": "SolarFederation AI Headquarters",
+  "employees": [
+    "agent-163"
+  ],
+  "valuation_tokens": 488211,
+  "products": [],
+  "color": "#8b5cf6",
+  "founded_at_tick": 285
+}

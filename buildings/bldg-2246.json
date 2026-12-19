@@ -1,0 +1,46 @@
+{
+  "id": "bldg-2246",
+  "name": "Helios's National Central Bank & Treasury #34 [NeuroRobotics AI]",
+  "type": "National Central Bank & Treasury",
+  "position": [
+    -36.7,
+    23.7,
+    9.1
+  ],
+  "size": [
+    30.9,
+    47.3,
+    27.7
+  ],
+  "color": "#eab308",
+  "builder_id": "agent-609",
+  "builder_name": "Helios Murati",
+  "district": "Capitol Hill & National Plaza",
+  "company_id": "comp-310",
+  "company_name": "NeuroRobotics AI",
+  "completion": 1.0,
+  "occupants": [
+    "Helios Murati"
+  ],
+  "purpose": "Constructed by Helios Murati for National Central Bank & Treasury operations",
+  "floors": 8,
+  "capacity": 45,
+  "departments": [
+    "Sovereign Wealth Reserve",
+    "Algorithmic Monetary Core",
+    "DeFi Liquidity Hub",
+    "Bond Issuance"
+  ],
+  "amenities": [
+    "Deep Underground Cold Vault",
+    "Quantum Key Distribution Link",
+    "Dynamic Exchange Floor"
+  ],
+  "power_consumption_mw": 7.7,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

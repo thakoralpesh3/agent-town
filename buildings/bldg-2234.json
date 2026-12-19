@@ -1,0 +1,44 @@
+{
+  "id": "bldg-2234",
+  "name": "Aria's Drone Logistics Freight Port #40 [StellarSystems]",
+  "type": "Drone Logistics Freight Port",
+  "position": [
+    145.5,
+    16.5,
+    -172.8
+  ],
+  "size": [
+    27.4,
+    33.0,
+    29.2
+  ],
+  "color": "#ea580c",
+  "builder_id": "agent-300",
+  "builder_name": "Aria Flux",
+  "district": "Industrial Harbor & Transit Hub",
+  "company_id": "comp-668",
+  "company_name": "StellarSystems",
+  "completion": 1.0,
+  "occupants": [
+    "Aria Flux"
+  ],
+  "purpose": "Constructed by Aria Flux for Drone Logistics Freight Port operations",
+  "floors": 6,
+  "capacity": 30,
+  "departments": [
+    "High-Bay Parcel Storage",
+    "VTOL Drone Launchpads",
+    "Airspace Radar Control"
+  ],
+  "amenities": [
+    "Multi-Tier Rooftop Launch Grids",
+    "Inductive Rapid Charging Docks"
+  ],
+  "power_consumption_mw": 4.2,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

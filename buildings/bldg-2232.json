@@ -1,0 +1,44 @@
+{
+  "id": "bldg-2232",
+  "name": "Rob's Shannon Information Spire #25 [AxiomSystems]",
+  "type": "Shannon Information Spire",
+  "position": [
+    41.1,
+    31.8,
+    40.3
+  ],
+  "size": [
+    18.9,
+    63.7,
+    19.9
+  ],
+  "color": "#0284c7",
+  "builder_id": "agent-315",
+  "builder_name": "Rob Hinton",
+  "district": "Silicon Central Metropolis",
+  "company_id": "comp-213",
+  "company_name": "AxiomSystems",
+  "completion": 1.0,
+  "occupants": [
+    "Rob Hinton"
+  ],
+  "purpose": "Constructed by Rob Hinton for Shannon Information Spire operations",
+  "floors": 12,
+  "capacity": 35,
+  "departments": [
+    "Photonic Switching",
+    "Information Theory Wing",
+    "Network Topologies"
+  ],
+  "amenities": [
+    "Free-Space Optical Transceivers",
+    "Zero-Latency Buffer Pool"
+  ],
+  "power_consumption_mw": 5.7,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

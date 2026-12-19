@@ -1,0 +1,45 @@
+{
+  "id": "bldg-2243",
+  "name": "Vector's National Archives & Git Ledger #12 [NeuroFoundry]",
+  "type": "National Archives & Git Ledger",
+  "position": [
+    -9.7,
+    20.0,
+    64.7
+  ],
+  "size": [
+    24.0,
+    40.0,
+    25.3
+  ],
+  "color": "#6366f1",
+  "builder_id": "agent-798",
+  "builder_name": "Vector Armstrong",
+  "district": "Capitol Hill & National Plaza",
+  "company_id": "comp-611",
+  "company_name": "NeuroFoundry",
+  "completion": 1.0,
+  "occupants": [
+    "Vector Armstrong"
+  ],
+  "purpose": "Constructed by Vector Armstrong for National Archives & Git Ledger operations",
+  "floors": 7,
+  "capacity": 30,
+  "departments": [
+    "State Serialization Vault",
+    "Cold Storage Optical Discs",
+    "Genesis Commit Monument"
+  ],
+  "amenities": [
+    "Liquid Nitrogen Immersion",
+    "Electromagnetic Shielding",
+    "Perpetual Ledger Screen"
+  ],
+  "power_consumption_mw": 2.6,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

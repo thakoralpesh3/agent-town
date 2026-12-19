@@ -1,0 +1,44 @@
+{
+  "id": "bldg-2238",
+  "name": "Bob's Quantum Logic Foundry #50 [SynapseSynthetics]",
+  "type": "Quantum Logic Foundry",
+  "position": [
+    155.9,
+    13.9,
+    22.7
+  ],
+  "size": [
+    26.0,
+    27.8,
+    30.3
+  ],
+  "color": "#8b5cf6",
+  "builder_id": "agent-483",
+  "builder_name": "Bob Hinton",
+  "district": "Quantum Science & University Campus",
+  "company_id": "comp-013",
+  "company_name": "SynapseSynthetics",
+  "completion": 1.0,
+  "occupants": [
+    "Bob Hinton"
+  ],
+  "purpose": "Constructed by Bob Hinton for Quantum Logic Foundry operations",
+  "floors": 6,
+  "capacity": 30,
+  "departments": [
+    "Topological Qubit Design",
+    "Lattice Cryptography",
+    "Quantum Error Correction"
+  ],
+  "amenities": [
+    "Milli-Kelvin Dilution Refrigerators",
+    "Superconducting Shielded Vault"
+  ],
+  "power_consumption_mw": 4.8,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

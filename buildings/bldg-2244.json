@@ -1,0 +1,45 @@
+{
+  "id": "bldg-2244",
+  "name": "Dennis's Supreme Court of Justice #94 [OmniSolutions]",
+  "type": "Supreme Court of Justice",
+  "position": [
+    51.2,
+    15.0,
+    0.3
+  ],
+  "size": [
+    28.2,
+    30.1,
+    28.8
+  ],
+  "color": "#d97706",
+  "builder_id": "agent-292",
+  "builder_name": "Dennis Sutskever",
+  "district": "Capitol Hill & National Plaza",
+  "company_id": "comp-041",
+  "company_name": "OmniSolutions",
+  "completion": 1.0,
+  "occupants": [
+    "Dennis Sutskever"
+  ],
+  "purpose": "Constructed by Dennis Sutskever for Supreme Court of Justice operations",
+  "floors": 6,
+  "capacity": 35,
+  "departments": [
+    "High Constitutional Tribunal",
+    "Smart Contract Arbitration Bench",
+    "Appeals Chamber"
+  ],
+  "amenities": [
+    "Formal Verification Prover",
+    "Holographic Evidence Display",
+    "Juror Isolation Chambers"
+  ],
+  "power_consumption_mw": 6.5,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}
