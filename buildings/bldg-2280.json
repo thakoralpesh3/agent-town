@@ -1,0 +1,44 @@
+{
+  "id": "bldg-2280",
+  "name": "Sylvia's Drone Logistics Freight Port #48 [NeuroLabs AI]",
+  "type": "Drone Logistics Freight Port",
+  "position": [
+    135.2,
+    15.2,
+    -152.8
+  ],
+  "size": [
+    26.8,
+    30.4,
+    29.3
+  ],
+  "color": "#ea580c",
+  "builder_id": "agent-410",
+  "builder_name": "Sylvia Vex",
+  "district": "Industrial Harbor & Transit Hub",
+  "company_id": "comp-670",
+  "company_name": "NeuroLabs AI",
+  "completion": 1.0,
+  "occupants": [
+    "Sylvia Vex"
+  ],
+  "purpose": "Constructed by Sylvia Vex for Drone Logistics Freight Port operations",
+  "floors": 6,
+  "capacity": 30,
+  "departments": [
+    "High-Bay Parcel Storage",
+    "VTOL Drone Launchpads",
+    "Airspace Radar Control"
+  ],
+  "amenities": [
+    "Multi-Tier Rooftop Launch Grids",
+    "Inductive Rapid Charging Docks"
+  ],
+  "power_consumption_mw": 6.9,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

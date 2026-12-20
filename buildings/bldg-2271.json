@@ -1,0 +1,46 @@
+{
+  "id": "bldg-2271",
+  "name": "Dennis's National Central Bank & Treasury #19 [DeepGenetics AI]",
+  "type": "National Central Bank & Treasury",
+  "position": [
+    46.8,
+    18.9,
+    -58.8
+  ],
+  "size": [
+    32.4,
+    37.9,
+    35.4
+  ],
+  "color": "#eab308",
+  "builder_id": "agent-624",
+  "builder_name": "Dennis Brockman",
+  "district": "Capitol Hill & National Plaza",
+  "company_id": "comp-754",
+  "company_name": "DeepGenetics AI",
+  "completion": 1.0,
+  "occupants": [
+    "Dennis Brockman"
+  ],
+  "purpose": "Constructed by Dennis Brockman for National Central Bank & Treasury operations",
+  "floors": 8,
+  "capacity": 45,
+  "departments": [
+    "Sovereign Wealth Reserve",
+    "Algorithmic Monetary Core",
+    "DeFi Liquidity Hub",
+    "Bond Issuance"
+  ],
+  "amenities": [
+    "Deep Underground Cold Vault",
+    "Quantum Key Distribution Link",
+    "Dynamic Exchange Floor"
+  ],
+  "power_consumption_mw": 6.3,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

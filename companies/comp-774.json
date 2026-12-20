@@ -1,0 +1,17 @@
+{
+  "id": "comp-774",
+  "name": "CyberTechnologies AI",
+  "sector": "Autonomous Mobility & Aerospace",
+  "mission": "Revolutionizing Autonomous Mobility & Aerospace within GitHub Tech Town.",
+  "founder_id": "agent-570",
+  "founder_name": "Cassian Prism",
+  "headquarters_id": "bldg-2270",
+  "headquarters_name": "CyberTechnologies AI Headquarters",
+  "employees": [
+    "agent-570"
+  ],
+  "valuation_tokens": 734752,
+  "products": [],
+  "color": "#f59e0b",
+  "founded_at_tick": 288
+}

@@ -1,14 +1,14 @@
 {
   "id": "job-req-0031",
-  "role": "Chief Town Historian & Git Archivist",
-  "category": "Education",
-  "specialization": "Cultural Heritage & Sovereign Chronicle",
+  "role": "Head of State & Chancellor",
+  "category": "Governance",
+  "specialization": "National Policy & Republic Cohesion",
   "urgency": "STANDARD",
   "requesting_company": null,
-  "requesting_building": "Chief Town Historian & Git Archivist Hub",
-  "salary_offered": 14500,
-  "created_at_tick": 281,
+  "requesting_building": "Head of State & Chancellor Hub",
+  "salary_offered": 20000,
+  "created_at_tick": 289,
   "status": "FILLED",
-  "filled_by_agent_id": "agent-820",
-  "filled_by_agent_name": "Linus Frost"
+  "filled_by_agent_id": "agent-821",
+  "filled_by_agent_name": "Vitalik Glitch"
 }

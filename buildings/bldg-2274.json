@@ -1,0 +1,44 @@
+{
+  "id": "bldg-2274",
+  "name": "Barbara's Quantum Logic Foundry #86 [AeroSynthetics]",
+  "type": "Quantum Logic Foundry",
+  "position": [
+    90.5,
+    13.0,
+    12.0
+  ],
+  "size": [
+    31.0,
+    26.0,
+    31.0
+  ],
+  "color": "#8b5cf6",
+  "builder_id": "agent-596",
+  "builder_name": "Barbara Johnson",
+  "district": "Quantum Science & University Campus",
+  "company_id": "comp-140",
+  "company_name": "AeroSynthetics",
+  "completion": 1.0,
+  "occupants": [
+    "Barbara Johnson"
+  ],
+  "purpose": "Constructed by Barbara Johnson for Quantum Logic Foundry operations",
+  "floors": 6,
+  "capacity": 30,
+  "departments": [
+    "Topological Qubit Design",
+    "Lattice Cryptography",
+    "Quantum Error Correction"
+  ],
+  "amenities": [
+    "Milli-Kelvin Dilution Refrigerators",
+    "Superconducting Shielded Vault"
+  ],
+  "power_consumption_mw": 2.8,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

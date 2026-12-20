@@ -1,0 +1,17 @@
+{
+  "id": "comp-777",
+  "name": "AetherSystems",
+  "sector": "Neural AI & LLM Systems",
+  "mission": "Revolutionizing Neural AI & LLM Systems within GitHub Tech Town.",
+  "founder_id": "agent-409",
+  "founder_name": "Thorne Odersky",
+  "headquarters_id": "bldg-2276",
+  "headquarters_name": "AetherSystems Headquarters",
+  "employees": [
+    "agent-409"
+  ],
+  "valuation_tokens": 591846,
+  "products": [],
+  "color": "#ec4899",
+  "founded_at_tick": 288
+}

@@ -1,0 +1,45 @@
+{
+  "id": "bldg-2273",
+  "name": "Brian's Tokamak Fusion Reactor Station #12 [ChronoLabs]",
+  "type": "Tokamak Fusion Reactor Station",
+  "position": [
+    53.3,
+    11.7,
+    -192.5
+  ],
+  "size": [
+    29.1,
+    23.4,
+    32.8
+  ],
+  "color": "#be123c",
+  "builder_id": "agent-146",
+  "builder_name": "Brian Jackson",
+  "district": "Biosphere Reserve & Fusion Grid",
+  "company_id": "comp-074",
+  "company_name": "ChronoLabs",
+  "completion": 1.0,
+  "occupants": [
+    "Brian Jackson"
+  ],
+  "purpose": "Constructed by Brian Jackson for Tokamak Fusion Reactor Station operations",
+  "floors": 4,
+  "capacity": 30,
+  "departments": [
+    "Magnetic Containment Pod",
+    "Superconducting Grid Dispatch",
+    "Plasma Diagnostics"
+  ],
+  "amenities": [
+    "Toroidal Vacuum Chamber",
+    "Cryo-Containment Ring",
+    "Direct Power Feeder"
+  ],
+  "power_consumption_mw": 5.1,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

@@ -1,0 +1,17 @@
+{
+  "id": "comp-775",
+  "name": "SynapseDynamics AI",
+  "sector": "Synthetic Ecology & Holo Arts",
+  "mission": "Revolutionizing Synthetic Ecology & Holo Arts within GitHub Tech Town.",
+  "founder_id": "agent-438",
+  "founder_name": "Leslie Buterin",
+  "headquarters_id": "bldg-2272",
+  "headquarters_name": "SynapseDynamics AI Headquarters",
+  "employees": [
+    "agent-438"
+  ],
+  "valuation_tokens": 430550,
+  "products": [],
+  "color": "#10b981",
+  "founded_at_tick": 288
+}
