@@ -1,0 +1,17 @@
+{
+  "id": "comp-812",
+  "name": "ApexFederation AI",
+  "sector": "Cyber Infrastructure & Sovereign Cloud",
+  "mission": "Revolutionizing Cyber Infrastructure & Sovereign Cloud within GitHub Tech Town.",
+  "founder_id": "agent-318",
+  "founder_name": "Echo Jackson",
+  "headquarters_id": "bldg-2365",
+  "headquarters_name": "ApexFederation AI Headquarters",
+  "employees": [
+    "agent-318"
+  ],
+  "valuation_tokens": 255659,
+  "products": [],
+  "color": "#00f0ff",
+  "founded_at_tick": 299
+}

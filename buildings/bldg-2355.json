@@ -1,0 +1,45 @@
+{
+  "id": "bldg-2355",
+  "name": "Alan's Cyber Living Township Beta #22 [BioMatrix]",
+  "type": "Cyber Living Township Beta",
+  "position": [
+    -54.6,
+    16.9,
+    -160.5
+  ],
+  "size": [
+    23.8,
+    33.8,
+    30.1
+  ],
+  "color": "#16a34a",
+  "builder_id": "agent-613",
+  "builder_name": "Alan Neumann",
+  "district": "Cyber Living Townships",
+  "company_id": "comp-063",
+  "company_name": "BioMatrix",
+  "completion": 1.0,
+  "occupants": [
+    "Alan Neumann"
+  ],
+  "purpose": "Constructed by Alan Neumann for Cyber Living Township Beta operations",
+  "floors": 7,
+  "capacity": 45,
+  "departments": [
+    "Residential Living",
+    "Private Study Modules",
+    "Biometric Circadian Suites"
+  ],
+  "amenities": [
+    "Living Mycelium Soil Mesh",
+    "Acoustic Noise Cloak",
+    "Community Dining Hall"
+  ],
+  "power_consumption_mw": 6.1,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

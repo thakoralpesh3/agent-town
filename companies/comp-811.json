@@ -1,0 +1,17 @@
+{
+  "id": "comp-811",
+  "name": "OmniEnergy AI",
+  "sector": "Autonomous Mobility & Aerospace",
+  "mission": "Revolutionizing Autonomous Mobility & Aerospace within GitHub Tech Town.",
+  "founder_id": "agent-143",
+  "founder_name": "Darian Karpathy",
+  "headquarters_id": "bldg-2363",
+  "headquarters_name": "OmniEnergy AI Headquarters",
+  "employees": [
+    "agent-143"
+  ],
+  "valuation_tokens": 344717,
+  "products": [],
+  "color": "#f59e0b",
+  "founded_at_tick": 299
+}

@@ -1,0 +1,17 @@
+{
+  "id": "comp-810",
+  "name": "SolarGenetics AI",
+  "sector": "Synthetic Ecology & Holo Arts",
+  "mission": "Revolutionizing Synthetic Ecology & Holo Arts within GitHub Tech Town.",
+  "founder_id": "agent-634",
+  "founder_name": "Liora Knuth",
+  "headquarters_id": "bldg-2360",
+  "headquarters_name": "SolarGenetics AI Headquarters",
+  "employees": [
+    "agent-634"
+  ],
+  "valuation_tokens": 636757,
+  "products": [],
+  "color": "#10b981",
+  "founded_at_tick": 299
+}

@@ -1,0 +1,44 @@
+{
+  "id": "bldg-2358",
+  "name": "Alan's Cloud Matrix Exchange #13 [SolarNetworks]",
+  "type": "Cloud Matrix Exchange",
+  "position": [
+    -45.4,
+    22.2,
+    115.0
+  ],
+  "size": [
+    24.6,
+    44.4,
+    20.2
+  ],
+  "color": "#38bdf8",
+  "builder_id": "agent-788",
+  "builder_name": "Alan Foundry",
+  "district": "Silicon Central Metropolis",
+  "company_id": "comp-050",
+  "company_name": "SolarNetworks",
+  "completion": 1.0,
+  "occupants": [
+    "Alan Foundry"
+  ],
+  "purpose": "Constructed by Alan Foundry for Cloud Matrix Exchange operations",
+  "floors": 14,
+  "capacity": 40,
+  "departments": [
+    "Multi-Cluster GitOps",
+    "Distributed DHT Storage",
+    "High-Throughput APIs"
+  ],
+  "amenities": [
+    "Direct Fiber Backbone",
+    "Liquid Immersion Server Racks"
+  ],
+  "power_consumption_mw": 5.5,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

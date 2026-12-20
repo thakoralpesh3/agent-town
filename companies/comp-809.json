@@ -1,0 +1,17 @@
+{
+  "id": "comp-809",
+  "name": "SolarIntell AI",
+  "sector": "Autonomous Mobility & Aerospace",
+  "mission": "Revolutionizing Autonomous Mobility & Aerospace within GitHub Tech Town.",
+  "founder_id": "agent-101",
+  "founder_name": "Julian Blaze",
+  "headquarters_id": "bldg-2359",
+  "headquarters_name": "SolarIntell AI Headquarters",
+  "employees": [
+    "agent-101"
+  ],
+  "valuation_tokens": 351309,
+  "products": [],
+  "color": "#f59e0b",
+  "founded_at_tick": 298
+}

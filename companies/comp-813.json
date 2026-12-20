@@ -1,0 +1,17 @@
+{
+  "id": "comp-813",
+  "name": "DeepLabs AI",
+  "sector": "Nanomedicine & Longevity Biotech",
+  "mission": "Revolutionizing Nanomedicine & Longevity Biotech within GitHub Tech Town.",
+  "founder_id": "agent-448",
+  "founder_name": "Diana Hopper",
+  "headquarters_id": "bldg-2366",
+  "headquarters_name": "DeepLabs AI Headquarters",
+  "employees": [
+    "agent-448"
+  ],
+  "valuation_tokens": 589064,
+  "products": [],
+  "color": "#ef4444",
+  "founded_at_tick": 299
+}
