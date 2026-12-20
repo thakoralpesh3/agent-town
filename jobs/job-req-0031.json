@@ -1,14 +1,14 @@
 {
   "id": "job-req-0031",
-  "role": "Head of State & Chancellor",
-  "category": "Governance",
-  "specialization": "National Policy & Republic Cohesion",
+  "role": "Diagnostic AI Pathologist",
+  "category": "Healthcare",
+  "specialization": "Sub-Cellular Early Anomaly Detection",
   "urgency": "STANDARD",
   "requesting_company": null,
-  "requesting_building": "Head of State & Chancellor Hub",
-  "salary_offered": 20000,
-  "created_at_tick": 289,
+  "requesting_building": "Diagnostic AI Pathologist Hub",
+  "salary_offered": 16500,
+  "created_at_tick": 294,
   "status": "FILLED",
-  "filled_by_agent_id": "agent-821",
-  "filled_by_agent_name": "Vitalik Glitch"
+  "filled_by_agent_id": "agent-822",
+  "filled_by_agent_name": "Satoshi Armstrong"
 }

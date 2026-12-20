@@ -1,0 +1,46 @@
+{
+  "id": "bldg-2328",
+  "name": "Morrigan's National Hospital & Nanomedical Citadel #50 [Sovereign Chancellery Core]",
+  "type": "National Hospital & Nanomedical Citadel",
+  "position": [
+    -149.6,
+    20.2,
+    59.7
+  ],
+  "size": [
+    36.8,
+    40.4,
+    33.6
+  ],
+  "color": "#ef4444",
+  "builder_id": "agent-575",
+  "builder_name": "Morrigan Dijkstra",
+  "district": "Health Citadel & Medical Complex",
+  "company_id": "comp-001",
+  "company_name": "Sovereign Chancellery Core",
+  "completion": 1.0,
+  "occupants": [
+    "Morrigan Dijkstra"
+  ],
+  "purpose": "Constructed by Morrigan Dijkstra for National Hospital & Nanomedical Citadel operations",
+  "floors": 10,
+  "capacity": 55,
+  "departments": [
+    "Emergency Trauma & Triage",
+    "Nanotech Robotic Surgery",
+    "Cellular Regeneration",
+    "Epidemic Control"
+  ],
+  "amenities": [
+    "Rooftop VTOL Helipads",
+    "Cryogenic Stasis Chambers",
+    "Sterile Nanotech Cleanrooms"
+  ],
+  "power_consumption_mw": 6.3,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

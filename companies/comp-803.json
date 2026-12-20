@@ -1,0 +1,17 @@
+{
+  "id": "comp-803",
+  "name": "SynapseNetworks AI",
+  "sector": "Cyber Infrastructure & Sovereign Cloud",
+  "mission": "Revolutionizing Cyber Infrastructure & Sovereign Cloud within GitHub Tech Town.",
+  "founder_id": "agent-196",
+  "founder_name": "Iris Circuit",
+  "headquarters_id": "bldg-2329",
+  "headquarters_name": "SynapseNetworks AI Headquarters",
+  "employees": [
+    "agent-196"
+  ],
+  "valuation_tokens": 301686,
+  "products": [],
+  "color": "#00f0ff",
+  "founded_at_tick": 295
+}

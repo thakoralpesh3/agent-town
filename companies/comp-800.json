@@ -1,0 +1,17 @@
+{
+  "id": "comp-800",
+  "name": "ApexEnergy AI",
+  "sector": "Nanomedicine & Longevity Biotech",
+  "mission": "Revolutionizing Nanomedicine & Longevity Biotech within GitHub Tech Town.",
+  "founder_id": "agent-218",
+  "founder_name": "Astrid Liskov",
+  "headquarters_id": "bldg-2320",
+  "headquarters_name": "ApexEnergy AI Headquarters",
+  "employees": [
+    "agent-218"
+  ],
+  "valuation_tokens": 709303,
+  "products": [],
+  "color": "#ef4444",
+  "founded_at_tick": 294
+}

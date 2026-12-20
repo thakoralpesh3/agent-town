@@ -1,0 +1,17 @@
+{
+  "id": "comp-804",
+  "name": "NexusDynamics AI",
+  "sector": "Nanomedicine & Longevity Biotech",
+  "mission": "Revolutionizing Nanomedicine & Longevity Biotech within GitHub Tech Town.",
+  "founder_id": "agent-040",
+  "founder_name": "Vector Core",
+  "headquarters_id": "bldg-2330",
+  "headquarters_name": "NexusDynamics AI Headquarters",
+  "employees": [
+    "agent-040"
+  ],
+  "valuation_tokens": 656031,
+  "products": [],
+  "color": "#ef4444",
+  "founded_at_tick": 295
+}

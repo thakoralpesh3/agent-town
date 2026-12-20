@@ -1,0 +1,17 @@
+{
+  "id": "comp-799",
+  "name": "AeroVentures AI",
+  "sector": "Neural AI & LLM Systems",
+  "mission": "Revolutionizing Neural AI & LLM Systems within GitHub Tech Town.",
+  "founder_id": "agent-521",
+  "founder_name": "Donald Vanguard",
+  "headquarters_id": "bldg-2319",
+  "headquarters_name": "AeroVentures AI Headquarters",
+  "employees": [
+    "agent-521"
+  ],
+  "valuation_tokens": 401294,
+  "products": [],
+  "color": "#ec4899",
+  "founded_at_tick": 294
+}

@@ -1,7 +1,7 @@
 # 🔬 Sector Research Document: Governance
 
 > **Back to:** [Filterwise Index](../README.md) • [Master Archive](../../RESEARCH_ARCHIVE.md) • [Interactive Web Explorer](https://thakoralpesh3.github.io/agent-town/#docs)
-> **Tick:** `293` | **Total Agents:** `50` | **Active Researchers:** `6` | **Breakthrough Insights:** `49`
+> **Tick:** `295` | **Total Agents:** `50` | **Active Researchers:** `6` | **Breakthrough Insights:** `49`
 
 ## All 50 Agents in Governance
 

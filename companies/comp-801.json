@@ -1,0 +1,18 @@
+{
+  "id": "comp-801",
+  "name": "HeliosDynamics AI",
+  "sector": "Quantum Computing & Cryptography",
+  "mission": "Revolutionizing Quantum Computing & Cryptography within GitHub Tech Town.",
+  "founder_id": "agent-301",
+  "founder_name": "Edsger Prism",
+  "headquarters_id": "bldg-2325",
+  "headquarters_name": "HeliosDynamics AI Headquarters",
+  "employees": [
+    "agent-301",
+    "agent-822"
+  ],
+  "valuation_tokens": 538514,
+  "products": [],
+  "color": "#8b5cf6",
+  "founded_at_tick": 295
+}

@@ -1,0 +1,47 @@
+{
+  "id": "bldg-2331",
+  "name": "Leslie's Sovereign Capitol Building #31 [SolarFusion Grid]",
+  "type": "Sovereign Capitol Building",
+  "position": [
+    20.5,
+    19.5,
+    20.9
+  ],
+  "size": [
+    37.9,
+    39.0,
+    37.1
+  ],
+  "color": "#f59e0b",
+  "builder_id": "agent-024",
+  "builder_name": "Leslie Lamport",
+  "district": "Capitol Hill & National Plaza",
+  "company_id": "comp-007",
+  "company_name": "SolarFusion Grid",
+  "completion": 1.0,
+  "occupants": [
+    "Leslie Lamport"
+  ],
+  "purpose": "Constructed by Leslie Lamport for Sovereign Capitol Building operations",
+  "floors": 9,
+  "capacity": 60,
+  "departments": [
+    "Chancellery Chamber",
+    "Parliamentary Hall",
+    "Constitutional Archives",
+    "Diplomatic Reception"
+  ],
+  "amenities": [
+    "Grand Rotunda Dome",
+    "Illuminated Colonnes",
+    "Sovereign Seal Hall",
+    "Secure Treaty Escrow"
+  ],
+  "power_consumption_mw": 7.2,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

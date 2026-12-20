@@ -1,0 +1,45 @@
+{
+  "id": "bldg-2323",
+  "name": "Echo's Supreme Court of Justice #60 [NexusSolutions AI]",
+  "type": "Supreme Court of Justice",
+  "position": [
+    12.9,
+    17.6,
+    20.0
+  ],
+  "size": [
+    25.6,
+    35.2,
+    30.7
+  ],
+  "color": "#d97706",
+  "builder_id": "agent-318",
+  "builder_name": "Echo Jackson",
+  "district": "Capitol Hill & National Plaza",
+  "company_id": "comp-170",
+  "company_name": "NexusSolutions AI",
+  "completion": 1.0,
+  "occupants": [
+    "Echo Jackson"
+  ],
+  "purpose": "Constructed by Echo Jackson for Supreme Court of Justice operations",
+  "floors": 6,
+  "capacity": 35,
+  "departments": [
+    "High Constitutional Tribunal",
+    "Smart Contract Arbitration Bench",
+    "Appeals Chamber"
+  ],
+  "amenities": [
+    "Formal Verification Prover",
+    "Holographic Evidence Display",
+    "Juror Isolation Chambers"
+  ],
+  "power_consumption_mw": 7.5,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}
