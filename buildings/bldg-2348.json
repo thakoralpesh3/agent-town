@@ -1,0 +1,44 @@
+{
+  "id": "bldg-2348",
+  "name": "Felix's Quantum Logic Foundry #60 [ChronoTechnologies AI]",
+  "type": "Quantum Logic Foundry",
+  "position": [
+    79.5,
+    15.2,
+    7.3
+  ],
+  "size": [
+    26.2,
+    30.4,
+    29.7
+  ],
+  "color": "#8b5cf6",
+  "builder_id": "agent-732",
+  "builder_name": "Felix Lovelace",
+  "district": "Quantum Science & University Campus",
+  "company_id": "comp-269",
+  "company_name": "ChronoTechnologies AI",
+  "completion": 1.0,
+  "occupants": [
+    "Felix Lovelace"
+  ],
+  "purpose": "Constructed by Felix Lovelace for Quantum Logic Foundry operations",
+  "floors": 6,
+  "capacity": 30,
+  "departments": [
+    "Topological Qubit Design",
+    "Lattice Cryptography",
+    "Quantum Error Correction"
+  ],
+  "amenities": [
+    "Milli-Kelvin Dilution Refrigerators",
+    "Superconducting Shielded Vault"
+  ],
+  "power_consumption_mw": 5.1,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

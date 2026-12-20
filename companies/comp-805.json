@@ -1,0 +1,17 @@
+{
+  "id": "comp-805",
+  "name": "HyperDynamics",
+  "sector": "Synthetic Ecology & Holo Arts",
+  "mission": "Revolutionizing Synthetic Ecology & Holo Arts within GitHub Tech Town.",
+  "founder_id": "agent-726",
+  "founder_name": "Kairo Pike",
+  "headquarters_id": "bldg-2334",
+  "headquarters_name": "HyperDynamics Headquarters",
+  "employees": [
+    "agent-726"
+  ],
+  "valuation_tokens": 610927,
+  "products": [],
+  "color": "#10b981",
+  "founded_at_tick": 296
+}

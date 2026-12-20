@@ -1,0 +1,18 @@
+{
+  "id": "comp-807",
+  "name": "AeroLogistics AI",
+  "sector": "Cyber Infrastructure & Sovereign Cloud",
+  "mission": "Revolutionizing Cyber Infrastructure & Sovereign Cloud within GitHub Tech Town.",
+  "founder_id": "agent-546",
+  "founder_name": "Andrej Hickey",
+  "headquarters_id": "bldg-2353",
+  "headquarters_name": "AeroLogistics AI Headquarters",
+  "employees": [
+    "agent-546",
+    "agent-823"
+  ],
+  "valuation_tokens": 693698,
+  "products": [],
+  "color": "#00f0ff",
+  "founded_at_tick": 297
+}

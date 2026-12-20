@@ -1,14 +1,14 @@
 {
   "id": "job-req-0031",
-  "role": "Diagnostic AI Pathologist",
-  "category": "Healthcare",
-  "specialization": "Sub-Cellular Early Anomaly Detection",
+  "role": "Atmospheric Filtration Engineer",
+  "category": "Ecology",
+  "specialization": "Pristine Urban Air Purity Standards",
   "urgency": "STANDARD",
   "requesting_company": null,
-  "requesting_building": "Diagnostic AI Pathologist Hub",
-  "salary_offered": 16500,
-  "created_at_tick": 294,
+  "requesting_building": "Atmospheric Filtration Engineer Hub",
+  "salary_offered": 15000,
+  "created_at_tick": 296,
   "status": "FILLED",
-  "filled_by_agent_id": "agent-822",
-  "filled_by_agent_name": "Satoshi Armstrong"
+  "filled_by_agent_id": "agent-823",
+  "filled_by_agent_name": "Liora Blaze"
 }

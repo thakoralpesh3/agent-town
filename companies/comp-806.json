@@ -1,0 +1,17 @@
+{
+  "id": "comp-806",
+  "name": "HyperNetworks AI",
+  "sector": "Cyber Infrastructure & Sovereign Cloud",
+  "mission": "Revolutionizing Cyber Infrastructure & Sovereign Cloud within GitHub Tech Town.",
+  "founder_id": "agent-016",
+  "founder_name": "Aristotle Veritas",
+  "headquarters_id": "bldg-2338",
+  "headquarters_name": "HyperNetworks AI Headquarters",
+  "employees": [
+    "agent-016"
+  ],
+  "valuation_tokens": 222739,
+  "products": [],
+  "color": "#00f0ff",
+  "founded_at_tick": 296
+}
