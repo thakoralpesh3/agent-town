@@ -1,0 +1,45 @@
+{
+  "id": "bldg-2303",
+  "name": "Satoshi's Grand Astronomical Observatory #41 [HeliosMatrix]",
+  "type": "Grand Astronomical Observatory",
+  "position": [
+    113.7,
+    22.2,
+    16.8
+  ],
+  "size": [
+    25.5,
+    44.4,
+    28.5
+  ],
+  "color": "#c084fc",
+  "builder_id": "agent-607",
+  "builder_name": "Satoshi Knuth",
+  "district": "Quantum Science & University Campus",
+  "company_id": "comp-070",
+  "company_name": "HeliosMatrix",
+  "completion": 1.0,
+  "occupants": [
+    "Satoshi Knuth"
+  ],
+  "purpose": "Constructed by Satoshi Knuth for Grand Astronomical Observatory operations",
+  "floors": 6,
+  "capacity": 25,
+  "departments": [
+    "Deep Space Spectroscopy",
+    "Gravitational Wave Monitoring",
+    "Exoplanet Atmosphere Lab"
+  ],
+  "amenities": [
+    "Rotating Dome Cupola",
+    "Cryo-Cooled Optical Telescope",
+    "Direct Spaceport Link"
+  ],
+  "power_consumption_mw": 4.3,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

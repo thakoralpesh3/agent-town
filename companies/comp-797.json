@@ -1,0 +1,17 @@
+{
+  "id": "comp-797",
+  "name": "PrismLabs AI",
+  "sector": "Neural AI & LLM Systems",
+  "mission": "Revolutionizing Neural AI & LLM Systems within GitHub Tech Town.",
+  "founder_id": "agent-107",
+  "founder_name": "Nova Tinkerer",
+  "headquarters_id": "bldg-2315",
+  "headquarters_name": "PrismLabs AI Headquarters",
+  "employees": [
+    "agent-107"
+  ],
+  "valuation_tokens": 406336,
+  "products": [],
+  "color": "#ec4899",
+  "founded_at_tick": 293
+}

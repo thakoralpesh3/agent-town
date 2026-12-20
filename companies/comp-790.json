@@ -1,0 +1,17 @@
+{
+  "id": "comp-790",
+  "name": "PrismEnergy AI",
+  "sector": "Neural AI & LLM Systems",
+  "mission": "Revolutionizing Neural AI & LLM Systems within GitHub Tech Town.",
+  "founder_id": "agent-201",
+  "founder_name": "Fei-Fei Kahn",
+  "headquarters_id": "bldg-2304",
+  "headquarters_name": "PrismEnergy AI Headquarters",
+  "employees": [
+    "agent-201"
+  ],
+  "valuation_tokens": 237420,
+  "products": [],
+  "color": "#ec4899",
+  "founded_at_tick": 292
+}

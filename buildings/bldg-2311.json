@@ -1,0 +1,44 @@
+{
+  "id": "bldg-2311",
+  "name": "Helios's Shannon Information Spire #36 [SynapseVentures]",
+  "type": "Shannon Information Spire",
+  "position": [
+    69.3,
+    30.8,
+    123.0
+  ],
+  "size": [
+    20.3,
+    61.6,
+    21.1
+  ],
+  "color": "#0284c7",
+  "builder_id": "agent-573",
+  "builder_name": "Helios Neumann",
+  "district": "Silicon Central Metropolis",
+  "company_id": "comp-091",
+  "company_name": "SynapseVentures",
+  "completion": 1.0,
+  "occupants": [
+    "Helios Neumann"
+  ],
+  "purpose": "Constructed by Helios Neumann for Shannon Information Spire operations",
+  "floors": 12,
+  "capacity": 35,
+  "departments": [
+    "Photonic Switching",
+    "Information Theory Wing",
+    "Network Topologies"
+  ],
+  "amenities": [
+    "Free-Space Optical Transceivers",
+    "Zero-Latency Buffer Pool"
+  ],
+  "power_consumption_mw": 8.2,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

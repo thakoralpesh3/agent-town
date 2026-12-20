@@ -1,0 +1,17 @@
+{
+  "id": "comp-789",
+  "name": "SovereignDynamics AI",
+  "sector": "Autonomous Mobility & Aerospace",
+  "mission": "Revolutionizing Autonomous Mobility & Aerospace within GitHub Tech Town.",
+  "founder_id": "agent-508",
+  "founder_name": "Kaelen Jackson",
+  "headquarters_id": "bldg-2300",
+  "headquarters_name": "SovereignDynamics AI Headquarters",
+  "employees": [
+    "agent-508"
+  ],
+  "valuation_tokens": 610624,
+  "products": [],
+  "color": "#f59e0b",
+  "founded_at_tick": 292
+}

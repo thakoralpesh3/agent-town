@@ -1,0 +1,45 @@
+{
+  "id": "bldg-2310",
+  "name": "Darian's Tokamak Fusion Reactor Station #39 [NexusSynthetics]",
+  "type": "Tokamak Fusion Reactor Station",
+  "position": [
+    53.1,
+    9.1,
+    -136.1
+  ],
+  "size": [
+    27.2,
+    18.2,
+    32.1
+  ],
+  "color": "#be123c",
+  "builder_id": "agent-204",
+  "builder_name": "Darian Nakamoto",
+  "district": "Biosphere Reserve & Fusion Grid",
+  "company_id": "comp-117",
+  "company_name": "NexusSynthetics",
+  "completion": 1.0,
+  "occupants": [
+    "Darian Nakamoto"
+  ],
+  "purpose": "Constructed by Darian Nakamoto for Tokamak Fusion Reactor Station operations",
+  "floors": 4,
+  "capacity": 30,
+  "departments": [
+    "Magnetic Containment Pod",
+    "Superconducting Grid Dispatch",
+    "Plasma Diagnostics"
+  ],
+  "amenities": [
+    "Toroidal Vacuum Chamber",
+    "Cryo-Containment Ring",
+    "Direct Power Feeder"
+  ],
+  "power_consumption_mw": 5.6,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

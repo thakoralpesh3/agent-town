@@ -1,0 +1,17 @@
+{
+  "id": "comp-791",
+  "name": "NeuroFederation AI",
+  "sector": "Clean Fusion & Superconducting Grid",
+  "mission": "Revolutionizing Clean Fusion & Superconducting Grid within GitHub Tech Town.",
+  "founder_id": "agent-133",
+  "founder_name": "Bob Kowalski",
+  "headquarters_id": "bldg-2305",
+  "headquarters_name": "NeuroFederation AI Headquarters",
+  "employees": [
+    "agent-133"
+  ],
+  "valuation_tokens": 392046,
+  "products": [],
+  "color": "#e11d48",
+  "founded_at_tick": 292
+}

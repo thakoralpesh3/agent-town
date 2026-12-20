@@ -1,0 +1,45 @@
+{
+  "id": "bldg-2298",
+  "name": "Sundar's Hydroponic Agricultural Biodome #32 [DeepGenetics]",
+  "type": "Hydroponic Agricultural Biodome",
+  "position": [
+    -55.4,
+    8.2,
+    -172.5
+  ],
+  "size": [
+    36.4,
+    16.4,
+    29.2
+  ],
+  "color": "#16a34a",
+  "builder_id": "agent-741",
+  "builder_name": "Sundar Core",
+  "district": "Biosphere Reserve & Fusion Grid",
+  "company_id": "comp-691",
+  "company_name": "DeepGenetics",
+  "completion": 1.0,
+  "occupants": [
+    "Sundar Core"
+  ],
+  "purpose": "Constructed by Sundar Core for Hydroponic Agricultural Biodome operations",
+  "floors": 3,
+  "capacity": 35,
+  "departments": [
+    "Vertical Aeroponics Towers",
+    "Nutrient Mist Laboratory",
+    "Photosynthesis Optimization"
+  ],
+  "amenities": [
+    "Geodesic Glass Dome",
+    "Automated Harvesting Gantry",
+    "Micro-Climate Regulators"
+  ],
+  "power_consumption_mw": 6.8,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

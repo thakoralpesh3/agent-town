@@ -1,0 +1,17 @@
+{
+  "id": "comp-795",
+  "name": "PrismSystems AI",
+  "sector": "Neural AI & LLM Systems",
+  "mission": "Revolutionizing Neural AI & LLM Systems within GitHub Tech Town.",
+  "founder_id": "agent-522",
+  "founder_name": "John Smith",
+  "headquarters_id": "bldg-2312",
+  "headquarters_name": "PrismSystems AI Headquarters",
+  "employees": [
+    "agent-522"
+  ],
+  "valuation_tokens": 446524,
+  "products": [],
+  "color": "#ec4899",
+  "founded_at_tick": 293
+}

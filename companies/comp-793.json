@@ -1,0 +1,17 @@
+{
+  "id": "comp-793",
+  "name": "PrismVentures AI",
+  "sector": "Neural AI & LLM Systems",
+  "mission": "Revolutionizing Neural AI & LLM Systems within GitHub Tech Town.",
+  "founder_id": "agent-034",
+  "founder_name": "Vint Cerf",
+  "headquarters_id": "bldg-2307",
+  "headquarters_name": "PrismVentures AI Headquarters",
+  "employees": [
+    "agent-034"
+  ],
+  "valuation_tokens": 404305,
+  "products": [],
+  "color": "#ec4899",
+  "founded_at_tick": 293
+}

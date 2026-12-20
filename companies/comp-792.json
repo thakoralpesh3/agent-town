@@ -1,0 +1,17 @@
+{
+  "id": "comp-792",
+  "name": "SynapseIntell AI",
+  "sector": "Nanomedicine & Longevity Biotech",
+  "mission": "Revolutionizing Nanomedicine & Longevity Biotech within GitHub Tech Town.",
+  "founder_id": "agent-494",
+  "founder_name": "Yann Synapse",
+  "headquarters_id": "bldg-2306",
+  "headquarters_name": "SynapseIntell AI Headquarters",
+  "employees": [
+    "agent-494"
+  ],
+  "valuation_tokens": 630337,
+  "products": [],
+  "color": "#ef4444",
+  "founded_at_tick": 293
+}

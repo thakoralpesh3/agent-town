@@ -1,0 +1,46 @@
+{
+  "id": "bldg-2316",
+  "name": "Zephyr's National Hospital & Nanomedical Citadel #49 [QuantumLabs AI]",
+  "type": "National Hospital & Nanomedical Citadel",
+  "position": [
+    -114.3,
+    25.7,
+    77.3
+  ],
+  "size": [
+    33.2,
+    51.5,
+    34.7
+  ],
+  "color": "#ef4444",
+  "builder_id": "agent-763",
+  "builder_name": "Zephyr Prism",
+  "district": "Health Citadel & Medical Complex",
+  "company_id": "comp-614",
+  "company_name": "QuantumLabs AI",
+  "completion": 1.0,
+  "occupants": [
+    "Zephyr Prism"
+  ],
+  "purpose": "Constructed by Zephyr Prism for National Hospital & Nanomedical Citadel operations",
+  "floors": 10,
+  "capacity": 55,
+  "departments": [
+    "Emergency Trauma & Triage",
+    "Nanotech Robotic Surgery",
+    "Cellular Regeneration",
+    "Epidemic Control"
+  ],
+  "amenities": [
+    "Rooftop VTOL Helipads",
+    "Cryogenic Stasis Chambers",
+    "Sterile Nanotech Cleanrooms"
+  ],
+  "power_consumption_mw": 4.5,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

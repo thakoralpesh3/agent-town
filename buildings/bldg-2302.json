@@ -1,0 +1,44 @@
+{
+  "id": "bldg-2302",
+  "name": "Yoshua's Drone Logistics Freight Port #87 [AeroCyber Mobility]",
+  "type": "Drone Logistics Freight Port",
+  "position": [
+    174.6,
+    16.1,
+    -43.9
+  ],
+  "size": [
+    25.5,
+    32.2,
+    28.9
+  ],
+  "color": "#ea580c",
+  "builder_id": "agent-336",
+  "builder_name": "Yoshua Tinkerer",
+  "district": "Industrial Harbor & Transit Hub",
+  "company_id": "comp-006",
+  "company_name": "AeroCyber Mobility",
+  "completion": 1.0,
+  "occupants": [
+    "Yoshua Tinkerer"
+  ],
+  "purpose": "Constructed by Yoshua Tinkerer for Drone Logistics Freight Port operations",
+  "floors": 6,
+  "capacity": 30,
+  "departments": [
+    "High-Bay Parcel Storage",
+    "VTOL Drone Launchpads",
+    "Airspace Radar Control"
+  ],
+  "amenities": [
+    "Multi-Tier Rooftop Launch Grids",
+    "Inductive Rapid Charging Docks"
+  ],
+  "power_consumption_mw": 4.0,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

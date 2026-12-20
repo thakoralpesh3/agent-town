@@ -1,0 +1,17 @@
+{
+  "id": "comp-788",
+  "name": "OmniLabs AI",
+  "sector": "Cyber Infrastructure & Sovereign Cloud",
+  "mission": "Revolutionizing Cyber Infrastructure & Sovereign Cloud within GitHub Tech Town.",
+  "founder_id": "agent-026",
+  "founder_name": "Edsger Dijkstra",
+  "headquarters_id": "bldg-2299",
+  "headquarters_name": "OmniLabs AI Headquarters",
+  "employees": [
+    "agent-026"
+  ],
+  "valuation_tokens": 296614,
+  "products": [],
+  "color": "#00f0ff",
+  "founded_at_tick": 292
+}
