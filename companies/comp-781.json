@@ -1,0 +1,18 @@
+{
+  "id": "comp-781",
+  "name": "AetherGenetics AI",
+  "sector": "Cyber Infrastructure & Sovereign Cloud",
+  "mission": "Revolutionizing Cyber Infrastructure & Sovereign Cloud within GitHub Tech Town.",
+  "founder_id": "agent-027",
+  "founder_name": "Carl Sagan",
+  "headquarters_id": "bldg-2283",
+  "headquarters_name": "AetherGenetics AI Headquarters",
+  "employees": [
+    "agent-027",
+    "agent-821"
+  ],
+  "valuation_tokens": 572413,
+  "products": [],
+  "color": "#00f0ff",
+  "founded_at_tick": 290
+}

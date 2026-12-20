@@ -1,0 +1,17 @@
+{
+  "id": "comp-787",
+  "name": "TerraRobotics AI",
+  "sector": "Nanomedicine & Longevity Biotech",
+  "mission": "Revolutionizing Nanomedicine & Longevity Biotech within GitHub Tech Town.",
+  "founder_id": "agent-820",
+  "founder_name": "Linus Frost",
+  "headquarters_id": "bldg-2294",
+  "headquarters_name": "TerraRobotics AI Headquarters",
+  "employees": [
+    "agent-820"
+  ],
+  "valuation_tokens": 606403,
+  "products": [],
+  "color": "#ef4444",
+  "founded_at_tick": 291
+}

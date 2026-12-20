@@ -1,0 +1,17 @@
+{
+  "id": "comp-783",
+  "name": "SolarRobotics AI",
+  "sector": "Autonomous Mobility & Aerospace",
+  "mission": "Revolutionizing Autonomous Mobility & Aerospace within GitHub Tech Town.",
+  "founder_id": "agent-238",
+  "founder_name": "Leon Hassabis",
+  "headquarters_id": "bldg-2286",
+  "headquarters_name": "SolarRobotics AI Headquarters",
+  "employees": [
+    "agent-238"
+  ],
+  "valuation_tokens": 739109,
+  "products": [],
+  "color": "#f59e0b",
+  "founded_at_tick": 290
+}
