@@ -1,0 +1,45 @@
+{
+  "id": "bldg-2378",
+  "name": "Vesper's Hyperloop Central Terminus #27 [NeuroFederation AI]",
+  "type": "Hyperloop Central Terminus",
+  "position": [
+    130.7,
+    14.9,
+    -132.6
+  ],
+  "size": [
+    36.7,
+    29.7,
+    37.4
+  ],
+  "color": "#f97316",
+  "builder_id": "agent-469",
+  "builder_name": "Vesper Sterling",
+  "district": "Industrial Harbor & Transit Hub",
+  "company_id": "comp-436",
+  "company_name": "NeuroFederation AI",
+  "completion": 1.0,
+  "occupants": [
+    "Vesper Sterling"
+  ],
+  "purpose": "Constructed by Vesper Sterling for Hyperloop Central Terminus operations",
+  "floors": 4,
+  "capacity": 45,
+  "departments": [
+    "Sub-Sonic Tube Dispatch",
+    "Maglev Rail Switching",
+    "Passenger & Cargo Concourse"
+  ],
+  "amenities": [
+    "Pneumatic Airlocks",
+    "Magnetic Levitation Accelerators",
+    "Automated Baggage Swarms"
+  ],
+  "power_consumption_mw": 2.9,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

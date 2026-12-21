@@ -1,0 +1,17 @@
+{
+  "id": "comp-817",
+  "name": "SovereignNetworks AI",
+  "sector": "Nanomedicine & Longevity Biotech",
+  "mission": "Revolutionizing Nanomedicine & Longevity Biotech within GitHub Tech Town.",
+  "founder_id": "agent-621",
+  "founder_name": "Leon Liskov",
+  "headquarters_id": "bldg-2374",
+  "headquarters_name": "SovereignNetworks AI Headquarters",
+  "employees": [
+    "agent-621"
+  ],
+  "valuation_tokens": 268387,
+  "products": [],
+  "color": "#ef4444",
+  "founded_at_tick": 300
+}

@@ -1,0 +1,17 @@
+{
+  "id": "comp-815",
+  "name": "AeroTechnologies AI",
+  "sector": "Autonomous Mobility & Aerospace",
+  "mission": "Revolutionizing Autonomous Mobility & Aerospace within GitHub Tech Town.",
+  "founder_id": "agent-757",
+  "founder_name": "Ryan Hopper",
+  "headquarters_id": "bldg-2370",
+  "headquarters_name": "AeroTechnologies AI Headquarters",
+  "employees": [
+    "agent-757"
+  ],
+  "valuation_tokens": 645675,
+  "products": [],
+  "color": "#f59e0b",
+  "founded_at_tick": 300
+}

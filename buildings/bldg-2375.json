@@ -1,0 +1,45 @@
+{
+  "id": "bldg-2375",
+  "name": "Ada's Autonomous Vehicle Mega-Plant #33 [CyberGenetics]",
+  "type": "Autonomous Vehicle Mega-Plant",
+  "position": [
+    95.8,
+    15.9,
+    -48.0
+  ],
+  "size": [
+    29.6,
+    31.8,
+    29.7
+  ],
+  "color": "#f59e0b",
+  "builder_id": "agent-744",
+  "builder_name": "Ada Cerf",
+  "district": "Industrial Harbor & Transit Hub",
+  "company_id": "comp-048",
+  "company_name": "CyberGenetics",
+  "completion": 1.0,
+  "occupants": [
+    "Ada Cerf"
+  ],
+  "purpose": "Constructed by Ada Cerf for Autonomous Vehicle Mega-Plant operations",
+  "floors": 5,
+  "capacity": 40,
+  "departments": [
+    "Robotic Chassis Stamping",
+    "Avionics Calibration",
+    "Induction Drive Assembly"
+  ],
+  "amenities": [
+    "Automated Gantry Cranes",
+    "High-Speed Induction Dyno Track",
+    "Paint Spray Booths"
+  ],
+  "power_consumption_mw": 8.5,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

@@ -1,0 +1,17 @@
+{
+  "id": "comp-816",
+  "name": "HyperTechnologies",
+  "sector": "Neural AI & LLM Systems",
+  "mission": "Revolutionizing Neural AI & LLM Systems within GitHub Tech Town.",
+  "founder_id": "agent-224",
+  "founder_name": "Sundar Prism",
+  "headquarters_id": "bldg-2372",
+  "headquarters_name": "HyperTechnologies Headquarters",
+  "employees": [
+    "agent-224"
+  ],
+  "valuation_tokens": 725168,
+  "products": [],
+  "color": "#ec4899",
+  "founded_at_tick": 300
+}

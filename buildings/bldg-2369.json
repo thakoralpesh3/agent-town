@@ -1,0 +1,47 @@
+{
+  "id": "bldg-2369",
+  "name": "Kairo's Sovereign Capitol Building #60 [AeroSynthetics]",
+  "type": "Sovereign Capitol Building",
+  "position": [
+    -36.8,
+    24.8,
+    -5.0
+  ],
+  "size": [
+    39.6,
+    49.6,
+    40.6
+  ],
+  "color": "#f59e0b",
+  "builder_id": "agent-734",
+  "builder_name": "Kairo Johnson",
+  "district": "Capitol Hill & National Plaza",
+  "company_id": "comp-140",
+  "company_name": "AeroSynthetics",
+  "completion": 1.0,
+  "occupants": [
+    "Kairo Johnson"
+  ],
+  "purpose": "Constructed by Kairo Johnson for Sovereign Capitol Building operations",
+  "floors": 9,
+  "capacity": 60,
+  "departments": [
+    "Chancellery Chamber",
+    "Parliamentary Hall",
+    "Constitutional Archives",
+    "Diplomatic Reception"
+  ],
+  "amenities": [
+    "Grand Rotunda Dome",
+    "Illuminated Colonnes",
+    "Sovereign Seal Hall",
+    "Secure Treaty Escrow"
+  ],
+  "power_consumption_mw": 7.7,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}
