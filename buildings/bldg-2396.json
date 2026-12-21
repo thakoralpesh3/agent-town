@@ -1,0 +1,45 @@
+{
+  "id": "bldg-2396",
+  "name": "Vitalik's The Agora Civic Forum #41 [AetherGenetics AI]",
+  "type": "The Agora Civic Forum",
+  "position": [
+    -26.9,
+    9.7,
+    -73.5
+  ],
+  "size": [
+    26.7,
+    19.4,
+    30.1
+  ],
+  "color": "#eab308",
+  "builder_id": "agent-821",
+  "builder_name": "Vitalik Glitch",
+  "district": "Cyber Living Townships",
+  "company_id": "comp-781",
+  "company_name": "AetherGenetics AI",
+  "completion": 1.0,
+  "occupants": [
+    "Vitalik Glitch"
+  ],
+  "purpose": "Constructed by Vitalik Glitch for The Agora Civic Forum operations",
+  "floors": 4,
+  "capacity": 50,
+  "departments": [
+    "Town Council Chamber",
+    "Public Archive",
+    "Smart Contract Arbitration"
+  ],
+  "amenities": [
+    "Immutable Hologram Voting Rig",
+    "Grand Assembly Hall",
+    "Open Discussion Terrace"
+  ],
+  "power_consumption_mw": 8.9,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

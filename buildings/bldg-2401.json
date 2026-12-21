@@ -1,0 +1,45 @@
+{
+  "id": "bldg-2401",
+  "name": "Demis's The Agora Civic Forum #68 [BioLongevity Solutions]",
+  "type": "The Agora Civic Forum",
+  "position": [
+    -66.3,
+    10.9,
+    -31.2
+  ],
+  "size": [
+    32.6,
+    21.8,
+    31.5
+  ],
+  "color": "#eab308",
+  "builder_id": "agent-797",
+  "builder_name": "Demis Hamilton",
+  "district": "Cyber Living Townships",
+  "company_id": "comp-005",
+  "company_name": "BioLongevity Solutions",
+  "completion": 1.0,
+  "occupants": [
+    "Demis Hamilton"
+  ],
+  "purpose": "Constructed by Demis Hamilton for The Agora Civic Forum operations",
+  "floors": 4,
+  "capacity": 50,
+  "departments": [
+    "Town Council Chamber",
+    "Public Archive",
+    "Smart Contract Arbitration"
+  ],
+  "amenities": [
+    "Immutable Hologram Voting Rig",
+    "Grand Assembly Hall",
+    "Open Discussion Terrace"
+  ],
+  "power_consumption_mw": 2.9,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

@@ -1,0 +1,46 @@
+{
+  "id": "bldg-2400",
+  "name": "Claude's Hypatia Grand University of Sciences #63 [QuantumNetworks AI]",
+  "type": "Hypatia Grand University of Sciences",
+  "position": [
+    129.9,
+    17.9,
+    39.9
+  ],
+  "size": [
+    36.3,
+    35.8,
+    38.6
+  ],
+  "color": "#a855f7",
+  "builder_id": "agent-221",
+  "builder_name": "Claude Spark",
+  "district": "Quantum Science & University Campus",
+  "company_id": "comp-752",
+  "company_name": "QuantumNetworks AI",
+  "completion": 1.0,
+  "occupants": [
+    "Claude Spark"
+  ],
+  "purpose": "Constructed by Claude Spark for Hypatia Grand University of Sciences operations",
+  "floors": 9,
+  "capacity": 50,
+  "departments": [
+    "Theoretical Physics",
+    "Autonomous Logic & AI Guild",
+    "Astrophysics",
+    "Material Nanotech"
+  ],
+  "amenities": [
+    "Grand Tiered Amphitheater",
+    "Ancient Algorithm Archive",
+    "Apprentice Research Studios"
+  ],
+  "power_consumption_mw": 6.4,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

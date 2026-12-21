@@ -1,0 +1,46 @@
+{
+  "id": "bldg-2394",
+  "name": "Sundar's Hypatia Grand University of Sciences #23 [DeepGenetics]",
+  "type": "Hypatia Grand University of Sciences",
+  "position": [
+    76.3,
+    24.2,
+    58.7
+  ],
+  "size": [
+    33.6,
+    48.4,
+    34.6
+  ],
+  "color": "#a855f7",
+  "builder_id": "agent-741",
+  "builder_name": "Sundar Core",
+  "district": "Quantum Science & University Campus",
+  "company_id": "comp-691",
+  "company_name": "DeepGenetics",
+  "completion": 1.0,
+  "occupants": [
+    "Sundar Core"
+  ],
+  "purpose": "Constructed by Sundar Core for Hypatia Grand University of Sciences operations",
+  "floors": 9,
+  "capacity": 50,
+  "departments": [
+    "Theoretical Physics",
+    "Autonomous Logic & AI Guild",
+    "Astrophysics",
+    "Material Nanotech"
+  ],
+  "amenities": [
+    "Grand Tiered Amphitheater",
+    "Ancient Algorithm Archive",
+    "Apprentice Research Studios"
+  ],
+  "power_consumption_mw": 3.2,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

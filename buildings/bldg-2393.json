@@ -1,0 +1,44 @@
+{
+  "id": "bldg-2393",
+  "name": "Morrigan's Quantum Logic Foundry #15 [QuantumVentures AI]",
+  "type": "Quantum Logic Foundry",
+  "position": [
+    123.4,
+    17.5,
+    65.3
+  ],
+  "size": [
+    26.3,
+    35.1,
+    27.3
+  ],
+  "color": "#8b5cf6",
+  "builder_id": "agent-753",
+  "builder_name": "Morrigan Finney",
+  "district": "Quantum Science & University Campus",
+  "company_id": "comp-508",
+  "company_name": "QuantumVentures AI",
+  "completion": 1.0,
+  "occupants": [
+    "Morrigan Finney"
+  ],
+  "purpose": "Constructed by Morrigan Finney for Quantum Logic Foundry operations",
+  "floors": 6,
+  "capacity": 30,
+  "departments": [
+    "Topological Qubit Design",
+    "Lattice Cryptography",
+    "Quantum Error Correction"
+  ],
+  "amenities": [
+    "Milli-Kelvin Dilution Refrigerators",
+    "Superconducting Shielded Vault"
+  ],
+  "power_consumption_mw": 8.3,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

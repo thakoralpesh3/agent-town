@@ -1,0 +1,44 @@
+{
+  "id": "bldg-2392",
+  "name": "Jensen's Shannon Information Spire #29 [QuantumNetworks]",
+  "type": "Shannon Information Spire",
+  "position": [
+    59.8,
+    25.7,
+    83.7
+  ],
+  "size": [
+    19.7,
+    51.3,
+    16.3
+  ],
+  "color": "#0284c7",
+  "builder_id": "agent-195",
+  "builder_name": "Jensen Tinkerer",
+  "district": "Silicon Central Metropolis",
+  "company_id": "comp-405",
+  "company_name": "QuantumNetworks",
+  "completion": 1.0,
+  "occupants": [
+    "Jensen Tinkerer"
+  ],
+  "purpose": "Constructed by Jensen Tinkerer for Shannon Information Spire operations",
+  "floors": 12,
+  "capacity": 35,
+  "departments": [
+    "Photonic Switching",
+    "Information Theory Wing",
+    "Network Topologies"
+  ],
+  "amenities": [
+    "Free-Space Optical Transceivers",
+    "Zero-Latency Buffer Pool"
+  ],
+  "power_consumption_mw": 7.6,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

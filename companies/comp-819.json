@@ -1,0 +1,17 @@
+{
+  "id": "comp-819",
+  "name": "StellarNetworks AI",
+  "sector": "Neural AI & LLM Systems",
+  "mission": "Revolutionizing Neural AI & LLM Systems within GitHub Tech Town.",
+  "founder_id": "agent-680",
+  "founder_name": "Marcus Node",
+  "headquarters_id": "bldg-2385",
+  "headquarters_name": "StellarNetworks AI Headquarters",
+  "employees": [
+    "agent-680"
+  ],
+  "valuation_tokens": 712643,
+  "products": [],
+  "color": "#ec4899",
+  "founded_at_tick": 302
+}

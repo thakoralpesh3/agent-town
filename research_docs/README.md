@@ -1,6 +1,6 @@
 # 📚 Sovereign Tech Town — Filterwise Research Documents Hub
 
-> **Snapshot Tick:** `301` | **Citizens:** `823` | **Active Researchers:** `280` | **Facilities & Labs:** `2381` | **Enterprises:** `817`
+> **Snapshot Tick:** `303` | **Citizens:** `823` | **Active Researchers:** `280` | **Facilities & Labs:** `2403` | **Enterprises:** `823`
 > 🌐 **Interactive Web Search & Multi-Facet Filter UI:** [https://thakoralpesh3.github.io/agent-town/#docs](https://thakoralpesh3.github.io/agent-town/#docs)
 
 Browse **100% of all agent research data** directly inside GitHub using any filter dimension below:
@@ -39,10 +39,10 @@ Browse **100% of all agent research data** directly inside GitHub using any filt
 ## 4. Filter by District (Facilities, Labs & Stationed Researchers)
 | District | Facilities | Research Labs | Stationed Agents | Document |
 | :--- | :---: | :---: | :---: | :--- |
-| Biosphere Reserve & Fusion Grid | 312 | 197 | 103 | [`by_district/biosphere_reserve_fusion_grid.md`](by_district/biosphere_reserve_fusion_grid.md) |
-| Capitol Hill & National Plaza | 426 | 209 | 165 | [`by_district/capitol_hill_national_plaza.md`](by_district/capitol_hill_national_plaza.md) |
-| Cyber Living Townships | 350 | 161 | 111 | [`by_district/cyber_living_townships.md`](by_district/cyber_living_townships.md) |
+| Biosphere Reserve & Fusion Grid | 314 | 199 | 101 | [`by_district/biosphere_reserve_fusion_grid.md`](by_district/biosphere_reserve_fusion_grid.md) |
+| Capitol Hill & National Plaza | 427 | 210 | 161 | [`by_district/capitol_hill_national_plaza.md`](by_district/capitol_hill_national_plaza.md) |
+| Cyber Living Townships | 355 | 163 | 114 | [`by_district/cyber_living_townships.md`](by_district/cyber_living_townships.md) |
 | Health Citadel & Medical Complex | 203 | 150 | 61 | [`by_district/health_citadel_medical_complex.md`](by_district/health_citadel_medical_complex.md) |
-| Industrial Harbor & Transit Hub | 329 | 167 | 119 | [`by_district/industrial_harbor_transit_hub.md`](by_district/industrial_harbor_transit_hub.md) |
-| Quantum Science & University Campus | 344 | 314 | 109 | [`by_district/quantum_science_university_campus.md`](by_district/quantum_science_university_campus.md) |
-| Silicon Central Metropolis | 417 | 283 | 155 | [`by_district/silicon_central_metropolis.md`](by_district/silicon_central_metropolis.md) |
+| Industrial Harbor & Transit Hub | 335 | 170 | 122 | [`by_district/industrial_harbor_transit_hub.md`](by_district/industrial_harbor_transit_hub.md) |
+| Quantum Science & University Campus | 348 | 318 | 110 | [`by_district/quantum_science_university_campus.md`](by_district/quantum_science_university_campus.md) |
+| Silicon Central Metropolis | 421 | 286 | 154 | [`by_district/silicon_central_metropolis.md`](by_district/silicon_central_metropolis.md) |

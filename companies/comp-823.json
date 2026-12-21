@@ -1,0 +1,17 @@
+{
+  "id": "comp-823",
+  "name": "SovereignRobotics AI",
+  "sector": "Autonomous Mobility & Aerospace",
+  "mission": "Revolutionizing Autonomous Mobility & Aerospace within GitHub Tech Town.",
+  "founder_id": "agent-361",
+  "founder_name": "Diana Archon",
+  "headquarters_id": "bldg-2403",
+  "headquarters_name": "SovereignRobotics AI Headquarters",
+  "employees": [
+    "agent-361"
+  ],
+  "valuation_tokens": 735392,
+  "products": [],
+  "color": "#f59e0b",
+  "founded_at_tick": 303
+}

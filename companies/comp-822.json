@@ -1,0 +1,17 @@
+{
+  "id": "comp-822",
+  "name": "DeepSystems AI",
+  "sector": "Autonomous Mobility & Aerospace",
+  "mission": "Revolutionizing Autonomous Mobility & Aerospace within GitHub Tech Town.",
+  "founder_id": "agent-316",
+  "founder_name": "Talia Li",
+  "headquarters_id": "bldg-2398",
+  "headquarters_name": "DeepSystems AI Headquarters",
+  "employees": [
+    "agent-316"
+  ],
+  "valuation_tokens": 435000,
+  "products": [],
+  "color": "#f59e0b",
+  "founded_at_tick": 303
+}

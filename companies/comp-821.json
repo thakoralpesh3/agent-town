@@ -1,0 +1,17 @@
+{
+  "id": "comp-821",
+  "name": "HyperRobotics AI",
+  "sector": "Autonomous Mobility & Aerospace",
+  "mission": "Revolutionizing Autonomous Mobility & Aerospace within GitHub Tech Town.",
+  "founder_id": "agent-095",
+  "founder_name": "Stellan Vaughan",
+  "headquarters_id": "bldg-2388",
+  "headquarters_name": "HyperRobotics AI Headquarters",
+  "employees": [
+    "agent-095"
+  ],
+  "valuation_tokens": 232003,
+  "products": [],
+  "color": "#f59e0b",
+  "founded_at_tick": 302
+}

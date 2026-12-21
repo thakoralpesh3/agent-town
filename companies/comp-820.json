@@ -1,0 +1,17 @@
+{
+  "id": "comp-820",
+  "name": "NeuroSolutions AI",
+  "sector": "Neural AI & LLM Systems",
+  "mission": "Revolutionizing Neural AI & LLM Systems within GitHub Tech Town.",
+  "founder_id": "agent-661",
+  "founder_name": "Vesper Glitch",
+  "headquarters_id": "bldg-2387",
+  "headquarters_name": "NeuroSolutions AI Headquarters",
+  "employees": [
+    "agent-661"
+  ],
+  "valuation_tokens": 591975,
+  "products": [],
+  "color": "#ec4899",
+  "founded_at_tick": 302
+}
