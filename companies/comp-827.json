@@ -1,0 +1,17 @@
+{
+  "id": "comp-827",
+  "name": "OmniNetworks AI",
+  "sector": "Cyber Infrastructure & Sovereign Cloud",
+  "mission": "Revolutionizing Cyber Infrastructure & Sovereign Cloud within GitHub Tech Town.",
+  "founder_id": "agent-156",
+  "founder_name": "Linus Odersky",
+  "headquarters_id": "bldg-2414",
+  "headquarters_name": "OmniNetworks AI Headquarters",
+  "employees": [
+    "agent-156"
+  ],
+  "valuation_tokens": 153512,
+  "products": [],
+  "color": "#00f0ff",
+  "founded_at_tick": 305
+}

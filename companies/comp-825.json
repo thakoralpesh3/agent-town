@@ -1,0 +1,17 @@
+{
+  "id": "comp-825",
+  "name": "OmniFoundry AI",
+  "sector": "Autonomous Mobility & Aerospace",
+  "mission": "Revolutionizing Autonomous Mobility & Aerospace within GitHub Tech Town.",
+  "founder_id": "agent-386",
+  "founder_name": "Edsger Dahl",
+  "headquarters_id": "bldg-2411",
+  "headquarters_name": "OmniFoundry AI Headquarters",
+  "employees": [
+    "agent-386"
+  ],
+  "valuation_tokens": 278301,
+  "products": [],
+  "color": "#f59e0b",
+  "founded_at_tick": 304
+}

@@ -1,0 +1,44 @@
+{
+  "id": "bldg-2418",
+  "name": "Helios's Cloud Matrix Exchange #55 [NexusLabs AI]",
+  "type": "Cloud Matrix Exchange",
+  "position": [
+    55.7,
+    26.0,
+    123.0
+  ],
+  "size": [
+    24.8,
+    52.0,
+    24.7
+  ],
+  "color": "#38bdf8",
+  "builder_id": "agent-272",
+  "builder_name": "Helios Core",
+  "district": "Silicon Central Metropolis",
+  "company_id": "comp-438",
+  "company_name": "NexusLabs AI",
+  "completion": 1.0,
+  "occupants": [
+    "Helios Core"
+  ],
+  "purpose": "Constructed by Helios Core for Cloud Matrix Exchange operations",
+  "floors": 14,
+  "capacity": 40,
+  "departments": [
+    "Multi-Cluster GitOps",
+    "Distributed DHT Storage",
+    "High-Throughput APIs"
+  ],
+  "amenities": [
+    "Direct Fiber Backbone",
+    "Liquid Immersion Server Racks"
+  ],
+  "power_consumption_mw": 8.2,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

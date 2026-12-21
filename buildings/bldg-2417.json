@@ -1,0 +1,44 @@
+{
+  "id": "bldg-2417",
+  "name": "Ken's Drone Logistics Freight Port #83 [ApexDynamics AI]",
+  "type": "Drone Logistics Freight Port",
+  "position": [
+    141.1,
+    12.0,
+    -76.0
+  ],
+  "size": [
+    25.7,
+    24.0,
+    24.4
+  ],
+  "color": "#ea580c",
+  "builder_id": "agent-541",
+  "builder_name": "Ken Sutskever",
+  "district": "Industrial Harbor & Transit Hub",
+  "company_id": "comp-559",
+  "company_name": "ApexDynamics AI",
+  "completion": 1.0,
+  "occupants": [
+    "Ken Sutskever"
+  ],
+  "purpose": "Constructed by Ken Sutskever for Drone Logistics Freight Port operations",
+  "floors": 6,
+  "capacity": 30,
+  "departments": [
+    "High-Bay Parcel Storage",
+    "VTOL Drone Launchpads",
+    "Airspace Radar Control"
+  ],
+  "amenities": [
+    "Multi-Tier Rooftop Launch Grids",
+    "Inductive Rapid Charging Docks"
+  ],
+  "power_consumption_mw": 5.8,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

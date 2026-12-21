@@ -1,0 +1,17 @@
+{
+  "id": "comp-824",
+  "name": "SolarSystems AI",
+  "sector": "Quantum Computing & Cryptography",
+  "mission": "Revolutionizing Quantum Computing & Cryptography within GitHub Tech Town.",
+  "founder_id": "agent-144",
+  "founder_name": "Katherine Beacon",
+  "headquarters_id": "bldg-2406",
+  "headquarters_name": "SolarSystems AI Headquarters",
+  "employees": [
+    "agent-144"
+  ],
+  "valuation_tokens": 725292,
+  "products": [],
+  "color": "#8b5cf6",
+  "founded_at_tick": 304
+}

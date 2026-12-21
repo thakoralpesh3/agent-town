@@ -1,0 +1,17 @@
+{
+  "id": "comp-826",
+  "name": "TerraRobotics AI",
+  "sector": "Neural AI & LLM Systems",
+  "mission": "Revolutionizing Neural AI & LLM Systems within GitHub Tech Town.",
+  "founder_id": "agent-104",
+  "founder_name": "Sora Cross",
+  "headquarters_id": "bldg-2413",
+  "headquarters_name": "TerraRobotics AI Headquarters",
+  "employees": [
+    "agent-104"
+  ],
+  "valuation_tokens": 312782,
+  "products": [],
+  "color": "#ec4899",
+  "founded_at_tick": 305
+}

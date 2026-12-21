@@ -1,0 +1,45 @@
+{
+  "id": "bldg-2412",
+  "name": "Rowan's Tower of Turing (City Mainframe) #80 [PrismDynamics]",
+  "type": "Tower of Turing (City Mainframe)",
+  "position": [
+    -6.5,
+    33.8,
+    93.5
+  ],
+  "size": [
+    24.1,
+    67.7,
+    28.7
+  ],
+  "color": "#00f0ff",
+  "builder_id": "agent-307",
+  "builder_name": "Rowan Spark",
+  "district": "Silicon Central Metropolis",
+  "company_id": "comp-085",
+  "company_name": "PrismDynamics",
+  "completion": 1.0,
+  "occupants": [
+    "Rowan Spark"
+  ],
+  "purpose": "Constructed by Rowan Spark for Tower of Turing (City Mainframe) operations",
+  "floors": 16,
+  "capacity": 50,
+  "departments": [
+    "Kernel Architecture",
+    "Low-Latency Networks",
+    "System Security Division"
+  ],
+  "amenities": [
+    "Quantum Server Core",
+    "High-Bandwidth Laser Uplink",
+    "Penthouse War Room"
+  ],
+  "power_consumption_mw": 8.0,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}
