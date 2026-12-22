@@ -1,0 +1,45 @@
+{
+  "id": "bldg-2475",
+  "name": "Veda's The Agora Civic Forum #26 [ChronoLabs AI]",
+  "type": "The Agora Civic Forum",
+  "position": [
+    -163.7,
+    10.5,
+    -86.5
+  ],
+  "size": [
+    26.0,
+    21.1,
+    26.3
+  ],
+  "color": "#eab308",
+  "builder_id": "agent-651",
+  "builder_name": "Veda Dahl",
+  "district": "Cyber Living Townships",
+  "company_id": "comp-147",
+  "company_name": "ChronoLabs AI",
+  "completion": 1.0,
+  "occupants": [
+    "Veda Dahl"
+  ],
+  "purpose": "Constructed by Veda Dahl for The Agora Civic Forum operations",
+  "floors": 4,
+  "capacity": 50,
+  "departments": [
+    "Town Council Chamber",
+    "Public Archive",
+    "Smart Contract Arbitration"
+  ],
+  "amenities": [
+    "Immutable Hologram Voting Rig",
+    "Grand Assembly Hall",
+    "Open Discussion Terrace"
+  ],
+  "power_consumption_mw": 6.8,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

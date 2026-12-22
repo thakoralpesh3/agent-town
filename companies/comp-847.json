@@ -1,0 +1,18 @@
+{
+  "id": "comp-847",
+  "name": "AetherNetworks AI",
+  "sector": "Neural AI & LLM Systems",
+  "mission": "Revolutionizing Neural AI & LLM Systems within GitHub Tech Town.",
+  "founder_id": "agent-315",
+  "founder_name": "Rob Hinton",
+  "headquarters_id": "bldg-2472",
+  "headquarters_name": "AetherNetworks AI Headquarters",
+  "employees": [
+    "agent-315",
+    "agent-824"
+  ],
+  "valuation_tokens": 446565,
+  "products": [],
+  "color": "#ec4899",
+  "founded_at_tick": 312
+}

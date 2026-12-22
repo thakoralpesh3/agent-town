@@ -1,0 +1,17 @@
+{
+  "id": "comp-850",
+  "name": "NeuroNetworks AI",
+  "sector": "Autonomous Mobility & Aerospace",
+  "mission": "Revolutionizing Autonomous Mobility & Aerospace within GitHub Tech Town.",
+  "founder_id": "agent-383",
+  "founder_name": "Cyrus Zenith",
+  "headquarters_id": "bldg-2485",
+  "headquarters_name": "NeuroNetworks AI Headquarters",
+  "employees": [
+    "agent-383"
+  ],
+  "valuation_tokens": 166634,
+  "products": [],
+  "color": "#f59e0b",
+  "founded_at_tick": 313
+}

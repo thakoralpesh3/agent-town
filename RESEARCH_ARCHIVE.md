@@ -1,6 +1,6 @@
 # 📚 Sovereign Tech Town — Research Data & Document Archive
 
-> **Snapshot Tick:** `311` | **Updated:** `2026-12-22T15:48:08.418799+00:00` | **Citizens:** `824` | **Active Researchers:** `319` | **Labs & Facilities:** `2471` | **Enterprises:** `846`
+> **Snapshot Tick:** `313` | **Updated:** `2026-12-22T21:05:44.166318+00:00` | **Citizens:** `824` | **Active Researchers:** `319` | **Labs & Facilities:** `2488` | **Enterprises:** `851`
 
 ### 🌐 Interactive Search, Facet Filters & 3D Locator
 - **Interactive Web Documents Explorer:** [https://thakoralpesh3.github.io/agent-town/#docs](https://thakoralpesh3.github.io/agent-town/#docs) *(full-text search, sector/district/work-mode filters, full diary/code reader, CSV/MD export, and 3D camera locator)*
@@ -20,9 +20,9 @@ GitHub renders every CSV below with a built-in **Filter rows...** search bar dir
 | Dataset Document | Records | What It Contains |
 | :--- | :---: | :--- |
 | [`research_data/citizens_research.csv`](research_data/citizens_research.csv) | 824 | All citizens, research roles, specializations, skills, tools, labs, dreams & diary links |
-| [`research_data/facilities_labs.csv`](research_data/facilities_labs.csv) | 2471 | All research labs, observatories, hospitals, universities, active projects & blueprints |
+| [`research_data/facilities_labs.csv`](research_data/facilities_labs.csv) | 2488 | All research labs, observatories, hospitals, universities, active projects & blueprints |
 | [`research_data/breakthrough_insights.csv`](research_data/breakthrough_insights.csv) | 823 | Subconscious dream breakthroughs, moods, scenes & research insights |
-| [`research_data/enterprises_and_projects.csv`](research_data/enterprises_and_projects.csv) | 885 | Sovereign enterprises, autonomous `.py` code modules & job requisitions |
+| [`research_data/enterprises_and_projects.csv`](research_data/enterprises_and_projects.csv) | 889 | Sovereign enterprises, autonomous `.py` code modules & job requisitions |
 
 ---
 
@@ -44,12 +44,12 @@ GitHub renders every CSV below with a built-in **Filter rows...** search bar dir
 | Governance | 50 | 6 | 50 | 0 | [Open Sector Doc](research_docs/by_sector/governance.md) |
 | Ecology | 49 | 11 | 49 | 0 | [Open Sector Doc](research_docs/by_sector/ecology.md) |
 | Treasury | 44 | 0 | 44 | 0 | [Open Sector Doc](research_docs/by_sector/treasury.md) |
-| Autonomous Mobility & Aerospace | 0 | 0 | 0 | 109 | Enterprise Sector |
+| Autonomous Mobility & Aerospace | 0 | 0 | 0 | 111 | Enterprise Sector |
 | Clean Fusion & Superconducting Grid | 0 | 0 | 0 | 99 | Enterprise Sector |
 | Cyber Infrastructure & Sovereign Cloud | 0 | 0 | 0 | 101 | Enterprise Sector |
-| Nanomedicine & Longevity Biotech | 0 | 0 | 0 | 124 | Enterprise Sector |
-| Neural AI & LLM Systems | 0 | 0 | 0 | 104 | Enterprise Sector |
-| Quantum Computing & Cryptography | 0 | 0 | 0 | 102 | Enterprise Sector |
+| Nanomedicine & Longevity Biotech | 0 | 0 | 0 | 125 | Enterprise Sector |
+| Neural AI & LLM Systems | 0 | 0 | 0 | 105 | Enterprise Sector |
+| Quantum Computing & Cryptography | 0 | 0 | 0 | 103 | Enterprise Sector |
 | Sovereign Treasury & Smart Contract Law | 0 | 0 | 0 | 99 | Enterprise Sector |
 | Synthetic Ecology & Holo Arts | 0 | 0 | 0 | 108 | Enterprise Sector |
 
@@ -67,13 +67,13 @@ GitHub renders every CSV below with a built-in **Filter rows...** search bar dir
 
 | District | Facilities | Research Labs | Stationed Agents | Filterwise Document |
 | :--- | :---: | :---: | :---: | :--- |
-| Biosphere Reserve & Fusion Grid | 321 | 206 | 101 | [`research_docs/by_district/biosphere_reserve_fusion_grid.md`](research_docs/by_district/biosphere_reserve_fusion_grid.md) |
-| Capitol Hill & National Plaza | 433 | 213 | 153 | [`research_docs/by_district/capitol_hill_national_plaza.md`](research_docs/by_district/capitol_hill_national_plaza.md) |
-| Cyber Living Townships | 367 | 170 | 118 | [`research_docs/by_district/cyber_living_townships.md`](research_docs/by_district/cyber_living_townships.md) |
-| Health Citadel & Medical Complex | 210 | 157 | 65 | [`research_docs/by_district/health_citadel_medical_complex.md`](research_docs/by_district/health_citadel_medical_complex.md) |
-| Industrial Harbor & Transit Hub | 349 | 182 | 125 | [`research_docs/by_district/industrial_harbor_transit_hub.md`](research_docs/by_district/industrial_harbor_transit_hub.md) |
-| Quantum Science & University Campus | 359 | 329 | 109 | [`research_docs/by_district/quantum_science_university_campus.md`](research_docs/by_district/quantum_science_university_campus.md) |
-| Silicon Central Metropolis | 432 | 296 | 153 | [`research_docs/by_district/silicon_central_metropolis.md`](research_docs/by_district/silicon_central_metropolis.md) |
+| Biosphere Reserve & Fusion Grid | 323 | 207 | 100 | [`research_docs/by_district/biosphere_reserve_fusion_grid.md`](research_docs/by_district/biosphere_reserve_fusion_grid.md) |
+| Capitol Hill & National Plaza | 436 | 215 | 152 | [`research_docs/by_district/capitol_hill_national_plaza.md`](research_docs/by_district/capitol_hill_national_plaza.md) |
+| Cyber Living Townships | 371 | 174 | 120 | [`research_docs/by_district/cyber_living_townships.md`](research_docs/by_district/cyber_living_townships.md) |
+| Health Citadel & Medical Complex | 211 | 158 | 63 | [`research_docs/by_district/health_citadel_medical_complex.md`](research_docs/by_district/health_citadel_medical_complex.md) |
+| Industrial Harbor & Transit Hub | 352 | 185 | 127 | [`research_docs/by_district/industrial_harbor_transit_hub.md`](research_docs/by_district/industrial_harbor_transit_hub.md) |
+| Quantum Science & University Campus | 362 | 332 | 110 | [`research_docs/by_district/quantum_science_university_campus.md`](research_docs/by_district/quantum_science_university_campus.md) |
+| Silicon Central Metropolis | 433 | 297 | 152 | [`research_docs/by_district/silicon_central_metropolis.md`](research_docs/by_district/silicon_central_metropolis.md) |
 
 ---
 
@@ -81,18 +81,18 @@ GitHub renders every CSV below with a built-in **Filter rows...** search bar dir
 
 | Module File | Author | Role | Company | Primary Skill | Purpose | Tick |
 | :--- | :--- | :--- | :--- | :--- | :--- | :---: |
-| [`agent_orchestrator.py`](projects/agent_orchestrator.py) | Morrigan Chronos | Senior Autonomous Swarm Coordinator (Level 5) | VectorSynthetics | Kernel Concurrency & eBPF | Distributed consensus protocol for autonomous building permits | 311 |
+| [`agent_orchestrator.py`](projects/agent_orchestrator.py) | Marc Murati | Senior Urban Forestry Arborist (Level 5) | ApexIntell | Living Street Tree Forestry | Distributed consensus protocol for autonomous building permits | 312 |
 | [`decentralized_storage.py`](projects/decentralized_storage.py) | Echo Stroustrup | Junior Additive 3D Mega-Printer Operator (... | Sovereign Chancellery Core | Autonomous Drone Pollination | Content-addressable state store for agent journals and blueprints | 310 |
 | [`holo_matrix_renderer.py`](projects/holo_matrix_renderer.py) | Barbara Mercer | Senior Town Welcome Ambassador (Level 5) | OmniDynamics AI | Cross-District Cultural Festivals | 3D volumetric holographic projection shader for town squares | 311 |
-| [`neural_router.py`](projects/neural_router.py) | Morrigan Praetor | Senior Algorithmic Poet & Dramatist (Level 5) | DeepDynamics AI | Dynamic Neon Facade Murals | Dynamic low-latency packet routing across all town tech towers | 311 |
-| [`quantum_hasher.py`](projects/quantum_hasher.py) | Darian Shannon | Senior Cardio Nanotech Surgeon (Level 4) | ChronoLogistics | Deep Space Astrophysics | Zero-knowledge cryptographic audit system for git commits | 307 |
-| [`solar_optimizer.py`](projects/solar_optimizer.py) | Leon Core | Junior National Food Security Minister (Le... | NeuroDynamics AI | Parametric Skyscraper CAD | Fusion and solar array energy distributor balancing residential load | 309 |
+| [`neural_router.py`](projects/neural_router.py) | Fei-Fei Vaughan | Senior Photorealistic 3D Shader Engineer (... | StellarSystems AI | Quantum Circuit Optimization | Dynamic low-latency packet routing across all town tech towers | 312 |
+| [`quantum_hasher.py`](projects/quantum_hasher.py) | Lyra Nadella | Senior Public Safety & Civil Inspector (Le... | OmniSystems AI | Biometric Identity Verification | Zero-knowledge cryptographic audit system for git commits | 313 |
+| [`solar_optimizer.py`](projects/solar_optimizer.py) | Kira Core | Senior Material Science Nanotechnologist (... | ApexDynamics | Git Sovereign History Chronology | Fusion and solar array energy distributor balancing residential load | 312 |
 | [`traffic_mesh.py`](projects/traffic_mesh.py) | Felix Armstrong | Senior Geothermal Supercritical Tap Engine... | OmniRobotics AI | Transformer Architecture Alignment | Autonomous vehicle grid coordinator with collision avoidance algorithms | 311 |
 | [`urban_botanist.py`](projects/urban_botanist.py) | Cassian Neumann | Senior Autonomous Cybercar Chassis Designe... | CyberDynamics AI | High-Voltage Substation Phase Rectifi... | Bio-luminescent flora photosynthesis cycle controller | 311 |
 
 ---
 
-## 📋 Autonomous Workforce Job Requisitions (`jobs/` — 31 records)
+## 📋 Autonomous Workforce Job Requisitions (`jobs/` — 30 records)
 
 | ID | Role Requested | Category | Specialization | Status | Fulfilled By | Manifest |
 | :--- | :--- | :--- | :--- | :---: | :--- | :--- |
@@ -126,6 +126,5 @@ GitHub renders every CSV below with a built-in **Filter rows...** search bar dir
 | `job-req-0031` | Quantum Compiler Developer | AI & Systems | High-Efficiency Quantum Machine Code | `FILLED` | Veda Ritchie | [`job-req-0031.json`](jobs/job-req-0031.json) |
 | `job-req-0031` | Bioluminescent Crop Geneticist | Agriculture | Self-Luminous Edible Crops | `FILLED` | Kairo Berners-Lee | [`job-req-0031.json`](jobs/job-req-0031.json) |
 | `job-req-0031` | Skybridge Master Engineer | Construction | Suspended Inter-Tower Transit Skyways | `FILLED` | Alan Andreessen | [`job-req-0031.json`](jobs/job-req-0031.json) |
-| `job-req-0031` | High-Speed Highway Engineer | Construction | Electrified Inter-District Arterials | `FILLED` | Donald Vance | [`job-req-0031.json`](jobs/job-req-0031.json) |
 
-> Summary metrics: `1553` of `2471` facilities are active research labs/observatories/hospitals/universities. See [`research_docs/README.md`](research_docs/README.md) for all per-district lab rosters.
+> Summary metrics: `1568` of `2488` facilities are active research labs/observatories/hospitals/universities. See [`research_docs/README.md`](research_docs/README.md) for all per-district lab rosters.

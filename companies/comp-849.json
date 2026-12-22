@@ -1,0 +1,17 @@
+{
+  "id": "comp-849",
+  "name": "ChronoFoundry AI",
+  "sector": "Nanomedicine & Longevity Biotech",
+  "mission": "Revolutionizing Nanomedicine & Longevity Biotech within GitHub Tech Town.",
+  "founder_id": "agent-616",
+  "founder_name": "Brendan Vaughan",
+  "headquarters_id": "bldg-2481",
+  "headquarters_name": "ChronoFoundry AI Headquarters",
+  "employees": [
+    "agent-616"
+  ],
+  "valuation_tokens": 169084,
+  "products": [],
+  "color": "#ef4444",
+  "founded_at_tick": 313
+}

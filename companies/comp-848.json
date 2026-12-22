@@ -1,0 +1,17 @@
+{
+  "id": "comp-848",
+  "name": "PrismMatrix AI",
+  "sector": "Quantum Computing & Cryptography",
+  "mission": "Revolutionizing Quantum Computing & Cryptography within GitHub Tech Town.",
+  "founder_id": "agent-475",
+  "founder_name": "Leslie Odersky",
+  "headquarters_id": "bldg-2479",
+  "headquarters_name": "PrismMatrix AI Headquarters",
+  "employees": [
+    "agent-475"
+  ],
+  "valuation_tokens": 186454,
+  "products": [],
+  "color": "#8b5cf6",
+  "founded_at_tick": 312
+}
