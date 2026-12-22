@@ -1,0 +1,17 @@
+{
+  "id": "comp-837",
+  "name": "DeepLabs AI",
+  "sector": "Autonomous Mobility & Aerospace",
+  "mission": "Revolutionizing Autonomous Mobility & Aerospace within GitHub Tech Town.",
+  "founder_id": "agent-714",
+  "founder_name": "Rich Hinton",
+  "headquarters_id": "bldg-2445",
+  "headquarters_name": "DeepLabs AI Headquarters",
+  "employees": [
+    "agent-714"
+  ],
+  "valuation_tokens": 285155,
+  "products": [],
+  "color": "#f59e0b",
+  "founded_at_tick": 308
+}

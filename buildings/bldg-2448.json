@@ -1,0 +1,45 @@
+{
+  "id": "bldg-2448",
+  "name": "Yoshua's Cyber Living Township Alpha #17 [TerraSystems AI]",
+  "type": "Cyber Living Township Alpha",
+  "position": [
+    -137.1,
+    11.6,
+    -61.7
+  ],
+  "size": [
+    28.7,
+    23.2,
+    23.6
+  ],
+  "color": "#22c55e",
+  "builder_id": "agent-492",
+  "builder_name": "Yoshua Smith",
+  "district": "Cyber Living Townships",
+  "company_id": "comp-722",
+  "company_name": "TerraSystems AI",
+  "completion": 1.0,
+  "occupants": [
+    "Yoshua Smith"
+  ],
+  "purpose": "Constructed by Yoshua Smith for Cyber Living Township Alpha operations",
+  "floors": 7,
+  "capacity": 45,
+  "departments": [
+    "Residential Suites",
+    "Communal Kitchen",
+    "Quiet Meditation Glade"
+  ],
+  "amenities": [
+    "Aero-Garden Balconies",
+    "Induction Recharging Beds",
+    "Filtered Atmosphere"
+  ],
+  "power_consumption_mw": 8.5,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

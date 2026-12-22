@@ -1,0 +1,46 @@
+{
+  "id": "bldg-2444",
+  "name": "Theron's National Central Bank & Treasury #64 [SovereignGenetics]",
+  "type": "National Central Bank & Treasury",
+  "position": [
+    25.8,
+    17.2,
+    43.4
+  ],
+  "size": [
+    27.7,
+    34.5,
+    34.9
+  ],
+  "color": "#eab308",
+  "builder_id": "agent-647",
+  "builder_name": "Theron Rossum",
+  "district": "Capitol Hill & National Plaza",
+  "company_id": "comp-053",
+  "company_name": "SovereignGenetics",
+  "completion": 1.0,
+  "occupants": [
+    "Theron Rossum"
+  ],
+  "purpose": "Constructed by Theron Rossum for National Central Bank & Treasury operations",
+  "floors": 8,
+  "capacity": 45,
+  "departments": [
+    "Sovereign Wealth Reserve",
+    "Algorithmic Monetary Core",
+    "DeFi Liquidity Hub",
+    "Bond Issuance"
+  ],
+  "amenities": [
+    "Deep Underground Cold Vault",
+    "Quantum Key Distribution Link",
+    "Dynamic Exchange Floor"
+  ],
+  "power_consumption_mw": 5.3,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

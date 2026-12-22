@@ -1,0 +1,17 @@
+{
+  "id": "comp-838",
+  "name": "OmniMatrix AI",
+  "sector": "Autonomous Mobility & Aerospace",
+  "mission": "Revolutionizing Autonomous Mobility & Aerospace within GitHub Tech Town.",
+  "founder_id": "agent-183",
+  "founder_name": "Seraph Weaver",
+  "headquarters_id": "bldg-2446",
+  "headquarters_name": "OmniMatrix AI Headquarters",
+  "employees": [
+    "agent-183"
+  ],
+  "valuation_tokens": 378171,
+  "products": [],
+  "color": "#f59e0b",
+  "founded_at_tick": 308
+}

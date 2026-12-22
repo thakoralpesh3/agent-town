@@ -1,0 +1,46 @@
+{
+  "id": "bldg-2449",
+  "name": "Alan's National Hospital & Nanomedical Citadel #66 [ApexRobotics AI]",
+  "type": "National Hospital & Nanomedical Citadel",
+  "position": [
+    -178.2,
+    22.5,
+    36.4
+  ],
+  "size": [
+    31.2,
+    45.1,
+    29.8
+  ],
+  "color": "#ef4444",
+  "builder_id": "agent-152",
+  "builder_name": "Alan Dijkstra",
+  "district": "Health Citadel & Medical Complex",
+  "company_id": "comp-443",
+  "company_name": "ApexRobotics AI",
+  "completion": 1.0,
+  "occupants": [
+    "Alan Dijkstra"
+  ],
+  "purpose": "Constructed by Alan Dijkstra for National Hospital & Nanomedical Citadel operations",
+  "floors": 10,
+  "capacity": 55,
+  "departments": [
+    "Emergency Trauma & Triage",
+    "Nanotech Robotic Surgery",
+    "Cellular Regeneration",
+    "Epidemic Control"
+  ],
+  "amenities": [
+    "Rooftop VTOL Helipads",
+    "Cryogenic Stasis Chambers",
+    "Sterile Nanotech Cleanrooms"
+  ],
+  "power_consumption_mw": 8.2,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}
