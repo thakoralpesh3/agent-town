@@ -1,0 +1,44 @@
+{
+  "id": "bldg-2425",
+  "name": "Roxas's Drone Logistics Freight Port #14 [SovereignTechnologies AI]",
+  "type": "Drone Logistics Freight Port",
+  "position": [
+    45.9,
+    16.9,
+    -65.4
+  ],
+  "size": [
+    30.7,
+    33.8,
+    29.4
+  ],
+  "color": "#ea580c",
+  "builder_id": "agent-715",
+  "builder_name": "Roxas Zenith",
+  "district": "Industrial Harbor & Transit Hub",
+  "company_id": "comp-760",
+  "company_name": "SovereignTechnologies AI",
+  "completion": 1.0,
+  "occupants": [
+    "Roxas Zenith"
+  ],
+  "purpose": "Constructed by Roxas Zenith for Drone Logistics Freight Port operations",
+  "floors": 6,
+  "capacity": 30,
+  "departments": [
+    "High-Bay Parcel Storage",
+    "VTOL Drone Launchpads",
+    "Airspace Radar Control"
+  ],
+  "amenities": [
+    "Multi-Tier Rooftop Launch Grids",
+    "Inductive Rapid Charging Docks"
+  ],
+  "power_consumption_mw": 8.3,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

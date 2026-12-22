@@ -1,0 +1,45 @@
+{
+  "id": "bldg-2424",
+  "name": "Cassian's The Agora Civic Forum #89 [SynapseTechnologies]",
+  "type": "The Agora Civic Forum",
+  "position": [
+    -53.4,
+    9.9,
+    -84.2
+  ],
+  "size": [
+    27.1,
+    19.8,
+    26.9
+  ],
+  "color": "#eab308",
+  "builder_id": "agent-536",
+  "builder_name": "Cassian Stroustrup",
+  "district": "Cyber Living Townships",
+  "company_id": "comp-045",
+  "company_name": "SynapseTechnologies",
+  "completion": 1.0,
+  "occupants": [
+    "Cassian Stroustrup"
+  ],
+  "purpose": "Constructed by Cassian Stroustrup for The Agora Civic Forum operations",
+  "floors": 4,
+  "capacity": 50,
+  "departments": [
+    "Town Council Chamber",
+    "Public Archive",
+    "Smart Contract Arbitration"
+  ],
+  "amenities": [
+    "Immutable Hologram Voting Rig",
+    "Grand Assembly Hall",
+    "Open Discussion Terrace"
+  ],
+  "power_consumption_mw": 6.3,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

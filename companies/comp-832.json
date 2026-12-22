@@ -1,0 +1,17 @@
+{
+  "id": "comp-832",
+  "name": "TerraRobotics AI",
+  "sector": "Neural AI & LLM Systems",
+  "mission": "Revolutionizing Neural AI & LLM Systems within GitHub Tech Town.",
+  "founder_id": "agent-479",
+  "founder_name": "Orion Armstrong",
+  "headquarters_id": "bldg-2433",
+  "headquarters_name": "TerraRobotics AI Headquarters",
+  "employees": [
+    "agent-479"
+  ],
+  "valuation_tokens": 736568,
+  "products": [],
+  "color": "#ec4899",
+  "founded_at_tick": 307
+}

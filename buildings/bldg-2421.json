@@ -1,0 +1,45 @@
+{
+  "id": "bldg-2421",
+  "name": "Kassandra's The Agora Civic Forum #21 [CyberMatrix]",
+  "type": "The Agora Civic Forum",
+  "position": [
+    -163.2,
+    13.5,
+    -71.0
+  ],
+  "size": [
+    29.3,
+    26.9,
+    32.8
+  ],
+  "color": "#eab308",
+  "builder_id": "agent-598",
+  "builder_name": "Kassandra Knuth",
+  "district": "Cyber Living Townships",
+  "company_id": "comp-043",
+  "company_name": "CyberMatrix",
+  "completion": 1.0,
+  "occupants": [
+    "Kassandra Knuth"
+  ],
+  "purpose": "Constructed by Kassandra Knuth for The Agora Civic Forum operations",
+  "floors": 4,
+  "capacity": 50,
+  "departments": [
+    "Town Council Chamber",
+    "Public Archive",
+    "Smart Contract Arbitration"
+  ],
+  "amenities": [
+    "Immutable Hologram Voting Rig",
+    "Grand Assembly Hall",
+    "Open Discussion Terrace"
+  ],
+  "power_consumption_mw": 3.6,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

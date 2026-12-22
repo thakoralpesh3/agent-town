@@ -1,0 +1,17 @@
+{
+  "id": "comp-834",
+  "name": "NeuroSystems AI",
+  "sector": "Autonomous Mobility & Aerospace",
+  "mission": "Revolutionizing Autonomous Mobility & Aerospace within GitHub Tech Town.",
+  "founder_id": "agent-187",
+  "founder_name": "Yoshua Solstice",
+  "headquarters_id": "bldg-2439",
+  "headquarters_name": "NeuroSystems AI Headquarters",
+  "employees": [
+    "agent-187"
+  ],
+  "valuation_tokens": 191408,
+  "products": [],
+  "color": "#f59e0b",
+  "founded_at_tick": 307
+}

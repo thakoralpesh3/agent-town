@@ -1,0 +1,45 @@
+{
+  "id": "bldg-2435",
+  "name": "Axel's The Agora Civic Forum #73 [NeuroNetworks AI]",
+  "type": "The Agora Civic Forum",
+  "position": [
+    -174.9,
+    12.7,
+    -78.3
+  ],
+  "size": [
+    32.1,
+    25.4,
+    27.5
+  ],
+  "color": "#eab308",
+  "builder_id": "agent-260",
+  "builder_name": "Axel Smith",
+  "district": "Cyber Living Townships",
+  "company_id": "comp-592",
+  "company_name": "NeuroNetworks AI",
+  "completion": 1.0,
+  "occupants": [
+    "Axel Smith"
+  ],
+  "purpose": "Constructed by Axel Smith for The Agora Civic Forum operations",
+  "floors": 4,
+  "capacity": 50,
+  "departments": [
+    "Town Council Chamber",
+    "Public Archive",
+    "Smart Contract Arbitration"
+  ],
+  "amenities": [
+    "Immutable Hologram Voting Rig",
+    "Grand Assembly Hall",
+    "Open Discussion Terrace"
+  ],
+  "power_consumption_mw": 3.8,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

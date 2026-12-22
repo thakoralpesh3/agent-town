@@ -1,0 +1,17 @@
+{
+  "id": "comp-829",
+  "name": "ApexMatrix AI",
+  "sector": "Autonomous Mobility & Aerospace",
+  "mission": "Revolutionizing Autonomous Mobility & Aerospace within GitHub Tech Town.",
+  "founder_id": "agent-011",
+  "founder_name": "Rachel Carson",
+  "headquarters_id": "bldg-2423",
+  "headquarters_name": "ApexMatrix AI Headquarters",
+  "employees": [
+    "agent-011"
+  ],
+  "valuation_tokens": 740967,
+  "products": [],
+  "color": "#f59e0b",
+  "founded_at_tick": 306
+}

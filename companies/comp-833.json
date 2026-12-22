@@ -1,0 +1,17 @@
+{
+  "id": "comp-833",
+  "name": "ChronoVentures AI",
+  "sector": "Quantum Computing & Cryptography",
+  "mission": "Revolutionizing Quantum Computing & Cryptography within GitHub Tech Town.",
+  "founder_id": "agent-383",
+  "founder_name": "Cyrus Zenith",
+  "headquarters_id": "bldg-2434",
+  "headquarters_name": "ChronoVentures AI Headquarters",
+  "employees": [
+    "agent-383"
+  ],
+  "valuation_tokens": 255583,
+  "products": [],
+  "color": "#8b5cf6",
+  "founded_at_tick": 307
+}
