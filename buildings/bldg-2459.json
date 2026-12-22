@@ -1,0 +1,44 @@
+{
+  "id": "bldg-2459",
+  "name": "Fei-Fei's Quantum Logic Foundry #47 [PrismEnergy AI]",
+  "type": "Quantum Logic Foundry",
+  "position": [
+    62.0,
+    14.9,
+    53.9
+  ],
+  "size": [
+    30.8,
+    29.8,
+    28.2
+  ],
+  "color": "#8b5cf6",
+  "builder_id": "agent-201",
+  "builder_name": "Fei-Fei Kahn",
+  "district": "Quantum Science & University Campus",
+  "company_id": "comp-790",
+  "company_name": "PrismEnergy AI",
+  "completion": 1.0,
+  "occupants": [
+    "Fei-Fei Kahn"
+  ],
+  "purpose": "Constructed by Fei-Fei Kahn for Quantum Logic Foundry operations",
+  "floors": 6,
+  "capacity": 30,
+  "departments": [
+    "Topological Qubit Design",
+    "Lattice Cryptography",
+    "Quantum Error Correction"
+  ],
+  "amenities": [
+    "Milli-Kelvin Dilution Refrigerators",
+    "Superconducting Shielded Vault"
+  ],
+  "power_consumption_mw": 3.7,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

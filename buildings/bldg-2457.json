@@ -1,0 +1,45 @@
+{
+  "id": "bldg-2457",
+  "name": "Cassian's Tokamak Fusion Reactor Station #42 [CyberSolutions AI]",
+  "type": "Tokamak Fusion Reactor Station",
+  "position": [
+    -50.5,
+    12.9,
+    -98.5
+  ],
+  "size": [
+    28.7,
+    25.9,
+    34.9
+  ],
+  "color": "#be123c",
+  "builder_id": "agent-206",
+  "builder_name": "Cassian Hopper",
+  "district": "Biosphere Reserve & Fusion Grid",
+  "company_id": "comp-744",
+  "company_name": "CyberSolutions AI",
+  "completion": 1.0,
+  "occupants": [
+    "Cassian Hopper"
+  ],
+  "purpose": "Constructed by Cassian Hopper for Tokamak Fusion Reactor Station operations",
+  "floors": 4,
+  "capacity": 30,
+  "departments": [
+    "Magnetic Containment Pod",
+    "Superconducting Grid Dispatch",
+    "Plasma Diagnostics"
+  ],
+  "amenities": [
+    "Toroidal Vacuum Chamber",
+    "Cryo-Containment Ring",
+    "Direct Power Feeder"
+  ],
+  "power_consumption_mw": 3.6,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

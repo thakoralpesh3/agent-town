@@ -1,0 +1,17 @@
+{
+  "id": "comp-844",
+  "name": "OmniMatrix AI",
+  "sector": "Nanomedicine & Longevity Biotech",
+  "mission": "Revolutionizing Nanomedicine & Longevity Biotech within GitHub Tech Town.",
+  "founder_id": "agent-527",
+  "founder_name": "Satya Vex",
+  "headquarters_id": "bldg-2467",
+  "headquarters_name": "OmniMatrix AI Headquarters",
+  "employees": [
+    "agent-527"
+  ],
+  "valuation_tokens": 345012,
+  "products": [],
+  "color": "#ef4444",
+  "founded_at_tick": 311
+}

@@ -1,0 +1,17 @@
+{
+  "id": "comp-841",
+  "name": "ChronoSynthetics AI",
+  "sector": "Cyber Infrastructure & Sovereign Cloud",
+  "mission": "Revolutionizing Cyber Infrastructure & Sovereign Cloud within GitHub Tech Town.",
+  "founder_id": "agent-006",
+  "founder_name": "Dennis Ritchie",
+  "headquarters_id": "bldg-2463",
+  "headquarters_name": "ChronoSynthetics AI Headquarters",
+  "employees": [
+    "agent-006"
+  ],
+  "valuation_tokens": 623338,
+  "products": [],
+  "color": "#00f0ff",
+  "founded_at_tick": 310
+}

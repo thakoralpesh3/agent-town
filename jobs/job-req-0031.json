@@ -1,14 +1,14 @@
 {
   "id": "job-req-0031",
-  "role": "Atmospheric Filtration Engineer",
-  "category": "Ecology",
-  "specialization": "Pristine Urban Air Purity Standards",
+  "role": "Civic Sports & Recreation Director",
+  "category": "Hospitality",
+  "specialization": "Physical & Cyber Athletics Leagues",
   "urgency": "STANDARD",
   "requesting_company": null,
-  "requesting_building": "Atmospheric Filtration Engineer Hub",
-  "salary_offered": 15000,
-  "created_at_tick": 296,
+  "requesting_building": "Civic Sports & Recreation Director Hub",
+  "salary_offered": 13400,
+  "created_at_tick": 311,
   "status": "FILLED",
-  "filled_by_agent_id": "agent-823",
-  "filled_by_agent_name": "Liora Blaze"
+  "filled_by_agent_id": "agent-824",
+  "filled_by_agent_name": "Jensen Vex"
 }

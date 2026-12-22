@@ -1,0 +1,45 @@
+{
+  "id": "bldg-2462",
+  "name": "Guido's Grand Astronomical Observatory #35 [SovereignGenetics]",
+  "type": "Grand Astronomical Observatory",
+  "position": [
+    104.0,
+    13.0,
+    46.4
+  ],
+  "size": [
+    26.4,
+    26.0,
+    25.5
+  ],
+  "color": "#c084fc",
+  "builder_id": "agent-020",
+  "builder_name": "Guido van Rossum",
+  "district": "Quantum Science & University Campus",
+  "company_id": "comp-053",
+  "company_name": "SovereignGenetics",
+  "completion": 1.0,
+  "occupants": [
+    "Guido van Rossum"
+  ],
+  "purpose": "Constructed by Guido van Rossum for Grand Astronomical Observatory operations",
+  "floors": 6,
+  "capacity": 25,
+  "departments": [
+    "Deep Space Spectroscopy",
+    "Gravitational Wave Monitoring",
+    "Exoplanet Atmosphere Lab"
+  ],
+  "amenities": [
+    "Rotating Dome Cupola",
+    "Cryo-Cooled Optical Telescope",
+    "Direct Spaceport Link"
+  ],
+  "power_consumption_mw": 7.2,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

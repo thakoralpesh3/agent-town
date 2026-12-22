@@ -1,0 +1,17 @@
+{
+  "id": "comp-845",
+  "name": "SolarFederation AI",
+  "sector": "Nanomedicine & Longevity Biotech",
+  "mission": "Revolutionizing Nanomedicine & Longevity Biotech within GitHub Tech Town.",
+  "founder_id": "agent-100",
+  "founder_name": "Claude von Neumann",
+  "headquarters_id": "bldg-2469",
+  "headquarters_name": "SolarFederation AI Headquarters",
+  "employees": [
+    "agent-100"
+  ],
+  "valuation_tokens": 520124,
+  "products": [],
+  "color": "#ef4444",
+  "founded_at_tick": 311
+}

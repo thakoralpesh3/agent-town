@@ -1,0 +1,17 @@
+{
+  "id": "comp-840",
+  "name": "SynapseEnergy AI",
+  "sector": "Autonomous Mobility & Aerospace",
+  "mission": "Revolutionizing Autonomous Mobility & Aerospace within GitHub Tech Town.",
+  "founder_id": "agent-782",
+  "founder_name": "Woz Tinkerer",
+  "headquarters_id": "bldg-2456",
+  "headquarters_name": "SynapseEnergy AI Headquarters",
+  "employees": [
+    "agent-782"
+  ],
+  "valuation_tokens": 384217,
+  "products": [],
+  "color": "#f59e0b",
+  "founded_at_tick": 310
+}

@@ -1,0 +1,45 @@
+{
+  "id": "bldg-2468",
+  "name": "Leslie's Tokamak Fusion Reactor Station #17 [BioSystems]",
+  "type": "Tokamak Fusion Reactor Station",
+  "position": [
+    4.5,
+    13.7,
+    -105.1
+  ],
+  "size": [
+    30.2,
+    27.3,
+    33.8
+  ],
+  "color": "#be123c",
+  "builder_id": "agent-288",
+  "builder_name": "Leslie Wozniak",
+  "district": "Biosphere Reserve & Fusion Grid",
+  "company_id": "comp-371",
+  "company_name": "BioSystems",
+  "completion": 1.0,
+  "occupants": [
+    "Leslie Wozniak"
+  ],
+  "purpose": "Constructed by Leslie Wozniak for Tokamak Fusion Reactor Station operations",
+  "floors": 4,
+  "capacity": 30,
+  "departments": [
+    "Magnetic Containment Pod",
+    "Superconducting Grid Dispatch",
+    "Plasma Diagnostics"
+  ],
+  "amenities": [
+    "Toroidal Vacuum Chamber",
+    "Cryo-Containment Ring",
+    "Direct Power Feeder"
+  ],
+  "power_consumption_mw": 7.6,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}
