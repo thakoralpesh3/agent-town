@@ -1,0 +1,17 @@
+{
+  "id": "comp-871",
+  "name": "NeuroLogistics AI",
+  "sector": "Cyber Infrastructure & Sovereign Cloud",
+  "mission": "Revolutionizing Cyber Infrastructure & Sovereign Cloud within GitHub Tech Town.",
+  "founder_id": "agent-092",
+  "founder_name": "Sylvia Binary",
+  "headquarters_id": "bldg-2545",
+  "headquarters_name": "NeuroLogistics AI Headquarters",
+  "employees": [
+    "agent-092"
+  ],
+  "valuation_tokens": 572727,
+  "products": [],
+  "color": "#00f0ff",
+  "founded_at_tick": 320
+}

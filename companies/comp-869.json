@@ -1,0 +1,17 @@
+{
+  "id": "comp-869",
+  "name": "BioSystems AI",
+  "sector": "Quantum Computing & Cryptography",
+  "mission": "Revolutionizing Quantum Computing & Cryptography within GitHub Tech Town.",
+  "founder_id": "agent-477",
+  "founder_name": "Jensen Core",
+  "headquarters_id": "bldg-2537",
+  "headquarters_name": "BioSystems AI Headquarters",
+  "employees": [
+    "agent-477"
+  ],
+  "valuation_tokens": 264185,
+  "products": [],
+  "color": "#8b5cf6",
+  "founded_at_tick": 320
+}

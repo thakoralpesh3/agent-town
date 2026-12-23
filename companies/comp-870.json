@@ -1,0 +1,17 @@
+{
+  "id": "comp-870",
+  "name": "ApexIntell AI",
+  "sector": "Neural AI & LLM Systems",
+  "mission": "Revolutionizing Neural AI & LLM Systems within GitHub Tech Town.",
+  "founder_id": "agent-056",
+  "founder_name": "Veda Sovereign",
+  "headquarters_id": "bldg-2539",
+  "headquarters_name": "ApexIntell AI Headquarters",
+  "employees": [
+    "agent-056"
+  ],
+  "valuation_tokens": 739414,
+  "products": [],
+  "color": "#ec4899",
+  "founded_at_tick": 320
+}

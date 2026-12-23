@@ -1,0 +1,45 @@
+{
+  "id": "bldg-2544",
+  "name": "Mira's Tokamak Fusion Reactor Station #54 [NexusSystems AI]",
+  "type": "Tokamak Fusion Reactor Station",
+  "position": [
+    -39.6,
+    14.0,
+    -150.7
+  ],
+  "size": [
+    31.3,
+    27.9,
+    32.6
+  ],
+  "color": "#be123c",
+  "builder_id": "agent-217",
+  "builder_name": "Mira Vanguard",
+  "district": "Biosphere Reserve & Fusion Grid",
+  "company_id": "comp-401",
+  "company_name": "NexusSystems AI",
+  "completion": 1.0,
+  "occupants": [
+    "Mira Vanguard"
+  ],
+  "purpose": "Constructed by Mira Vanguard for Tokamak Fusion Reactor Station operations",
+  "floors": 4,
+  "capacity": 30,
+  "departments": [
+    "Magnetic Containment Pod",
+    "Superconducting Grid Dispatch",
+    "Plasma Diagnostics"
+  ],
+  "amenities": [
+    "Toroidal Vacuum Chamber",
+    "Cryo-Containment Ring",
+    "Direct Power Feeder"
+  ],
+  "power_consumption_mw": 8.7,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

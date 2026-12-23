@@ -1,0 +1,45 @@
+{
+  "id": "bldg-2549",
+  "name": "Dorothy's Tokamak Fusion Reactor Station #49 [PrismDynamics AI]",
+  "type": "Tokamak Fusion Reactor Station",
+  "position": [
+    -39.2,
+    12.0,
+    -160.7
+  ],
+  "size": [
+    30.2,
+    24.0,
+    29.4
+  ],
+  "color": "#be123c",
+  "builder_id": "agent-391",
+  "builder_name": "Dorothy Spark",
+  "district": "Biosphere Reserve & Fusion Grid",
+  "company_id": "comp-097",
+  "company_name": "PrismDynamics AI",
+  "completion": 1.0,
+  "occupants": [
+    "Dorothy Spark"
+  ],
+  "purpose": "Constructed by Dorothy Spark for Tokamak Fusion Reactor Station operations",
+  "floors": 4,
+  "capacity": 30,
+  "departments": [
+    "Magnetic Containment Pod",
+    "Superconducting Grid Dispatch",
+    "Plasma Diagnostics"
+  ],
+  "amenities": [
+    "Toroidal Vacuum Chamber",
+    "Cryo-Containment Ring",
+    "Direct Power Feeder"
+  ],
+  "power_consumption_mw": 5.8,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}
