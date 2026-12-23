@@ -1,0 +1,17 @@
+{
+  "id": "comp-854",
+  "name": "StellarSystems AI",
+  "sector": "Clean Fusion & Superconducting Grid",
+  "mission": "Revolutionizing Clean Fusion & Superconducting Grid within GitHub Tech Town.",
+  "founder_id": "agent-490",
+  "founder_name": "Echo Neumann",
+  "headquarters_id": "bldg-2491",
+  "headquarters_name": "StellarSystems AI Headquarters",
+  "employees": [
+    "agent-490"
+  ],
+  "valuation_tokens": 361418,
+  "products": [],
+  "color": "#e11d48",
+  "founded_at_tick": 314
+}

@@ -1,0 +1,46 @@
+{
+  "id": "bldg-2496",
+  "name": "Sam's National Hospital & Nanomedical Citadel #33 [QuantumMatrix]",
+  "type": "National Hospital & Nanomedical Citadel",
+  "position": [
+    -71.0,
+    19.0,
+    8.8
+  ],
+  "size": [
+    33.2,
+    37.9,
+    37.8
+  ],
+  "color": "#ef4444",
+  "builder_id": "agent-188",
+  "builder_name": "Sam Helix",
+  "district": "Health Citadel & Medical Complex",
+  "company_id": "comp-107",
+  "company_name": "QuantumMatrix",
+  "completion": 1.0,
+  "occupants": [
+    "Sam Helix"
+  ],
+  "purpose": "Constructed by Sam Helix for National Hospital & Nanomedical Citadel operations",
+  "floors": 10,
+  "capacity": 55,
+  "departments": [
+    "Emergency Trauma & Triage",
+    "Nanotech Robotic Surgery",
+    "Cellular Regeneration",
+    "Epidemic Control"
+  ],
+  "amenities": [
+    "Rooftop VTOL Helipads",
+    "Cryogenic Stasis Chambers",
+    "Sterile Nanotech Cleanrooms"
+  ],
+  "power_consumption_mw": 4.1,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

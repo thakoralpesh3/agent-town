@@ -1,0 +1,45 @@
+{
+  "id": "bldg-2500",
+  "name": "Cipher's Hydroponic Agricultural Biodome #63 [TerraLabs]",
+  "type": "Hydroponic Agricultural Biodome",
+  "position": [
+    58.0,
+    10.4,
+    -162.5
+  ],
+  "size": [
+    36.6,
+    20.7,
+    36.5
+  ],
+  "color": "#16a34a",
+  "builder_id": "agent-681",
+  "builder_name": "Cipher Circuit",
+  "district": "Biosphere Reserve & Fusion Grid",
+  "company_id": "comp-106",
+  "company_name": "TerraLabs",
+  "completion": 1.0,
+  "occupants": [
+    "Cipher Circuit"
+  ],
+  "purpose": "Constructed by Cipher Circuit for Hydroponic Agricultural Biodome operations",
+  "floors": 3,
+  "capacity": 35,
+  "departments": [
+    "Vertical Aeroponics Towers",
+    "Nutrient Mist Laboratory",
+    "Photosynthesis Optimization"
+  ],
+  "amenities": [
+    "Geodesic Glass Dome",
+    "Automated Harvesting Gantry",
+    "Micro-Climate Regulators"
+  ],
+  "power_consumption_mw": 7.2,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

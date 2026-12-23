@@ -1,0 +1,17 @@
+{
+  "id": "comp-855",
+  "name": "SolarVentures AI",
+  "sector": "Nanomedicine & Longevity Biotech",
+  "mission": "Revolutionizing Nanomedicine & Longevity Biotech within GitHub Tech Town.",
+  "founder_id": "agent-057",
+  "founder_name": "Nick Mercer",
+  "headquarters_id": "bldg-2492",
+  "headquarters_name": "SolarVentures AI Headquarters",
+  "employees": [
+    "agent-057"
+  ],
+  "valuation_tokens": 376450,
+  "products": [],
+  "color": "#ef4444",
+  "founded_at_tick": 314
+}

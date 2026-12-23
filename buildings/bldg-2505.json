@@ -1,0 +1,45 @@
+{
+  "id": "bldg-2505",
+  "name": "Carl's Cyber Living Township Beta #20 [AetherGenetics AI]",
+  "type": "Cyber Living Township Beta",
+  "position": [
+    -148.5,
+    12.6,
+    -135.3
+  ],
+  "size": [
+    23.6,
+    25.2,
+    26.5
+  ],
+  "color": "#16a34a",
+  "builder_id": "agent-027",
+  "builder_name": "Carl Sagan",
+  "district": "Cyber Living Townships",
+  "company_id": "comp-781",
+  "company_name": "AetherGenetics AI",
+  "completion": 1.0,
+  "occupants": [
+    "Carl Sagan"
+  ],
+  "purpose": "Constructed by Carl Sagan for Cyber Living Township Beta operations",
+  "floors": 7,
+  "capacity": 45,
+  "departments": [
+    "Residential Living",
+    "Private Study Modules",
+    "Biometric Circadian Suites"
+  ],
+  "amenities": [
+    "Living Mycelium Soil Mesh",
+    "Acoustic Noise Cloak",
+    "Community Dining Hall"
+  ],
+  "power_consumption_mw": 7.2,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}
