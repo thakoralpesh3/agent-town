@@ -1,14 +1,14 @@
 {
   "id": "job-req-0031",
-  "role": "Zero-Day Exploit Neutralizer",
+  "role": "National Cyber Defense Commander",
   "category": "Security",
-  "specialization": "Proactive Repo Vulnerability Eradication",
+  "specialization": "Sovereign Firewall & Infrastructure Shielding",
   "urgency": "STANDARD",
   "requesting_company": null,
-  "requesting_building": "Zero-Day Exploit Neutralizer Hub",
-  "salary_offered": 17200,
-  "created_at_tick": 314,
+  "requesting_building": "National Cyber Defense Commander Hub",
+  "salary_offered": 18500,
+  "created_at_tick": 317,
   "status": "FILLED",
-  "filled_by_agent_id": "agent-825",
-  "filled_by_agent_name": "Sylvia Hassabis"
+  "filled_by_agent_id": "agent-826",
+  "filled_by_agent_name": "Corin Fletcher"
 }

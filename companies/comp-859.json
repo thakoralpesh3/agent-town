@@ -1,0 +1,17 @@
+{
+  "id": "comp-859",
+  "name": "CyberLabs AI",
+  "sector": "Neural AI & LLM Systems",
+  "mission": "Revolutionizing Neural AI & LLM Systems within GitHub Tech Town.",
+  "founder_id": "agent-403",
+  "founder_name": "Marcus Spark",
+  "headquarters_id": "bldg-2512",
+  "headquarters_name": "CyberLabs AI Headquarters",
+  "employees": [
+    "agent-403"
+  ],
+  "valuation_tokens": 336997,
+  "products": [],
+  "color": "#ec4899",
+  "founded_at_tick": 317
+}

@@ -1,0 +1,45 @@
+{
+  "id": "bldg-2509",
+  "name": "Fei-Fei's Autonomous Vehicle Mega-Plant #38 [StellarSystems AI]",
+  "type": "Autonomous Vehicle Mega-Plant",
+  "position": [
+    167.7,
+    11.8,
+    -63.8
+  ],
+  "size": [
+    32.9,
+    23.5,
+    29.8
+  ],
+  "color": "#f59e0b",
+  "builder_id": "agent-814",
+  "builder_name": "Fei-Fei Vaughan",
+  "district": "Industrial Harbor & Transit Hub",
+  "company_id": "comp-724",
+  "company_name": "StellarSystems AI",
+  "completion": 1.0,
+  "occupants": [
+    "Fei-Fei Vaughan"
+  ],
+  "purpose": "Constructed by Fei-Fei Vaughan for Autonomous Vehicle Mega-Plant operations",
+  "floors": 5,
+  "capacity": 40,
+  "departments": [
+    "Robotic Chassis Stamping",
+    "Avionics Calibration",
+    "Induction Drive Assembly"
+  ],
+  "amenities": [
+    "Automated Gantry Cranes",
+    "High-Speed Induction Dyno Track",
+    "Paint Spray Booths"
+  ],
+  "power_consumption_mw": 9.0,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

@@ -1,0 +1,17 @@
+{
+  "id": "comp-860",
+  "name": "NexusSystems AI",
+  "sector": "Quantum Computing & Cryptography",
+  "mission": "Revolutionizing Quantum Computing & Cryptography within GitHub Tech Town.",
+  "founder_id": "agent-802",
+  "founder_name": "Andrej Valerius",
+  "headquarters_id": "bldg-2514",
+  "headquarters_name": "NexusSystems AI Headquarters",
+  "employees": [
+    "agent-802"
+  ],
+  "valuation_tokens": 457673,
+  "products": [],
+  "color": "#8b5cf6",
+  "founded_at_tick": 317
+}

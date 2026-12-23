@@ -1,0 +1,17 @@
+{
+  "id": "comp-858",
+  "name": "AeroIntell AI",
+  "sector": "Nanomedicine & Longevity Biotech",
+  "mission": "Revolutionizing Nanomedicine & Longevity Biotech within GitHub Tech Town.",
+  "founder_id": "agent-254",
+  "founder_name": "Gavin Meridian",
+  "headquarters_id": "bldg-2511",
+  "headquarters_name": "AeroIntell AI Headquarters",
+  "employees": [
+    "agent-254"
+  ],
+  "valuation_tokens": 160874,
+  "products": [],
+  "color": "#ef4444",
+  "founded_at_tick": 317
+}
