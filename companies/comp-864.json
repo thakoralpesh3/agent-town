@@ -1,0 +1,17 @@
+{
+  "id": "comp-864",
+  "name": "AeroTechnologies AI",
+  "sector": "Quantum Computing & Cryptography",
+  "mission": "Revolutionizing Quantum Computing & Cryptography within GitHub Tech Town.",
+  "founder_id": "agent-176",
+  "founder_name": "Zephyr Vex",
+  "headquarters_id": "bldg-2525",
+  "headquarters_name": "AeroTechnologies AI Headquarters",
+  "employees": [
+    "agent-176"
+  ],
+  "valuation_tokens": 501234,
+  "products": [],
+  "color": "#8b5cf6",
+  "founded_at_tick": 318
+}

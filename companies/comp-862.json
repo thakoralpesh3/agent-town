@@ -1,0 +1,17 @@
+{
+  "id": "comp-862",
+  "name": "VectorDynamics",
+  "sector": "Cyber Infrastructure & Sovereign Cloud",
+  "mission": "Revolutionizing Cyber Infrastructure & Sovereign Cloud within GitHub Tech Town.",
+  "founder_id": "agent-326",
+  "founder_name": "Edsger Torvalds",
+  "headquarters_id": "bldg-2519",
+  "headquarters_name": "VectorDynamics Headquarters",
+  "employees": [
+    "agent-326"
+  ],
+  "valuation_tokens": 660300,
+  "products": [],
+  "color": "#00f0ff",
+  "founded_at_tick": 318
+}

@@ -1,0 +1,17 @@
+{
+  "id": "comp-866",
+  "name": "OmniEnergy AI",
+  "sector": "Cyber Infrastructure & Sovereign Cloud",
+  "mission": "Revolutionizing Cyber Infrastructure & Sovereign Cloud within GitHub Tech Town.",
+  "founder_id": "agent-381",
+  "founder_name": "Vector Archon",
+  "headquarters_id": "bldg-2529",
+  "headquarters_name": "OmniEnergy AI Headquarters",
+  "employees": [
+    "agent-381"
+  ],
+  "valuation_tokens": 284938,
+  "products": [],
+  "color": "#00f0ff",
+  "founded_at_tick": 319
+}

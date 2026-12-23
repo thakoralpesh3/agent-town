@@ -1,0 +1,17 @@
+{
+  "id": "comp-863",
+  "name": "AetherEnergy AI",
+  "sector": "Nanomedicine & Longevity Biotech",
+  "mission": "Revolutionizing Nanomedicine & Longevity Biotech within GitHub Tech Town.",
+  "founder_id": "agent-421",
+  "founder_name": "Veda Tinkerer",
+  "headquarters_id": "bldg-2523",
+  "headquarters_name": "AetherEnergy AI Headquarters",
+  "employees": [
+    "agent-421"
+  ],
+  "valuation_tokens": 627044,
+  "products": [],
+  "color": "#ef4444",
+  "founded_at_tick": 318
+}

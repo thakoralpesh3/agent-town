@@ -1,0 +1,44 @@
+{
+  "id": "bldg-2531",
+  "name": "Valen's Drone Logistics Freight Port #89 [BioMatrix AI]",
+  "type": "Drone Logistics Freight Port",
+  "position": [
+    160.3,
+    14.2,
+    -94.3
+  ],
+  "size": [
+    28.3,
+    28.4,
+    23.5
+  ],
+  "color": "#ea580c",
+  "builder_id": "agent-586",
+  "builder_name": "Valen Flux",
+  "district": "Industrial Harbor & Transit Hub",
+  "company_id": "comp-644",
+  "company_name": "BioMatrix AI",
+  "completion": 1.0,
+  "occupants": [
+    "Valen Flux"
+  ],
+  "purpose": "Constructed by Valen Flux for Drone Logistics Freight Port operations",
+  "floors": 6,
+  "capacity": 30,
+  "departments": [
+    "High-Bay Parcel Storage",
+    "VTOL Drone Launchpads",
+    "Airspace Radar Control"
+  ],
+  "amenities": [
+    "Multi-Tier Rooftop Launch Grids",
+    "Inductive Rapid Charging Docks"
+  ],
+  "power_consumption_mw": 6.6,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

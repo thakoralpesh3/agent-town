@@ -1,0 +1,17 @@
+{
+  "id": "comp-868",
+  "name": "SovereignFoundry AI",
+  "sector": "Clean Fusion & Superconducting Grid",
+  "mission": "Revolutionizing Clean Fusion & Superconducting Grid within GitHub Tech Town.",
+  "founder_id": "agent-498",
+  "founder_name": "Gavin Zenith",
+  "headquarters_id": "bldg-2533",
+  "headquarters_name": "SovereignFoundry AI Headquarters",
+  "employees": [
+    "agent-498"
+  ],
+  "valuation_tokens": 745498,
+  "products": [],
+  "color": "#e11d48",
+  "founded_at_tick": 319
+}
