@@ -1,14 +1,14 @@
 {
   "id": "job-req-0031",
-  "role": "National Cyber Defense Commander",
-  "category": "Security",
-  "specialization": "Sovereign Firewall & Infrastructure Shielding",
+  "role": "Maglev Rail Precision Mechanist",
+  "category": "Transportation",
+  "specialization": "Frictionless Magnetic Train Propulsion",
   "urgency": "STANDARD",
   "requesting_company": null,
-  "requesting_building": "National Cyber Defense Commander Hub",
-  "salary_offered": 18500,
-  "created_at_tick": 317,
+  "requesting_building": "Maglev Rail Precision Mechanist Hub",
+  "salary_offered": 14900,
+  "created_at_tick": 322,
   "status": "FILLED",
-  "filled_by_agent_id": "agent-826",
-  "filled_by_agent_name": "Corin Fletcher"
+  "filled_by_agent_id": "agent-827",
+  "filled_by_agent_name": "Valeria Node"
 }

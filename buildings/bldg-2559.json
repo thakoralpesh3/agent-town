@@ -1,0 +1,46 @@
+{
+  "id": "bldg-2559",
+  "name": "Julian's Hypatia Grand University of Sciences #94 [ChronoSolutions]",
+  "type": "Hypatia Grand University of Sciences",
+  "position": [
+    80.0,
+    21.5,
+    14.7
+  ],
+  "size": [
+    40.4,
+    43.1,
+    35.3
+  ],
+  "color": "#a855f7",
+  "builder_id": "agent-583",
+  "builder_name": "Julian Shadow",
+  "district": "Quantum Science & University Campus",
+  "company_id": "comp-055",
+  "company_name": "ChronoSolutions",
+  "completion": 1.0,
+  "occupants": [
+    "Julian Shadow"
+  ],
+  "purpose": "Constructed by Julian Shadow for Hypatia Grand University of Sciences operations",
+  "floors": 9,
+  "capacity": 50,
+  "departments": [
+    "Theoretical Physics",
+    "Autonomous Logic & AI Guild",
+    "Astrophysics",
+    "Material Nanotech"
+  ],
+  "amenities": [
+    "Grand Tiered Amphitheater",
+    "Ancient Algorithm Archive",
+    "Apprentice Research Studios"
+  ],
+  "power_consumption_mw": 8.5,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

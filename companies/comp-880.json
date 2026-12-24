@@ -1,0 +1,17 @@
+{
+  "id": "comp-880",
+  "name": "SovereignSynthetics AI",
+  "sector": "Quantum Computing & Cryptography",
+  "mission": "Revolutionizing Quantum Computing & Cryptography within GitHub Tech Town.",
+  "founder_id": "agent-255",
+  "founder_name": "Sundar Sutskever",
+  "headquarters_id": "bldg-2564",
+  "headquarters_name": "SovereignSynthetics AI Headquarters",
+  "employees": [
+    "agent-255"
+  ],
+  "valuation_tokens": 497435,
+  "products": [],
+  "color": "#8b5cf6",
+  "founded_at_tick": 323
+}

@@ -1,0 +1,46 @@
+{
+  "id": "bldg-2557",
+  "name": "Vesper's National Central Bank & Treasury #14 [NeuroSolutions AI]",
+  "type": "National Central Bank & Treasury",
+  "position": [
+    64.4,
+    15.1,
+    -36.1
+  ],
+  "size": [
+    28.9,
+    30.1,
+    34.2
+  ],
+  "color": "#eab308",
+  "builder_id": "agent-661",
+  "builder_name": "Vesper Glitch",
+  "district": "Capitol Hill & National Plaza",
+  "company_id": "comp-820",
+  "company_name": "NeuroSolutions AI",
+  "completion": 1.0,
+  "occupants": [
+    "Vesper Glitch"
+  ],
+  "purpose": "Constructed by Vesper Glitch for National Central Bank & Treasury operations",
+  "floors": 8,
+  "capacity": 45,
+  "departments": [
+    "Sovereign Wealth Reserve",
+    "Algorithmic Monetary Core",
+    "DeFi Liquidity Hub",
+    "Bond Issuance"
+  ],
+  "amenities": [
+    "Deep Underground Cold Vault",
+    "Quantum Key Distribution Link",
+    "Dynamic Exchange Floor"
+  ],
+  "power_consumption_mw": 4.3,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

@@ -1,0 +1,17 @@
+{
+  "id": "comp-876",
+  "name": "QuantumVentures AI",
+  "sector": "Neural AI & LLM Systems",
+  "mission": "Revolutionizing Neural AI & LLM Systems within GitHub Tech Town.",
+  "founder_id": "agent-172",
+  "founder_name": "Veda Praetor",
+  "headquarters_id": "bldg-2555",
+  "headquarters_name": "QuantumVentures AI Headquarters",
+  "employees": [
+    "agent-172"
+  ],
+  "valuation_tokens": 347829,
+  "products": [],
+  "color": "#ec4899",
+  "founded_at_tick": 322
+}

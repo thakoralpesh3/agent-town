@@ -1,0 +1,45 @@
+{
+  "id": "bldg-2565",
+  "name": "Woz's Autonomous Vehicle Mega-Plant #97 [BioVentures]",
+  "type": "Autonomous Vehicle Mega-Plant",
+  "position": [
+    96.9,
+    15.6,
+    -90.3
+  ],
+  "size": [
+    35.5,
+    31.3,
+    30.3
+  ],
+  "color": "#f59e0b",
+  "builder_id": "agent-474",
+  "builder_name": "Woz Sutskever",
+  "district": "Industrial Harbor & Transit Hub",
+  "company_id": "comp-033",
+  "company_name": "BioVentures",
+  "completion": 1.0,
+  "occupants": [
+    "Woz Sutskever"
+  ],
+  "purpose": "Constructed by Woz Sutskever for Autonomous Vehicle Mega-Plant operations",
+  "floors": 5,
+  "capacity": 40,
+  "departments": [
+    "Robotic Chassis Stamping",
+    "Avionics Calibration",
+    "Induction Drive Assembly"
+  ],
+  "amenities": [
+    "Automated Gantry Cranes",
+    "High-Speed Induction Dyno Track",
+    "Paint Spray Booths"
+  ],
+  "power_consumption_mw": 5.2,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

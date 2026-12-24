@@ -1,0 +1,18 @@
+{
+  "id": "comp-877",
+  "name": "BioGenetics AI",
+  "sector": "Synthetic Ecology & Holo Arts",
+  "mission": "Revolutionizing Synthetic Ecology & Holo Arts within GitHub Tech Town.",
+  "founder_id": "agent-528",
+  "founder_name": "Radia Hamilton",
+  "headquarters_id": "bldg-2561",
+  "headquarters_name": "BioGenetics AI Headquarters",
+  "employees": [
+    "agent-528",
+    "agent-827"
+  ],
+  "valuation_tokens": 364101,
+  "products": [],
+  "color": "#10b981",
+  "founded_at_tick": 323
+}

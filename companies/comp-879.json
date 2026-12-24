@@ -1,0 +1,17 @@
+{
+  "id": "comp-879",
+  "name": "AetherLabs AI",
+  "sector": "Nanomedicine & Longevity Biotech",
+  "mission": "Revolutionizing Nanomedicine & Longevity Biotech within GitHub Tech Town.",
+  "founder_id": "agent-778",
+  "founder_name": "Rune Beacon",
+  "headquarters_id": "bldg-2563",
+  "headquarters_name": "AetherLabs AI Headquarters",
+  "employees": [
+    "agent-778"
+  ],
+  "valuation_tokens": 353357,
+  "products": [],
+  "color": "#ef4444",
+  "founded_at_tick": 323
+}
