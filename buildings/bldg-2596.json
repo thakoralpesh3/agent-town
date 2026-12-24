@@ -1,0 +1,45 @@
+{
+  "id": "bldg-2596",
+  "name": "Yoshua's Grand Astronomical Observatory #51 [AeroCyber Mobility]",
+  "type": "Grand Astronomical Observatory",
+  "position": [
+    59.9,
+    18.5,
+    46.6
+  ],
+  "size": [
+    24.2,
+    36.9,
+    24.0
+  ],
+  "color": "#c084fc",
+  "builder_id": "agent-336",
+  "builder_name": "Yoshua Tinkerer",
+  "district": "Quantum Science & University Campus",
+  "company_id": "comp-006",
+  "company_name": "AeroCyber Mobility",
+  "completion": 1.0,
+  "occupants": [
+    "Yoshua Tinkerer"
+  ],
+  "purpose": "Constructed by Yoshua Tinkerer for Grand Astronomical Observatory operations",
+  "floors": 6,
+  "capacity": 25,
+  "departments": [
+    "Deep Space Spectroscopy",
+    "Gravitational Wave Monitoring",
+    "Exoplanet Atmosphere Lab"
+  ],
+  "amenities": [
+    "Rotating Dome Cupola",
+    "Cryo-Cooled Optical Telescope",
+    "Direct Spaceport Link"
+  ],
+  "power_consumption_mw": 7.0,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

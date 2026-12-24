@@ -1,0 +1,47 @@
+{
+  "id": "bldg-2589",
+  "name": "Sol's Sovereign Capitol Building #23 [SynapseFoundry AI]",
+  "type": "Sovereign Capitol Building",
+  "position": [
+    -43.3,
+    19.5,
+    -1.4
+  ],
+  "size": [
+    34.2,
+    38.9,
+    34.8
+  ],
+  "color": "#f59e0b",
+  "builder_id": "agent-635",
+  "builder_name": "Sol Odersky",
+  "district": "Capitol Hill & National Plaza",
+  "company_id": "comp-696",
+  "company_name": "SynapseFoundry AI",
+  "completion": 1.0,
+  "occupants": [
+    "Sol Odersky"
+  ],
+  "purpose": "Constructed by Sol Odersky for Sovereign Capitol Building operations",
+  "floors": 9,
+  "capacity": 60,
+  "departments": [
+    "Chancellery Chamber",
+    "Parliamentary Hall",
+    "Constitutional Archives",
+    "Diplomatic Reception"
+  ],
+  "amenities": [
+    "Grand Rotunda Dome",
+    "Illuminated Colonnes",
+    "Sovereign Seal Hall",
+    "Secure Treaty Escrow"
+  ],
+  "power_consumption_mw": 4.4,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

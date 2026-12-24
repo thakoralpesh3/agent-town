@@ -1,0 +1,17 @@
+{
+  "id": "comp-889",
+  "name": "QuantumEnergy AI",
+  "sector": "Synthetic Ecology & Holo Arts",
+  "mission": "Revolutionizing Synthetic Ecology & Holo Arts within GitHub Tech Town.",
+  "founder_id": "agent-406",
+  "founder_name": "Pixel Fletcher",
+  "headquarters_id": "bldg-2595",
+  "headquarters_name": "QuantumEnergy AI Headquarters",
+  "employees": [
+    "agent-406"
+  ],
+  "valuation_tokens": 283313,
+  "products": [],
+  "color": "#10b981",
+  "founded_at_tick": 327
+}
