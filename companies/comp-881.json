@@ -1,0 +1,17 @@
+{
+  "id": "comp-881",
+  "name": "NeuroSynthetics AI",
+  "sector": "Autonomous Mobility & Aerospace",
+  "mission": "Revolutionizing Autonomous Mobility & Aerospace within GitHub Tech Town.",
+  "founder_id": "agent-443",
+  "founder_name": "Yoshua Binary",
+  "headquarters_id": "bldg-2570",
+  "headquarters_name": "NeuroSynthetics AI Headquarters",
+  "employees": [
+    "agent-443"
+  ],
+  "valuation_tokens": 507032,
+  "products": [],
+  "color": "#f59e0b",
+  "founded_at_tick": 324
+}

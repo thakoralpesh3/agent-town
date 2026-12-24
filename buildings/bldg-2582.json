@@ -1,0 +1,45 @@
+{
+  "id": "bldg-2582",
+  "name": "Ryan's Tokamak Fusion Reactor Station #80 [OmniRobotics AI]",
+  "type": "Tokamak Fusion Reactor Station",
+  "position": [
+    5.0,
+    8.4,
+    -130.0
+  ],
+  "size": [
+    27.3,
+    16.8,
+    33.1
+  ],
+  "color": "#be123c",
+  "builder_id": "agent-054",
+  "builder_name": "Ryan Buterin",
+  "district": "Biosphere Reserve & Fusion Grid",
+  "company_id": "comp-856",
+  "company_name": "OmniRobotics AI",
+  "completion": 1.0,
+  "occupants": [
+    "Ryan Buterin"
+  ],
+  "purpose": "Constructed by Ryan Buterin for Tokamak Fusion Reactor Station operations",
+  "floors": 4,
+  "capacity": 30,
+  "departments": [
+    "Magnetic Containment Pod",
+    "Superconducting Grid Dispatch",
+    "Plasma Diagnostics"
+  ],
+  "amenities": [
+    "Toroidal Vacuum Chamber",
+    "Cryo-Containment Ring",
+    "Direct Power Feeder"
+  ],
+  "power_consumption_mw": 6.3,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

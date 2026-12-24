@@ -1,0 +1,17 @@
+{
+  "id": "comp-884",
+  "name": "SovereignSynthetics AI",
+  "sector": "Nanomedicine & Longevity Biotech",
+  "mission": "Revolutionizing Nanomedicine & Longevity Biotech within GitHub Tech Town.",
+  "founder_id": "agent-273",
+  "founder_name": "Ronan Torvalds",
+  "headquarters_id": "bldg-2576",
+  "headquarters_name": "SovereignSynthetics AI Headquarters",
+  "employees": [
+    "agent-273"
+  ],
+  "valuation_tokens": 513782,
+  "products": [],
+  "color": "#ef4444",
+  "founded_at_tick": 325
+}

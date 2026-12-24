@@ -1,0 +1,45 @@
+{
+  "id": "bldg-2574",
+  "name": "Axel's Cyber Living Township Beta #55 [HyperNetworks AI]",
+  "type": "Cyber Living Township Beta",
+  "position": [
+    -159.2,
+    18.2,
+    -112.1
+  ],
+  "size": [
+    25.6,
+    36.3,
+    24.8
+  ],
+  "color": "#16a34a",
+  "builder_id": "agent-803",
+  "builder_name": "Axel Node",
+  "district": "Cyber Living Townships",
+  "company_id": "comp-449",
+  "company_name": "HyperNetworks AI",
+  "completion": 1.0,
+  "occupants": [
+    "Axel Node"
+  ],
+  "purpose": "Constructed by Axel Node for Cyber Living Township Beta operations",
+  "floors": 7,
+  "capacity": 45,
+  "departments": [
+    "Residential Living",
+    "Private Study Modules",
+    "Biometric Circadian Suites"
+  ],
+  "amenities": [
+    "Living Mycelium Soil Mesh",
+    "Acoustic Noise Cloak",
+    "Community Dining Hall"
+  ],
+  "power_consumption_mw": 6.9,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

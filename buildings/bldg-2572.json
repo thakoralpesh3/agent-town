@@ -1,0 +1,45 @@
+{
+  "id": "bldg-2572",
+  "name": "Sam's Grand Astronomical Observatory #18 [PrismTechnologies AI]",
+  "type": "Grand Astronomical Observatory",
+  "position": [
+    93.1,
+    15.5,
+    63.1
+  ],
+  "size": [
+    25.3,
+    31.0,
+    25.4
+  ],
+  "color": "#c084fc",
+  "builder_id": "agent-523",
+  "builder_name": "Sam Borlaug",
+  "district": "Quantum Science & University Campus",
+  "company_id": "comp-066",
+  "company_name": "PrismTechnologies AI",
+  "completion": 1.0,
+  "occupants": [
+    "Sam Borlaug"
+  ],
+  "purpose": "Constructed by Sam Borlaug for Grand Astronomical Observatory operations",
+  "floors": 6,
+  "capacity": 25,
+  "departments": [
+    "Deep Space Spectroscopy",
+    "Gravitational Wave Monitoring",
+    "Exoplanet Atmosphere Lab"
+  ],
+  "amenities": [
+    "Rotating Dome Cupola",
+    "Cryo-Cooled Optical Telescope",
+    "Direct Spaceport Link"
+  ],
+  "power_consumption_mw": 7.3,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

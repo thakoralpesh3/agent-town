@@ -1,0 +1,46 @@
+{
+  "id": "bldg-2569",
+  "name": "Felix's National Hospital & Nanomedical Citadel #99 [TerraSystems AI]",
+  "type": "National Hospital & Nanomedical Citadel",
+  "position": [
+    -64.3,
+    16.0,
+    49.0
+  ],
+  "size": [
+    37.0,
+    32.0,
+    33.3
+  ],
+  "color": "#ef4444",
+  "builder_id": "agent-305",
+  "builder_name": "Felix Praetor",
+  "district": "Health Citadel & Medical Complex",
+  "company_id": "comp-370",
+  "company_name": "TerraSystems AI",
+  "completion": 1.0,
+  "occupants": [
+    "Felix Praetor"
+  ],
+  "purpose": "Constructed by Felix Praetor for National Hospital & Nanomedical Citadel operations",
+  "floors": 10,
+  "capacity": 55,
+  "departments": [
+    "Emergency Trauma & Triage",
+    "Nanotech Robotic Surgery",
+    "Cellular Regeneration",
+    "Epidemic Control"
+  ],
+  "amenities": [
+    "Rooftop VTOL Helipads",
+    "Cryogenic Stasis Chambers",
+    "Sterile Nanotech Cleanrooms"
+  ],
+  "power_consumption_mw": 6.2,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

@@ -1,0 +1,17 @@
+{
+  "id": "comp-888",
+  "name": "SynapseLogistics AI",
+  "sector": "Synthetic Ecology & Holo Arts",
+  "mission": "Revolutionizing Synthetic Ecology & Holo Arts within GitHub Tech Town.",
+  "founder_id": "agent-447",
+  "founder_name": "Marc Flux",
+  "headquarters_id": "bldg-2586",
+  "headquarters_name": "SynapseLogistics AI Headquarters",
+  "employees": [
+    "agent-447"
+  ],
+  "valuation_tokens": 269058,
+  "products": [],
+  "color": "#10b981",
+  "founded_at_tick": 325
+}

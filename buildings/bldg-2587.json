@@ -1,0 +1,45 @@
+{
+  "id": "bldg-2587",
+  "name": "Marc's Autonomous Vehicle Mega-Plant #70 [BioVentures AI]",
+  "type": "Autonomous Vehicle Mega-Plant",
+  "position": [
+    98.2,
+    11.3,
+    -160.4
+  ],
+  "size": [
+    37.6,
+    22.5,
+    37.5
+  ],
+  "color": "#f59e0b",
+  "builder_id": "agent-722",
+  "builder_name": "Marc Flux",
+  "district": "Industrial Harbor & Transit Hub",
+  "company_id": "comp-115",
+  "company_name": "BioVentures AI",
+  "completion": 1.0,
+  "occupants": [
+    "Marc Flux"
+  ],
+  "purpose": "Constructed by Marc Flux for Autonomous Vehicle Mega-Plant operations",
+  "floors": 5,
+  "capacity": 40,
+  "departments": [
+    "Robotic Chassis Stamping",
+    "Avionics Calibration",
+    "Induction Drive Assembly"
+  ],
+  "amenities": [
+    "Automated Gantry Cranes",
+    "High-Speed Induction Dyno Track",
+    "Paint Spray Booths"
+  ],
+  "power_consumption_mw": 7.3,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

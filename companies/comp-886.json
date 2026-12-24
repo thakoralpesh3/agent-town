@@ -1,0 +1,17 @@
+{
+  "id": "comp-886",
+  "name": "ChronoFoundry AI",
+  "sector": "Neural AI & LLM Systems",
+  "mission": "Revolutionizing Neural AI & LLM Systems within GitHub Tech Town.",
+  "founder_id": "agent-283",
+  "founder_name": "Nick Brockman",
+  "headquarters_id": "bldg-2583",
+  "headquarters_name": "ChronoFoundry AI Headquarters",
+  "employees": [
+    "agent-283"
+  ],
+  "valuation_tokens": 342894,
+  "products": [],
+  "color": "#ec4899",
+  "founded_at_tick": 325
+}

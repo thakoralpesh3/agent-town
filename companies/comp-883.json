@@ -1,0 +1,17 @@
+{
+  "id": "comp-883",
+  "name": "VectorTechnologies AI",
+  "sector": "Nanomedicine & Longevity Biotech",
+  "mission": "Revolutionizing Nanomedicine & Longevity Biotech within GitHub Tech Town.",
+  "founder_id": "agent-153",
+  "founder_name": "Seraph Szabo",
+  "headquarters_id": "bldg-2573",
+  "headquarters_name": "VectorTechnologies AI Headquarters",
+  "employees": [
+    "agent-153"
+  ],
+  "valuation_tokens": 546308,
+  "products": [],
+  "color": "#ef4444",
+  "founded_at_tick": 324
+}

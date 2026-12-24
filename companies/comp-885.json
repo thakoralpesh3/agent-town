@@ -1,0 +1,17 @@
+{
+  "id": "comp-885",
+  "name": "OmniRobotics AI",
+  "sector": "Cyber Infrastructure & Sovereign Cloud",
+  "mission": "Revolutionizing Cyber Infrastructure & Sovereign Cloud within GitHub Tech Town.",
+  "founder_id": "agent-819",
+  "founder_name": "Noam Lovelace",
+  "headquarters_id": "bldg-2579",
+  "headquarters_name": "OmniRobotics AI Headquarters",
+  "employees": [
+    "agent-819"
+  ],
+  "valuation_tokens": 563831,
+  "products": [],
+  "color": "#00f0ff",
+  "founded_at_tick": 325
+}

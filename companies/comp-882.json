@@ -1,0 +1,17 @@
+{
+  "id": "comp-882",
+  "name": "AeroSystems AI",
+  "sector": "Synthetic Ecology & Holo Arts",
+  "mission": "Revolutionizing Synthetic Ecology & Holo Arts within GitHub Tech Town.",
+  "founder_id": "agent-168",
+  "founder_name": "Hal Hopper",
+  "headquarters_id": "bldg-2571",
+  "headquarters_name": "AeroSystems AI Headquarters",
+  "employees": [
+    "agent-168"
+  ],
+  "valuation_tokens": 329044,
+  "products": [],
+  "color": "#10b981",
+  "founded_at_tick": 324
+}

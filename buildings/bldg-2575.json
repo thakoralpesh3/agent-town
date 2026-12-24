@@ -1,0 +1,45 @@
+{
+  "id": "bldg-2575",
+  "name": "Noam's Hyperloop Central Terminus #60 [TerraVentures]",
+  "type": "Hyperloop Central Terminus",
+  "position": [
+    110.6,
+    14.4,
+    -42.5
+  ],
+  "size": [
+    32.4,
+    28.8,
+    31.3
+  ],
+  "color": "#f97316",
+  "builder_id": "agent-290",
+  "builder_name": "Noam Core",
+  "district": "Industrial Harbor & Transit Hub",
+  "company_id": "comp-254",
+  "company_name": "TerraVentures",
+  "completion": 1.0,
+  "occupants": [
+    "Noam Core"
+  ],
+  "purpose": "Constructed by Noam Core for Hyperloop Central Terminus operations",
+  "floors": 4,
+  "capacity": 45,
+  "departments": [
+    "Sub-Sonic Tube Dispatch",
+    "Maglev Rail Switching",
+    "Passenger & Cargo Concourse"
+  ],
+  "amenities": [
+    "Pneumatic Airlocks",
+    "Magnetic Levitation Accelerators",
+    "Automated Baggage Swarms"
+  ],
+  "power_consumption_mw": 2.9,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}
