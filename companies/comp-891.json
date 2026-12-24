@@ -1,0 +1,17 @@
+{
+  "id": "comp-891",
+  "name": "SolarVentures AI",
+  "sector": "Autonomous Mobility & Aerospace",
+  "mission": "Revolutionizing Autonomous Mobility & Aerospace within GitHub Tech Town.",
+  "founder_id": "agent-682",
+  "founder_name": "Ryan Mason",
+  "headquarters_id": "bldg-2603",
+  "headquarters_name": "SolarVentures AI Headquarters",
+  "employees": [
+    "agent-682"
+  ],
+  "valuation_tokens": 172642,
+  "products": [],
+  "color": "#f59e0b",
+  "founded_at_tick": 328
+}

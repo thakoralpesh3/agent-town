@@ -1,0 +1,45 @@
+{
+  "id": "bldg-2608",
+  "name": "Seraph's Hyperloop Central Terminus #57 [BioSynthetics AI]",
+  "type": "Hyperloop Central Terminus",
+  "position": [
+    174.4,
+    11.2,
+    -69.7
+  ],
+  "size": [
+    38.7,
+    22.5,
+    31.4
+  ],
+  "color": "#f97316",
+  "builder_id": "agent-720",
+  "builder_name": "Seraph Borlaug",
+  "district": "Industrial Harbor & Transit Hub",
+  "company_id": "comp-480",
+  "company_name": "BioSynthetics AI",
+  "completion": 1.0,
+  "occupants": [
+    "Seraph Borlaug"
+  ],
+  "purpose": "Constructed by Seraph Borlaug for Hyperloop Central Terminus operations",
+  "floors": 4,
+  "capacity": 45,
+  "departments": [
+    "Sub-Sonic Tube Dispatch",
+    "Maglev Rail Switching",
+    "Passenger & Cargo Concourse"
+  ],
+  "amenities": [
+    "Pneumatic Airlocks",
+    "Magnetic Levitation Accelerators",
+    "Automated Baggage Swarms"
+  ],
+  "power_consumption_mw": 6.8,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

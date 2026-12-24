@@ -1,0 +1,45 @@
+{
+  "id": "bldg-2609",
+  "name": "Nick's Tower of Turing (City Mainframe) #77 [SynapseSynthetics AI]",
+  "type": "Tower of Turing (City Mainframe)",
+  "position": [
+    2.6,
+    35.7,
+    45.0
+  ],
+  "size": [
+    27.0,
+    71.5,
+    23.6
+  ],
+  "color": "#00f0ff",
+  "builder_id": "agent-648",
+  "builder_name": "Nick Mason",
+  "district": "Silicon Central Metropolis",
+  "company_id": "comp-507",
+  "company_name": "SynapseSynthetics AI",
+  "completion": 1.0,
+  "occupants": [
+    "Nick Mason"
+  ],
+  "purpose": "Constructed by Nick Mason for Tower of Turing (City Mainframe) operations",
+  "floors": 16,
+  "capacity": 50,
+  "departments": [
+    "Kernel Architecture",
+    "Low-Latency Networks",
+    "System Security Division"
+  ],
+  "amenities": [
+    "Quantum Server Core",
+    "High-Bandwidth Laser Uplink",
+    "Penthouse War Room"
+  ],
+  "power_consumption_mw": 5.5,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

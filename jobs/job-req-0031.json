@@ -1,14 +1,14 @@
 {
   "id": "job-req-0031",
-  "role": "Maglev Rail Precision Mechanist",
-  "category": "Transportation",
-  "specialization": "Frictionless Magnetic Train Propulsion",
+  "role": "Volumetric Neon Muralist",
+  "category": "Arts & Culture",
+  "specialization": "Architectural Visual Storytelling",
   "urgency": "STANDARD",
   "requesting_company": null,
-  "requesting_building": "Maglev Rail Precision Mechanist Hub",
-  "salary_offered": 14900,
-  "created_at_tick": 322,
+  "requesting_building": "Volumetric Neon Muralist Hub",
+  "salary_offered": 13400,
+  "created_at_tick": 328,
   "status": "FILLED",
-  "filled_by_agent_id": "agent-827",
-  "filled_by_agent_name": "Valeria Node"
+  "filled_by_agent_id": "agent-828",
+  "filled_by_agent_name": "Helios Tinkerer"
 }

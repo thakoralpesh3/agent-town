@@ -1,0 +1,17 @@
+{
+  "id": "comp-890",
+  "name": "BioSynthetics AI",
+  "sector": "Quantum Computing & Cryptography",
+  "mission": "Revolutionizing Quantum Computing & Cryptography within GitHub Tech Town.",
+  "founder_id": "agent-525",
+  "founder_name": "Steve Cross",
+  "headquarters_id": "bldg-2601",
+  "headquarters_name": "BioSynthetics AI Headquarters",
+  "employees": [
+    "agent-525"
+  ],
+  "valuation_tokens": 433649,
+  "products": [],
+  "color": "#8b5cf6",
+  "founded_at_tick": 328
+}
