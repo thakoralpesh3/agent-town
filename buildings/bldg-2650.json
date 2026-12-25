@@ -1,0 +1,46 @@
+{
+  "id": "bldg-2650",
+  "name": "Sol's Hypatia Grand University of Sciences #13 [HeliosSynthetics AI]",
+  "type": "Hypatia Grand University of Sciences",
+  "position": [
+    131.5,
+    26.3,
+    59.6
+  ],
+  "size": [
+    31.1,
+    52.5,
+    34.2
+  ],
+  "color": "#a855f7",
+  "builder_id": "agent-320",
+  "builder_name": "Sol Strata",
+  "district": "Quantum Science & University Campus",
+  "company_id": "comp-162",
+  "company_name": "HeliosSynthetics AI",
+  "completion": 1.0,
+  "occupants": [
+    "Sol Strata"
+  ],
+  "purpose": "Constructed by Sol Strata for Hypatia Grand University of Sciences operations",
+  "floors": 9,
+  "capacity": 50,
+  "departments": [
+    "Theoretical Physics",
+    "Autonomous Logic & AI Guild",
+    "Astrophysics",
+    "Material Nanotech"
+  ],
+  "amenities": [
+    "Grand Tiered Amphitheater",
+    "Ancient Algorithm Archive",
+    "Apprentice Research Studios"
+  ],
+  "power_consumption_mw": 6.0,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

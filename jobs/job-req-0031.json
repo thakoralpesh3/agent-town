@@ -1,14 +1,14 @@
 {
   "id": "job-req-0031",
-  "role": "Drone Freight Logistician",
+  "role": "Autonomous Harbor Pilot",
   "category": "Transportation",
-  "specialization": "Automated 15-Minute Package Delivery",
+  "specialization": "Uncrewed Cargo Vessel Docking & Navigation",
   "urgency": "STANDARD",
   "requesting_company": null,
-  "requesting_building": "Drone Freight Logistician Hub",
-  "salary_offered": 14200,
-  "created_at_tick": 333,
+  "requesting_building": "Autonomous Harbor Pilot Hub",
+  "salary_offered": 15200,
+  "created_at_tick": 334,
   "status": "FILLED",
-  "filled_by_agent_id": "agent-829",
-  "filled_by_agent_name": "Bjarne Dusk"
+  "filled_by_agent_id": "agent-830",
+  "filled_by_agent_name": "Atlas Turing"
 }

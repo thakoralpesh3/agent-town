@@ -1,0 +1,46 @@
+{
+  "id": "bldg-2653",
+  "name": "Edsger's Hypatia Grand University of Sciences #61 [AetherMatrix AI]",
+  "type": "Hypatia Grand University of Sciences",
+  "position": [
+    147.2,
+    16.6,
+    13.9
+  ],
+  "size": [
+    33.6,
+    33.2,
+    35.7
+  ],
+  "color": "#a855f7",
+  "builder_id": "agent-611",
+  "builder_name": "Edsger Thorne",
+  "district": "Quantum Science & University Campus",
+  "company_id": "comp-742",
+  "company_name": "AetherMatrix AI",
+  "completion": 1.0,
+  "occupants": [
+    "Edsger Thorne"
+  ],
+  "purpose": "Constructed by Edsger Thorne for Hypatia Grand University of Sciences operations",
+  "floors": 9,
+  "capacity": 50,
+  "departments": [
+    "Theoretical Physics",
+    "Autonomous Logic & AI Guild",
+    "Astrophysics",
+    "Material Nanotech"
+  ],
+  "amenities": [
+    "Grand Tiered Amphitheater",
+    "Ancient Algorithm Archive",
+    "Apprentice Research Studios"
+  ],
+  "power_consumption_mw": 5.2,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

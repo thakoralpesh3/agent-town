@@ -1,0 +1,44 @@
+{
+  "id": "bldg-2646",
+  "name": "Iris's Quantum Logic Foundry #75 [AeroVentures AI]",
+  "type": "Quantum Logic Foundry",
+  "position": [
+    127.1,
+    19.0,
+    10.3
+  ],
+  "size": [
+    26.7,
+    38.0,
+    31.2
+  ],
+  "color": "#8b5cf6",
+  "builder_id": "agent-468",
+  "builder_name": "Iris Sutskever",
+  "district": "Quantum Science & University Campus",
+  "company_id": "comp-747",
+  "company_name": "AeroVentures AI",
+  "completion": 1.0,
+  "occupants": [
+    "Iris Sutskever"
+  ],
+  "purpose": "Constructed by Iris Sutskever for Quantum Logic Foundry operations",
+  "floors": 6,
+  "capacity": 30,
+  "departments": [
+    "Topological Qubit Design",
+    "Lattice Cryptography",
+    "Quantum Error Correction"
+  ],
+  "amenities": [
+    "Milli-Kelvin Dilution Refrigerators",
+    "Superconducting Shielded Vault"
+  ],
+  "power_consumption_mw": 7.6,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

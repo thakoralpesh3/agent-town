@@ -1,0 +1,45 @@
+{
+  "id": "bldg-2648",
+  "name": "Ilya's Hyperloop Central Terminus #39 [PrismSolutions]",
+  "type": "Hyperloop Central Terminus",
+  "position": [
+    120.6,
+    11.9,
+    -137.4
+  ],
+  "size": [
+    39.0,
+    23.8,
+    33.2
+  ],
+  "color": "#f97316",
+  "builder_id": "agent-417",
+  "builder_name": "Ilya Sutskever",
+  "district": "Industrial Harbor & Transit Hub",
+  "company_id": "comp-103",
+  "company_name": "PrismSolutions",
+  "completion": 1.0,
+  "occupants": [
+    "Ilya Sutskever"
+  ],
+  "purpose": "Constructed by Ilya Sutskever for Hyperloop Central Terminus operations",
+  "floors": 4,
+  "capacity": 45,
+  "departments": [
+    "Sub-Sonic Tube Dispatch",
+    "Maglev Rail Switching",
+    "Passenger & Cargo Concourse"
+  ],
+  "amenities": [
+    "Pneumatic Airlocks",
+    "Magnetic Levitation Accelerators",
+    "Automated Baggage Swarms"
+  ],
+  "power_consumption_mw": 8.1,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

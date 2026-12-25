@@ -1,0 +1,18 @@
+{
+  "id": "comp-909",
+  "name": "PrismMatrix AI",
+  "sector": "Quantum Computing & Cryptography",
+  "mission": "Revolutionizing Quantum Computing & Cryptography within GitHub Tech Town.",
+  "founder_id": "agent-816",
+  "founder_name": "Sol Dahl",
+  "headquarters_id": "bldg-2655",
+  "headquarters_name": "PrismMatrix AI Headquarters",
+  "employees": [
+    "agent-816",
+    "agent-830"
+  ],
+  "valuation_tokens": 503918,
+  "products": [],
+  "color": "#8b5cf6",
+  "founded_at_tick": 335
+}
