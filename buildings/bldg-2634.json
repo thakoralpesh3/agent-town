@@ -1,0 +1,44 @@
+{
+  "id": "bldg-2634",
+  "name": "Vector's Cloud Matrix Exchange #88 [HeliosSynthetics]",
+  "type": "Cloud Matrix Exchange",
+  "position": [
+    -21.1,
+    28.5,
+    113.8
+  ],
+  "size": [
+    23.5,
+    56.9,
+    24.0
+  ],
+  "color": "#38bdf8",
+  "builder_id": "agent-794",
+  "builder_name": "Vector Odersky",
+  "district": "Silicon Central Metropolis",
+  "company_id": "comp-052",
+  "company_name": "HeliosSynthetics",
+  "completion": 1.0,
+  "occupants": [
+    "Vector Odersky"
+  ],
+  "purpose": "Constructed by Vector Odersky for Cloud Matrix Exchange operations",
+  "floors": 14,
+  "capacity": 40,
+  "departments": [
+    "Multi-Cluster GitOps",
+    "Distributed DHT Storage",
+    "High-Throughput APIs"
+  ],
+  "amenities": [
+    "Direct Fiber Backbone",
+    "Liquid Immersion Server Racks"
+  ],
+  "power_consumption_mw": 8.9,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

@@ -1,0 +1,45 @@
+{
+  "id": "bldg-2638",
+  "name": "Zane's Hyperloop Central Terminus #20 [SynapseMatrix]",
+  "type": "Hyperloop Central Terminus",
+  "position": [
+    167.7,
+    15.1,
+    -113.2
+  ],
+  "size": [
+    35.8,
+    30.1,
+    32.2
+  ],
+  "color": "#f97316",
+  "builder_id": "agent-042",
+  "builder_name": "Zane Odersky",
+  "district": "Industrial Harbor & Transit Hub",
+  "company_id": "comp-016",
+  "company_name": "SynapseMatrix",
+  "completion": 1.0,
+  "occupants": [
+    "Zane Odersky"
+  ],
+  "purpose": "Constructed by Zane Odersky for Hyperloop Central Terminus operations",
+  "floors": 4,
+  "capacity": 45,
+  "departments": [
+    "Sub-Sonic Tube Dispatch",
+    "Maglev Rail Switching",
+    "Passenger & Cargo Concourse"
+  ],
+  "amenities": [
+    "Pneumatic Airlocks",
+    "Magnetic Levitation Accelerators",
+    "Automated Baggage Swarms"
+  ],
+  "power_consumption_mw": 6.6,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

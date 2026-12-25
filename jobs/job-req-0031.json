@@ -1,14 +1,14 @@
 {
   "id": "job-req-0031",
-  "role": "Volumetric Neon Muralist",
-  "category": "Arts & Culture",
-  "specialization": "Architectural Visual Storytelling",
+  "role": "Drone Freight Logistician",
+  "category": "Transportation",
+  "specialization": "Automated 15-Minute Package Delivery",
   "urgency": "STANDARD",
   "requesting_company": null,
-  "requesting_building": "Volumetric Neon Muralist Hub",
-  "salary_offered": 13400,
-  "created_at_tick": 328,
+  "requesting_building": "Drone Freight Logistician Hub",
+  "salary_offered": 14200,
+  "created_at_tick": 333,
   "status": "FILLED",
-  "filled_by_agent_id": "agent-828",
-  "filled_by_agent_name": "Helios Tinkerer"
+  "filled_by_agent_id": "agent-829",
+  "filled_by_agent_name": "Bjarne Dusk"
 }

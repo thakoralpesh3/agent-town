@@ -1,0 +1,45 @@
+{
+  "id": "bldg-2642",
+  "name": "Roxas's The Agora Civic Forum #76 [NeuroDynamics AI]",
+  "type": "The Agora Civic Forum",
+  "position": [
+    -107.4,
+    8.1,
+    -139.5
+  ],
+  "size": [
+    25.7,
+    16.3,
+    29.1
+  ],
+  "color": "#eab308",
+  "builder_id": "agent-236",
+  "builder_name": "Roxas Glitch",
+  "district": "Cyber Living Townships",
+  "company_id": "comp-003",
+  "company_name": "NeuroDynamics AI",
+  "completion": 1.0,
+  "occupants": [
+    "Roxas Glitch"
+  ],
+  "purpose": "Constructed by Roxas Glitch for The Agora Civic Forum operations",
+  "floors": 4,
+  "capacity": 50,
+  "departments": [
+    "Town Council Chamber",
+    "Public Archive",
+    "Smart Contract Arbitration"
+  ],
+  "amenities": [
+    "Immutable Hologram Voting Rig",
+    "Grand Assembly Hall",
+    "Open Discussion Terrace"
+  ],
+  "power_consumption_mw": 3.9,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

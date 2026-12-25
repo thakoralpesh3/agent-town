@@ -1,0 +1,44 @@
+{
+  "id": "bldg-2631",
+  "name": "Geoffrey's Quantum Logic Foundry #20 [NexusSystems AI]",
+  "type": "Quantum Logic Foundry",
+  "position": [
+    139.2,
+    14.6,
+    -11.2
+  ],
+  "size": [
+    23.8,
+    29.2,
+    25.2
+  ],
+  "color": "#8b5cf6",
+  "builder_id": "agent-517",
+  "builder_name": "Geoffrey Murati",
+  "district": "Quantum Science & University Campus",
+  "company_id": "comp-875",
+  "company_name": "NexusSystems AI",
+  "completion": 1.0,
+  "occupants": [
+    "Geoffrey Murati"
+  ],
+  "purpose": "Constructed by Geoffrey Murati for Quantum Logic Foundry operations",
+  "floors": 6,
+  "capacity": 30,
+  "departments": [
+    "Topological Qubit Design",
+    "Lattice Cryptography",
+    "Quantum Error Correction"
+  ],
+  "amenities": [
+    "Milli-Kelvin Dilution Refrigerators",
+    "Superconducting Shielded Vault"
+  ],
+  "power_consumption_mw": 5.8,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}
