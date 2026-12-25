@@ -1,0 +1,17 @@
+{
+  "id": "comp-899",
+  "name": "BioRobotics AI",
+  "sector": "Cyber Infrastructure & Sovereign Cloud",
+  "mission": "Revolutionizing Cyber Infrastructure & Sovereign Cloud within GitHub Tech Town.",
+  "founder_id": "agent-581",
+  "founder_name": "Echo Stroustrup",
+  "headquarters_id": "bldg-2623",
+  "headquarters_name": "BioRobotics AI Headquarters",
+  "employees": [
+    "agent-581"
+  ],
+  "valuation_tokens": 321982,
+  "products": [],
+  "color": "#00f0ff",
+  "founded_at_tick": 331
+}

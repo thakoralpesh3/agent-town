@@ -1,0 +1,17 @@
+{
+  "id": "comp-895",
+  "name": "QuantumLabs AI",
+  "sector": "Nanomedicine & Longevity Biotech",
+  "mission": "Revolutionizing Nanomedicine & Longevity Biotech within GitHub Tech Town.",
+  "founder_id": "agent-526",
+  "founder_name": "Cyrus Torvalds",
+  "headquarters_id": "bldg-2618",
+  "headquarters_name": "QuantumLabs AI Headquarters",
+  "employees": [
+    "agent-526"
+  ],
+  "valuation_tokens": 576820,
+  "products": [],
+  "color": "#ef4444",
+  "founded_at_tick": 330
+}

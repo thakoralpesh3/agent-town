@@ -1,0 +1,17 @@
+{
+  "id": "comp-894",
+  "name": "QuantumVentures AI",
+  "sector": "Autonomous Mobility & Aerospace",
+  "mission": "Revolutionizing Autonomous Mobility & Aerospace within GitHub Tech Town.",
+  "founder_id": "agent-088",
+  "founder_name": "Evander Jobs",
+  "headquarters_id": "bldg-2614",
+  "headquarters_name": "QuantumVentures AI Headquarters",
+  "employees": [
+    "agent-088"
+  ],
+  "valuation_tokens": 293721,
+  "products": [],
+  "color": "#f59e0b",
+  "founded_at_tick": 330
+}

@@ -1,0 +1,17 @@
+{
+  "id": "comp-893",
+  "name": "AeroRobotics AI",
+  "sector": "Neural AI & LLM Systems",
+  "mission": "Revolutionizing Neural AI & LLM Systems within GitHub Tech Town.",
+  "founder_id": "agent-747",
+  "founder_name": "Kassandra Thorne",
+  "headquarters_id": "bldg-2613",
+  "headquarters_name": "AeroRobotics AI Headquarters",
+  "employees": [
+    "agent-747"
+  ],
+  "valuation_tokens": 654739,
+  "products": [],
+  "color": "#ec4899",
+  "founded_at_tick": 330
+}

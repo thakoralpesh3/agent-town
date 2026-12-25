@@ -1,0 +1,17 @@
+{
+  "id": "comp-898",
+  "name": "CyberSystems AI",
+  "sector": "Neural AI & LLM Systems",
+  "mission": "Revolutionizing Neural AI & LLM Systems within GitHub Tech Town.",
+  "founder_id": "agent-480",
+  "founder_name": "Kaelen Cross",
+  "headquarters_id": "bldg-2622",
+  "headquarters_name": "CyberSystems AI Headquarters",
+  "employees": [
+    "agent-480"
+  ],
+  "valuation_tokens": 724073,
+  "products": [],
+  "color": "#ec4899",
+  "founded_at_tick": 331
+}

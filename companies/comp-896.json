@@ -1,0 +1,17 @@
+{
+  "id": "comp-896",
+  "name": "HeliosTechnologies AI",
+  "sector": "Clean Fusion & Superconducting Grid",
+  "mission": "Revolutionizing Clean Fusion & Superconducting Grid within GitHub Tech Town.",
+  "founder_id": "agent-401",
+  "founder_name": "Vector Shannon",
+  "headquarters_id": "bldg-2619",
+  "headquarters_name": "HeliosTechnologies AI Headquarters",
+  "employees": [
+    "agent-401"
+  ],
+  "valuation_tokens": 413506,
+  "products": [],
+  "color": "#e11d48",
+  "founded_at_tick": 330
+}

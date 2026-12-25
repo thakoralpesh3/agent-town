@@ -1,0 +1,17 @@
+{
+  "id": "comp-897",
+  "name": "BioFederation",
+  "sector": "Nanomedicine & Longevity Biotech",
+  "mission": "Revolutionizing Nanomedicine & Longevity Biotech within GitHub Tech Town.",
+  "founder_id": "agent-715",
+  "founder_name": "Roxas Zenith",
+  "headquarters_id": "bldg-2621",
+  "headquarters_name": "BioFederation Headquarters",
+  "employees": [
+    "agent-715"
+  ],
+  "valuation_tokens": 480451,
+  "products": [],
+  "color": "#ef4444",
+  "founded_at_tick": 330
+}

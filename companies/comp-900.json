@@ -1,0 +1,17 @@
+{
+  "id": "comp-900",
+  "name": "ApexRobotics AI",
+  "sector": "Synthetic Ecology & Holo Arts",
+  "mission": "Revolutionizing Synthetic Ecology & Holo Arts within GitHub Tech Town.",
+  "founder_id": "agent-707",
+  "founder_name": "Cipher Dahl",
+  "headquarters_id": "bldg-2624",
+  "headquarters_name": "ApexRobotics AI Headquarters",
+  "employees": [
+    "agent-707"
+  ],
+  "valuation_tokens": 229618,
+  "products": [],
+  "color": "#10b981",
+  "founded_at_tick": 331
+}

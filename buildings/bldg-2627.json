@@ -1,0 +1,45 @@
+{
+  "id": "bldg-2627",
+  "name": "Satoshi's National Archives & Git Ledger #30 [HeliosFederation AI]",
+  "type": "National Archives & Git Ledger",
+  "position": [
+    -12.1,
+    15.1,
+    -51.2
+  ],
+  "size": [
+    29.1,
+    30.3,
+    30.4
+  ],
+  "color": "#6366f1",
+  "builder_id": "agent-815",
+  "builder_name": "Satoshi Sovereign",
+  "district": "Capitol Hill & National Plaza",
+  "company_id": "comp-736",
+  "company_name": "HeliosFederation AI",
+  "completion": 1.0,
+  "occupants": [
+    "Satoshi Sovereign"
+  ],
+  "purpose": "Constructed by Satoshi Sovereign for National Archives & Git Ledger operations",
+  "floors": 7,
+  "capacity": 30,
+  "departments": [
+    "State Serialization Vault",
+    "Cold Storage Optical Discs",
+    "Genesis Commit Monument"
+  ],
+  "amenities": [
+    "Liquid Nitrogen Immersion",
+    "Electromagnetic Shielding",
+    "Perpetual Ledger Screen"
+  ],
+  "power_consumption_mw": 4.9,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

@@ -1,0 +1,17 @@
+{
+  "id": "comp-903",
+  "name": "TerraMatrix AI",
+  "sector": "Cyber Infrastructure & Sovereign Cloud",
+  "mission": "Revolutionizing Cyber Infrastructure & Sovereign Cloud within GitHub Tech Town.",
+  "founder_id": "agent-279",
+  "founder_name": "Guido Archon",
+  "headquarters_id": "bldg-2629",
+  "headquarters_name": "TerraMatrix AI Headquarters",
+  "employees": [
+    "agent-279"
+  ],
+  "valuation_tokens": 718773,
+  "products": [],
+  "color": "#00f0ff",
+  "founded_at_tick": 331
+}

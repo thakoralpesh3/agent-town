@@ -1,0 +1,17 @@
+{
+  "id": "comp-901",
+  "name": "NeuroSystems AI",
+  "sector": "Cyber Infrastructure & Sovereign Cloud",
+  "mission": "Revolutionizing Cyber Infrastructure & Sovereign Cloud within GitHub Tech Town.",
+  "founder_id": "agent-514",
+  "founder_name": "Sundar Beacon",
+  "headquarters_id": "bldg-2625",
+  "headquarters_name": "NeuroSystems AI Headquarters",
+  "employees": [
+    "agent-514"
+  ],
+  "valuation_tokens": 435813,
+  "products": [],
+  "color": "#00f0ff",
+  "founded_at_tick": 331
+}
