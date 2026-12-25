@@ -1,0 +1,17 @@
+{
+  "id": "comp-911",
+  "name": "TerraFoundry AI",
+  "sector": "Neural AI & LLM Systems",
+  "mission": "Revolutionizing Neural AI & LLM Systems within GitHub Tech Town.",
+  "founder_id": "agent-677",
+  "founder_name": "Alan Andreessen",
+  "headquarters_id": "bldg-2663",
+  "headquarters_name": "TerraFoundry AI Headquarters",
+  "employees": [
+    "agent-677"
+  ],
+  "valuation_tokens": 721852,
+  "products": [],
+  "color": "#ec4899",
+  "founded_at_tick": 337
+}

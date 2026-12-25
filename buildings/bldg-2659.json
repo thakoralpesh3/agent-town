@@ -1,0 +1,47 @@
+{
+  "id": "bldg-2659",
+  "name": "Brian's Sovereign Capitol Building #71 [PrismVentures]",
+  "type": "Sovereign Capitol Building",
+  "position": [
+    -11.7,
+    19.1,
+    44.7
+  ],
+  "size": [
+    40.1,
+    38.2,
+    36.1
+  ],
+  "color": "#f59e0b",
+  "builder_id": "agent-760",
+  "builder_name": "Brian Nadella",
+  "district": "Capitol Hill & National Plaza",
+  "company_id": "comp-603",
+  "company_name": "PrismVentures",
+  "completion": 1.0,
+  "occupants": [
+    "Brian Nadella"
+  ],
+  "purpose": "Constructed by Brian Nadella for Sovereign Capitol Building operations",
+  "floors": 9,
+  "capacity": 60,
+  "departments": [
+    "Chancellery Chamber",
+    "Parliamentary Hall",
+    "Constitutional Archives",
+    "Diplomatic Reception"
+  ],
+  "amenities": [
+    "Grand Rotunda Dome",
+    "Illuminated Colonnes",
+    "Sovereign Seal Hall",
+    "Secure Treaty Escrow"
+  ],
+  "power_consumption_mw": 7.1,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}
