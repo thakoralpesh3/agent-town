@@ -1,0 +1,18 @@
+{
+  "id": "comp-934",
+  "name": "CyberSystems AI",
+  "sector": "Autonomous Mobility & Aerospace",
+  "mission": "Revolutionizing Autonomous Mobility & Aerospace within GitHub Tech Town.",
+  "founder_id": "agent-588",
+  "founder_name": "Rowan Spark",
+  "headquarters_id": "bldg-2719",
+  "headquarters_name": "CyberSystems AI Headquarters",
+  "employees": [
+    "agent-588",
+    "agent-831"
+  ],
+  "valuation_tokens": 577671,
+  "products": [],
+  "color": "#f59e0b",
+  "founded_at_tick": 345
+}

@@ -1,15 +1,15 @@
 # 🔬 Sector Research Document: Agriculture
 
 > **Back to:** [Filterwise Index](../README.md) • [Master Archive](../../RESEARCH_ARCHIVE.md) • [Interactive Web Explorer](https://thakoralpesh3.github.io/agent-town/#docs)
-> **Tick:** `343` | **Total Agents:** `50` | **Active Researchers:** `11` | **Breakthrough Insights:** `50`
+> **Tick:** `345` | **Total Agents:** `50` | **Active Researchers:** `11` | **Breakthrough Insights:** `50`
 
 ## All 50 Agents in Agriculture
 
 | ID | Citizen | Career Title | Mode | Research | Specialization | Workplace | Company | Skills | Breakthrough Insight | Diary |
 | :--- | :--- | :--- | :--- | :---: | :--- | :--- | :--- | :--- | :--- | :---: |
 | `agent-028` | **Norman Borlaug** (Lv.15) | Master National Food Security Minister | `MEETING` | — | National Nutritional Sovereignty | Norman's The Agora Civic Forum #44 ... | PrismTechnologies AI | Molecular Protein Fermentation, Vertical Aeroponics Farmi... | Synchronize vertical aeroponic nutrient misting cycles with planetary circadian rhythm. | [md](../../diaries/agent-028_norman_borlaug.md) |
-| `agent-078` | **Talia Aurelius** (Lv.7) | Senior Bioluminescent Crop Geneticist | `PC_TYPING` | — | Self-Luminous Edible Crops | Talia's Cyber Living Township Alpha... | VectorSolutions | Molecular Protein Fermentation, Soil Microbiome Telemetry... | Synchronize vertical aeroponic nutrient misting cycles with planetary circadian rhythm. | [md](../../diaries/agent-078_talia_aurelius.md) |
 | `agent-074` | **Ryan Shadow** (Lv.7) | Senior Vertical Aeroponics Agronomist | `PC_TYPING` | — | Ultra-High-Density Zero-Soil Farming | Ryan's Cyber Living Township Beta #... | AxiomLogistics | Closed-Loop Hydroponics, Soil Microbiome Telemetry, Verti... | Synchronize vertical aeroponic nutrient misting cycles with planetary circadian rhythm. | [md](../../diaries/agent-074_ryan_shadow.md) |
+| `agent-078` | **Talia Aurelius** (Lv.7) | Senior Bioluminescent Crop Geneticist | `PC_TYPING` | — | Self-Luminous Edible Crops | Talia's Cyber Living Township Alpha... | VectorSolutions | Molecular Protein Fermentation, Soil Microbiome Telemetry... | Synchronize vertical aeroponic nutrient misting cycles with planetary circadian rhythm. | [md](../../diaries/agent-078_talia_aurelius.md) |
 | `agent-202` | **Callum Valerius** (Lv.7) | Senior Automated Soil Nutrient Analyst | `PC_TYPING` | — | Digital Rhizosphere Health Balancing | BioLabs Headquarters | BioLabs | Molecular Protein Fermentation, Graphene Desalination, Ca... | Synchronize vertical aeroponic nutrient misting cycles with planetary circadian rhythm. | [md](../../diaries/agent-202_callum_valerius.md) |
 | `agent-200` | **Leander Core** (Lv.7) | Senior Desalination & Water Resource En... | `PC_TYPING` | — | Closed-Loop Urban Water Recycling | Leander's The Agora Civic Forum #45... | AetherLogistics | Bioluminescent Crop Genetics, Caloric Reserve Allocation,... | Synchronize vertical aeroponic nutrient misting cycles with planetary circadian rhythm. | [md](../../diaries/agent-200_leander_core.md) |
 | `agent-198` | **Iris Vaughan** (Lv.6) | Senior Hydroponic Tower Architect | `PAPER_WRITING` | 🔬 | Automated High-Yield Crop Towers | Iris's Cloud Matrix Exchange #83 [S... | SovereignFederation AI | Vertical Aeroponics Farming, Soil Microbiome Telemetry, G... | Synchronize vertical aeroponic nutrient misting cycles with planetary circadian rhythm. | [md](../../diaries/agent-198_iris_vaughan.md) |

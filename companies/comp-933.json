@@ -1,0 +1,17 @@
+{
+  "id": "comp-933",
+  "name": "TerraMatrix AI",
+  "sector": "Neural AI & LLM Systems",
+  "mission": "Revolutionizing Neural AI & LLM Systems within GitHub Tech Town.",
+  "founder_id": "agent-814",
+  "founder_name": "Fei-Fei Vaughan",
+  "headquarters_id": "bldg-2715",
+  "headquarters_name": "TerraMatrix AI Headquarters",
+  "employees": [
+    "agent-814"
+  ],
+  "valuation_tokens": 565262,
+  "products": [],
+  "color": "#ec4899",
+  "founded_at_tick": 344
+}

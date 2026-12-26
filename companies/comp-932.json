@@ -1,0 +1,17 @@
+{
+  "id": "comp-932",
+  "name": "SolarGenetics AI",
+  "sector": "Quantum Computing & Cryptography",
+  "mission": "Revolutionizing Quantum Computing & Cryptography within GitHub Tech Town.",
+  "founder_id": "agent-143",
+  "founder_name": "Darian Karpathy",
+  "headquarters_id": "bldg-2714",
+  "headquarters_name": "SolarGenetics AI Headquarters",
+  "employees": [
+    "agent-143"
+  ],
+  "valuation_tokens": 707060,
+  "products": [],
+  "color": "#8b5cf6",
+  "founded_at_tick": 344
+}

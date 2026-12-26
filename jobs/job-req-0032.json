@@ -1,14 +1,14 @@
 {
   "id": "job-req-0032",
-  "role": "Molecular Nutrition Synthesizer",
-  "category": "Hospitality",
-  "specialization": "Personalized High-Performance Nutrition",
+  "role": "National Cyber Defense Commander",
+  "category": "Security",
+  "specialization": "Sovereign Firewall & Infrastructure Shielding",
   "urgency": "STANDARD",
   "requesting_company": null,
-  "requesting_building": "Molecular Nutrition Synthesizer Hub",
-  "salary_offered": 14200,
-  "created_at_tick": 275,
+  "requesting_building": "National Cyber Defense Commander Hub",
+  "salary_offered": 18500,
+  "created_at_tick": 345,
   "status": "FILLED",
-  "filled_by_agent_id": "agent-817",
-  "filled_by_agent_name": "Mary Szabo"
+  "filled_by_agent_id": "agent-832",
+  "filled_by_agent_name": "Corin Torvalds"
 }

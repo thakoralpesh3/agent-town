@@ -1,0 +1,47 @@
+{
+  "id": "bldg-2711",
+  "name": "Barbara's Sovereign Capitol Building #63 [CyberSolutions]",
+  "type": "Sovereign Capitol Building",
+  "position": [
+    19.5,
+    26.6,
+    -20.0
+  ],
+  "size": [
+    33.1,
+    53.2,
+    34.4
+  ],
+  "color": "#f59e0b",
+  "builder_id": "agent-025",
+  "builder_name": "Barbara Liskov",
+  "district": "Capitol Hill & National Plaza",
+  "company_id": "comp-292",
+  "company_name": "CyberSolutions",
+  "completion": 1.0,
+  "occupants": [
+    "Barbara Liskov"
+  ],
+  "purpose": "Constructed by Barbara Liskov for Sovereign Capitol Building operations",
+  "floors": 9,
+  "capacity": 60,
+  "departments": [
+    "Chancellery Chamber",
+    "Parliamentary Hall",
+    "Constitutional Archives",
+    "Diplomatic Reception"
+  ],
+  "amenities": [
+    "Grand Rotunda Dome",
+    "Illuminated Colonnes",
+    "Sovereign Seal Hall",
+    "Secure Treaty Escrow"
+  ],
+  "power_consumption_mw": 2.9,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

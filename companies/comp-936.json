@@ -1,0 +1,17 @@
+{
+  "id": "comp-936",
+  "name": "SynapseFederation AI",
+  "sector": "Cyber Infrastructure & Sovereign Cloud",
+  "mission": "Revolutionizing Cyber Infrastructure & Sovereign Cloud within GitHub Tech Town.",
+  "founder_id": "agent-619",
+  "founder_name": "Darian Chomsky",
+  "headquarters_id": "bldg-2724",
+  "headquarters_name": "SynapseFederation AI Headquarters",
+  "employees": [
+    "agent-619"
+  ],
+  "valuation_tokens": 190942,
+  "products": [],
+  "color": "#00f0ff",
+  "founded_at_tick": 345
+}

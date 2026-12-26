@@ -1,14 +1,14 @@
 {
   "id": "job-req-0031",
-  "role": "Autonomous Harbor Pilot",
-  "category": "Transportation",
-  "specialization": "Uncrewed Cargo Vessel Docking & Navigation",
+  "role": "High-Rise Seismic Engineer",
+  "category": "Construction",
+  "specialization": "Earthquake & Harmonic Resonant Dampening",
   "urgency": "STANDARD",
   "requesting_company": null,
-  "requesting_building": "Autonomous Harbor Pilot Hub",
+  "requesting_building": "High-Rise Seismic Engineer Hub",
   "salary_offered": 15200,
-  "created_at_tick": 334,
+  "created_at_tick": 344,
   "status": "FILLED",
-  "filled_by_agent_id": "agent-830",
-  "filled_by_agent_name": "Atlas Turing"
+  "filled_by_agent_id": "agent-831",
+  "filled_by_agent_name": "Julian Helix"
 }

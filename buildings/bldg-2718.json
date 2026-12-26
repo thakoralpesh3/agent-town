@@ -1,0 +1,45 @@
+{
+  "id": "bldg-2718",
+  "name": "Vesper's Hydroponic Agricultural Biodome #57 [OmniGenetics AI]",
+  "type": "Hydroponic Agricultural Biodome",
+  "position": [
+    29.1,
+    7.9,
+    -139.5
+  ],
+  "size": [
+    29.2,
+    15.8,
+    31.9
+  ],
+  "color": "#16a34a",
+  "builder_id": "agent-629",
+  "builder_name": "Vesper Archon",
+  "district": "Biosphere Reserve & Fusion Grid",
+  "company_id": "comp-484",
+  "company_name": "OmniGenetics AI",
+  "completion": 1.0,
+  "occupants": [
+    "Vesper Archon"
+  ],
+  "purpose": "Constructed by Vesper Archon for Hydroponic Agricultural Biodome operations",
+  "floors": 3,
+  "capacity": 35,
+  "departments": [
+    "Vertical Aeroponics Towers",
+    "Nutrient Mist Laboratory",
+    "Photosynthesis Optimization"
+  ],
+  "amenities": [
+    "Geodesic Glass Dome",
+    "Automated Harvesting Gantry",
+    "Micro-Climate Regulators"
+  ],
+  "power_consumption_mw": 4.3,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}
