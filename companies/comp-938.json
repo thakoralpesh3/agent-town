@@ -1,0 +1,17 @@
+{
+  "id": "comp-938",
+  "name": "AetherRobotics",
+  "sector": "Synthetic Ecology & Holo Arts",
+  "mission": "Revolutionizing Synthetic Ecology & Holo Arts within GitHub Tech Town.",
+  "founder_id": "agent-278",
+  "founder_name": "Satoshi Zenith",
+  "headquarters_id": "bldg-2727",
+  "headquarters_name": "AetherRobotics Headquarters",
+  "employees": [
+    "agent-278"
+  ],
+  "valuation_tokens": 710010,
+  "products": [],
+  "color": "#10b981",
+  "founded_at_tick": 346
+}

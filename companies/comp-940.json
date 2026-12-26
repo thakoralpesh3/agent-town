@@ -1,0 +1,17 @@
+{
+  "id": "comp-940",
+  "name": "VectorLabs AI",
+  "sector": "Synthetic Ecology & Holo Arts",
+  "mission": "Revolutionizing Synthetic Ecology & Holo Arts within GitHub Tech Town.",
+  "founder_id": "agent-658",
+  "founder_name": "Brian Dijkstra",
+  "headquarters_id": "bldg-2729",
+  "headquarters_name": "VectorLabs AI Headquarters",
+  "employees": [
+    "agent-658"
+  ],
+  "valuation_tokens": 534784,
+  "products": [],
+  "color": "#10b981",
+  "founded_at_tick": 346
+}

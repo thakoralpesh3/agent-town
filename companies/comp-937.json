@@ -1,0 +1,18 @@
+{
+  "id": "comp-937",
+  "name": "SolarEnergy AI",
+  "sector": "Clean Fusion & Superconducting Grid",
+  "mission": "Revolutionizing Clean Fusion & Superconducting Grid within GitHub Tech Town.",
+  "founder_id": "agent-087",
+  "founder_name": "Rob Weaver",
+  "headquarters_id": "bldg-2726",
+  "headquarters_name": "SolarEnergy AI Headquarters",
+  "employees": [
+    "agent-087",
+    "agent-832"
+  ],
+  "valuation_tokens": 323077,
+  "products": [],
+  "color": "#e11d48",
+  "founded_at_tick": 346
+}

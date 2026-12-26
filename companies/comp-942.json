@@ -1,0 +1,17 @@
+{
+  "id": "comp-942",
+  "name": "PrismRobotics AI",
+  "sector": "Neural AI & LLM Systems",
+  "mission": "Revolutionizing Neural AI & LLM Systems within GitHub Tech Town.",
+  "founder_id": "agent-610",
+  "founder_name": "Greg Sovereign",
+  "headquarters_id": "bldg-2732",
+  "headquarters_name": "PrismRobotics AI Headquarters",
+  "employees": [
+    "agent-610"
+  ],
+  "valuation_tokens": 225726,
+  "products": [],
+  "color": "#ec4899",
+  "founded_at_tick": 347
+}
