@@ -1,0 +1,17 @@
+{
+  "id": "comp-918",
+  "name": "AetherSolutions AI",
+  "sector": "Nanomedicine & Longevity Biotech",
+  "mission": "Revolutionizing Nanomedicine & Longevity Biotech within GitHub Tech Town.",
+  "founder_id": "agent-378",
+  "founder_name": "Ken Brockman",
+  "headquarters_id": "bldg-2677",
+  "headquarters_name": "AetherSolutions AI Headquarters",
+  "employees": [
+    "agent-378"
+  ],
+  "valuation_tokens": 201190,
+  "products": [],
+  "color": "#ef4444",
+  "founded_at_tick": 339
+}

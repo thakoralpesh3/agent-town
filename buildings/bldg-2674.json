@@ -1,0 +1,45 @@
+{
+  "id": "bldg-2674",
+  "name": "Dante's Grand Astronomical Observatory #13 [HeliosRobotics AI]",
+  "type": "Grand Astronomical Observatory",
+  "position": [
+    55.8,
+    15.7,
+    38.2
+  ],
+  "size": [
+    27.3,
+    31.4,
+    21.9
+  ],
+  "color": "#c084fc",
+  "builder_id": "agent-126",
+  "builder_name": "Dante Beacon",
+  "district": "Quantum Science & University Campus",
+  "company_id": "comp-386",
+  "company_name": "HeliosRobotics AI",
+  "completion": 1.0,
+  "occupants": [
+    "Dante Beacon"
+  ],
+  "purpose": "Constructed by Dante Beacon for Grand Astronomical Observatory operations",
+  "floors": 6,
+  "capacity": 25,
+  "departments": [
+    "Deep Space Spectroscopy",
+    "Gravitational Wave Monitoring",
+    "Exoplanet Atmosphere Lab"
+  ],
+  "amenities": [
+    "Rotating Dome Cupola",
+    "Cryo-Cooled Optical Telescope",
+    "Direct Spaceport Link"
+  ],
+  "power_consumption_mw": 8.7,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

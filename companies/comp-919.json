@@ -1,0 +1,17 @@
+{
+  "id": "comp-919",
+  "name": "OmniFoundry AI",
+  "sector": "Quantum Computing & Cryptography",
+  "mission": "Revolutionizing Quantum Computing & Cryptography within GitHub Tech Town.",
+  "founder_id": "agent-175",
+  "founder_name": "Satoshi Sovereign",
+  "headquarters_id": "bldg-2679",
+  "headquarters_name": "OmniFoundry AI Headquarters",
+  "employees": [
+    "agent-175"
+  ],
+  "valuation_tokens": 361519,
+  "products": [],
+  "color": "#8b5cf6",
+  "founded_at_tick": 339
+}

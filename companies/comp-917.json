@@ -1,0 +1,17 @@
+{
+  "id": "comp-917",
+  "name": "TerraDynamics AI",
+  "sector": "Clean Fusion & Superconducting Grid",
+  "mission": "Revolutionizing Clean Fusion & Superconducting Grid within GitHub Tech Town.",
+  "founder_id": "agent-105",
+  "founder_name": "Marc Mason",
+  "headquarters_id": "bldg-2676",
+  "headquarters_name": "TerraDynamics AI Headquarters",
+  "employees": [
+    "agent-105"
+  ],
+  "valuation_tokens": 300984,
+  "products": [],
+  "color": "#e11d48",
+  "founded_at_tick": 338
+}

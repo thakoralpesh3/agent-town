@@ -1,0 +1,45 @@
+{
+  "id": "bldg-2678",
+  "name": "Jensen's Grand Astronomical Observatory #81 [SynapseLabs AI]",
+  "type": "Grand Astronomical Observatory",
+  "position": [
+    163.6,
+    12.9,
+    73.4
+  ],
+  "size": [
+    28.2,
+    25.9,
+    28.0
+  ],
+  "color": "#c084fc",
+  "builder_id": "agent-569",
+  "builder_name": "Jensen Pike",
+  "district": "Quantum Science & University Campus",
+  "company_id": "comp-831",
+  "company_name": "SynapseLabs AI",
+  "completion": 1.0,
+  "occupants": [
+    "Jensen Pike"
+  ],
+  "purpose": "Constructed by Jensen Pike for Grand Astronomical Observatory operations",
+  "floors": 6,
+  "capacity": 25,
+  "departments": [
+    "Deep Space Spectroscopy",
+    "Gravitational Wave Monitoring",
+    "Exoplanet Atmosphere Lab"
+  ],
+  "amenities": [
+    "Rotating Dome Cupola",
+    "Cryo-Cooled Optical Telescope",
+    "Direct Spaceport Link"
+  ],
+  "power_consumption_mw": 7.5,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

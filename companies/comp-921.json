@@ -1,0 +1,17 @@
+{
+  "id": "comp-921",
+  "name": "DeepIntell AI",
+  "sector": "Quantum Computing & Cryptography",
+  "mission": "Revolutionizing Quantum Computing & Cryptography within GitHub Tech Town.",
+  "founder_id": "agent-085",
+  "founder_name": "Steve Hickey",
+  "headquarters_id": "bldg-2681",
+  "headquarters_name": "DeepIntell AI Headquarters",
+  "employees": [
+    "agent-085"
+  ],
+  "valuation_tokens": 422300,
+  "products": [],
+  "color": "#8b5cf6",
+  "founded_at_tick": 339
+}

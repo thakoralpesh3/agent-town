@@ -1,0 +1,17 @@
+{
+  "id": "comp-914",
+  "name": "NeuroFederation AI",
+  "sector": "Neural AI & LLM Systems",
+  "mission": "Revolutionizing Neural AI & LLM Systems within GitHub Tech Town.",
+  "founder_id": "agent-631",
+  "founder_name": "Darian Shannon",
+  "headquarters_id": "bldg-2669",
+  "headquarters_name": "NeuroFederation AI Headquarters",
+  "employees": [
+    "agent-631"
+  ],
+  "valuation_tokens": 438933,
+  "products": [],
+  "color": "#ec4899",
+  "founded_at_tick": 338
+}

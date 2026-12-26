@@ -1,0 +1,46 @@
+{
+  "id": "bldg-2668",
+  "name": "Talia's National Hospital & Nanomedical Citadel #52 [TerraLabs AI]",
+  "type": "National Hospital & Nanomedical Citadel",
+  "position": [
+    -135.4,
+    19.5,
+    46.3
+  ],
+  "size": [
+    35.3,
+    39.1,
+    29.1
+  ],
+  "color": "#ef4444",
+  "builder_id": "agent-036",
+  "builder_name": "Talia Zenith",
+  "district": "Health Citadel & Medical Complex",
+  "company_id": "comp-782",
+  "company_name": "TerraLabs AI",
+  "completion": 1.0,
+  "occupants": [
+    "Talia Zenith"
+  ],
+  "purpose": "Constructed by Talia Zenith for National Hospital & Nanomedical Citadel operations",
+  "floors": 10,
+  "capacity": 55,
+  "departments": [
+    "Emergency Trauma & Triage",
+    "Nanotech Robotic Surgery",
+    "Cellular Regeneration",
+    "Epidemic Control"
+  ],
+  "amenities": [
+    "Rooftop VTOL Helipads",
+    "Cryogenic Stasis Chambers",
+    "Sterile Nanotech Cleanrooms"
+  ],
+  "power_consumption_mw": 7.1,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}
