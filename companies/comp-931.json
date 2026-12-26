@@ -1,0 +1,17 @@
+{
+  "id": "comp-931",
+  "name": "HyperFederation",
+  "sector": "Synthetic Ecology & Holo Arts",
+  "mission": "Revolutionizing Synthetic Ecology & Holo Arts within GitHub Tech Town.",
+  "founder_id": "agent-709",
+  "founder_name": "Morrigan Brunel",
+  "headquarters_id": "bldg-2710",
+  "headquarters_name": "HyperFederation Headquarters",
+  "employees": [
+    "agent-709"
+  ],
+  "valuation_tokens": 183303,
+  "products": [],
+  "color": "#10b981",
+  "founded_at_tick": 343
+}

@@ -1,0 +1,45 @@
+{
+  "id": "bldg-2697",
+  "name": "Kairo's Tokamak Fusion Reactor Station #21 [SynapseVentures]",
+  "type": "Tokamak Fusion Reactor Station",
+  "position": [
+    -6.3,
+    13.8,
+    -174.8
+  ],
+  "size": [
+    27.8,
+    27.7,
+    31.0
+  ],
+  "color": "#be123c",
+  "builder_id": "agent-756",
+  "builder_name": "Kairo Neumann",
+  "district": "Biosphere Reserve & Fusion Grid",
+  "company_id": "comp-091",
+  "company_name": "SynapseVentures",
+  "completion": 1.0,
+  "occupants": [
+    "Kairo Neumann"
+  ],
+  "purpose": "Constructed by Kairo Neumann for Tokamak Fusion Reactor Station operations",
+  "floors": 4,
+  "capacity": 30,
+  "departments": [
+    "Magnetic Containment Pod",
+    "Superconducting Grid Dispatch",
+    "Plasma Diagnostics"
+  ],
+  "amenities": [
+    "Toroidal Vacuum Chamber",
+    "Cryo-Containment Ring",
+    "Direct Power Feeder"
+  ],
+  "power_consumption_mw": 7.6,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

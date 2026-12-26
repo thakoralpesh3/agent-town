@@ -1,0 +1,17 @@
+{
+  "id": "comp-929",
+  "name": "QuantumSystems AI",
+  "sector": "Nanomedicine & Longevity Biotech",
+  "mission": "Revolutionizing Nanomedicine & Longevity Biotech within GitHub Tech Town.",
+  "founder_id": "agent-807",
+  "founder_name": "Radia Thorne",
+  "headquarters_id": "bldg-2708",
+  "headquarters_name": "QuantumSystems AI Headquarters",
+  "employees": [
+    "agent-807"
+  ],
+  "valuation_tokens": 380010,
+  "products": [],
+  "color": "#ef4444",
+  "founded_at_tick": 343
+}

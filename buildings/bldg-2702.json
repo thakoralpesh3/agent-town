@@ -1,0 +1,45 @@
+{
+  "id": "bldg-2702",
+  "name": "Grace's Hydroponic Agricultural Biodome #58 [SovereignSynthetics]",
+  "type": "Hydroponic Agricultural Biodome",
+  "position": [
+    19.7,
+    8.6,
+    -123.5
+  ],
+  "size": [
+    32.5,
+    17.2,
+    33.0
+  ],
+  "color": "#16a34a",
+  "builder_id": "agent-281",
+  "builder_name": "Grace Sutskever",
+  "district": "Biosphere Reserve & Fusion Grid",
+  "company_id": "comp-090",
+  "company_name": "SovereignSynthetics",
+  "completion": 1.0,
+  "occupants": [
+    "Grace Sutskever"
+  ],
+  "purpose": "Constructed by Grace Sutskever for Hydroponic Agricultural Biodome operations",
+  "floors": 3,
+  "capacity": 35,
+  "departments": [
+    "Vertical Aeroponics Towers",
+    "Nutrient Mist Laboratory",
+    "Photosynthesis Optimization"
+  ],
+  "amenities": [
+    "Geodesic Glass Dome",
+    "Automated Harvesting Gantry",
+    "Micro-Climate Regulators"
+  ],
+  "power_consumption_mw": 4.8,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

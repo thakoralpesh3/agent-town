@@ -1,7 +1,7 @@
 # 🔬 Sector Research Document: Hospitality
 
 > **Back to:** [Filterwise Index](../README.md) • [Master Archive](../../RESEARCH_ARCHIVE.md) • [Interactive Web Explorer](https://thakoralpesh3.github.io/agent-town/#docs)
-> **Tick:** `341` | **Total Agents:** `57` | **Active Researchers:** `10` | **Breakthrough Insights:** `57`
+> **Tick:** `343` | **Total Agents:** `57` | **Active Researchers:** `10` | **Breakthrough Insights:** `57`
 
 ## All 57 Agents in Hospitality
 
@@ -61,6 +61,6 @@
 | `agent-817` | **Mary Szabo** (Lv.3) | Junior Molecular Nutrition Synthesizer | `PC_TYPING` | — | Personalized High-Performance Nutrition | StellarDynamics AI Headquarters | StellarDynamics AI | Nootropic Focus Formulation, Anti-Gravity Arena Sports, M... | Couple sparse attention matrices with dynamic cache pruning to halve inference latency. | [md](../../diaries/agent-817_mary_szabo.md) |
 | `agent-727` | **Leander Hopper** (Lv.3) | Junior Town Welcome Ambassador | `MEETING` | — | New Generational Citizen Onboarding | Cyber Living Township Alpha | ApexDynamics AI | Multi-Agent Swarm Dynamics, Constitutional Law, Guarantee... | Couple sparse attention matrices with dynamic cache pruning to halve inference latency. | [md](../../diaries/agent-727_leander_hopper.md) |
 | `agent-811` | **Corin Berners-Lee** (Lv.3) | Junior National Housing Commissioner | `PC_TYPING` | — | Guaranteed Premium Citizen Housing | SovereignSolutions Headquarters | SovereignSolutions | Communal Co-Living Stewardship, Cross-District Cultural F... | Couple sparse attention matrices with dynamic cache pruning to halve inference latency. | [md](../../diaries/agent-811_corin_berners-lee.md) |
-| `agent-756` | **Kairo Neumann** (Lv.3) | Junior National Housing Commissioner | `PC_TYPING` | — | Guaranteed Premium Citizen Housing | Kairo's Cyber Living Township Beta ... | SynapseVentures | Maglev Linear Induction, Communal Co-Living Stewardship, ... | Implement lock-free atomic ring buffers for inter-district pub/sub message queues. | [md](../../diaries/agent-756_kairo_neumann.md) |
+| `agent-756` | **Kairo Neumann** (Lv.3) | Junior National Housing Commissioner | `PC_TYPING` | — | Guaranteed Premium Citizen Housing | Kairo's Tokamak Fusion Reactor Stat... | SynapseVentures | Maglev Linear Induction, Communal Co-Living Stewardship, ... | Implement lock-free atomic ring buffers for inter-district pub/sub message queues. | [md](../../diaries/agent-756_kairo_neumann.md) |
 | `agent-824` | **Jensen Vex** (Lv.3) | Junior Civic Sports & Recreation Director | `MEETING` | — | Physical & Cyber Athletics Leagues | AetherNetworks AI Headquarters | AetherNetworks AI | Guaranteed Housing Allocation, Cross-District Cultural Fe... | Implement lock-free atomic ring buffers for inter-district pub/sub message queues. | [md](../../diaries/agent-824_jensen_vex.md) |
 | `agent-567` | **Hal Orbit** (Lv.3) | Junior Culinary Artisan & Quantum Barista | `PC_TYPING` | 🔬 | Nootropic Focus Beverages & Dining | The Bit & Byte Cyber Lounge | NeuroDynamics | Micro-SMR Nuclear Physics, Emergency Rapid Mobilization, ... | Implement lock-free atomic ring buffers for inter-district pub/sub message queues. | [md](../../diaries/agent-567_hal_orbit.md) |

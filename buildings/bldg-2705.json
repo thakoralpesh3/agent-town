@@ -1,0 +1,45 @@
+{
+  "id": "bldg-2705",
+  "name": "Kairo's Tokamak Fusion Reactor Station #92 [SovereignFoundry AI]",
+  "type": "Tokamak Fusion Reactor Station",
+  "position": [
+    24.1,
+    13.9,
+    -92.3
+  ],
+  "size": [
+    34.3,
+    27.8,
+    31.3
+  ],
+  "color": "#be123c",
+  "builder_id": "agent-706",
+  "builder_name": "Kairo Berners-Lee",
+  "district": "Biosphere Reserve & Fusion Grid",
+  "company_id": "comp-345",
+  "company_name": "SovereignFoundry AI",
+  "completion": 1.0,
+  "occupants": [
+    "Kairo Berners-Lee"
+  ],
+  "purpose": "Constructed by Kairo Berners-Lee for Tokamak Fusion Reactor Station operations",
+  "floors": 4,
+  "capacity": 30,
+  "departments": [
+    "Magnetic Containment Pod",
+    "Superconducting Grid Dispatch",
+    "Plasma Diagnostics"
+  ],
+  "amenities": [
+    "Toroidal Vacuum Chamber",
+    "Cryo-Containment Ring",
+    "Direct Power Feeder"
+  ],
+  "power_consumption_mw": 4.9,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}
