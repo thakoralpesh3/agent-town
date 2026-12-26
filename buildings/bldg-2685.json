@@ -1,0 +1,45 @@
+{
+  "id": "bldg-2685",
+  "name": "Lyra's Cyber Living Township Beta #94 [BioNetworks AI]",
+  "type": "Cyber Living Township Beta",
+  "position": [
+    -39.1,
+    18.8,
+    -47.6
+  ],
+  "size": [
+    28.4,
+    37.5,
+    27.0
+  ],
+  "color": "#16a34a",
+  "builder_id": "agent-131",
+  "builder_name": "Lyra Apex",
+  "district": "Cyber Living Townships",
+  "company_id": "comp-672",
+  "company_name": "BioNetworks AI",
+  "completion": 1.0,
+  "occupants": [
+    "Lyra Apex"
+  ],
+  "purpose": "Constructed by Lyra Apex for Cyber Living Township Beta operations",
+  "floors": 7,
+  "capacity": 45,
+  "departments": [
+    "Residential Living",
+    "Private Study Modules",
+    "Biometric Circadian Suites"
+  ],
+  "amenities": [
+    "Living Mycelium Soil Mesh",
+    "Acoustic Noise Cloak",
+    "Community Dining Hall"
+  ],
+  "power_consumption_mw": 4.6,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

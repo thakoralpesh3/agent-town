@@ -1,0 +1,45 @@
+{
+  "id": "bldg-2693",
+  "name": "Brian's Hydroponic Agricultural Biodome #51 [AetherDynamics AI]",
+  "type": "Hydroponic Agricultural Biodome",
+  "position": [
+    -31.4,
+    11.4,
+    -95.8
+  ],
+  "size": [
+    35.3,
+    22.9,
+    37.9
+  ],
+  "color": "#16a34a",
+  "builder_id": "agent-518",
+  "builder_name": "Brian Aurelius",
+  "district": "Biosphere Reserve & Fusion Grid",
+  "company_id": "comp-798",
+  "company_name": "AetherDynamics AI",
+  "completion": 1.0,
+  "occupants": [
+    "Brian Aurelius"
+  ],
+  "purpose": "Constructed by Brian Aurelius for Hydroponic Agricultural Biodome operations",
+  "floors": 3,
+  "capacity": 35,
+  "departments": [
+    "Vertical Aeroponics Towers",
+    "Nutrient Mist Laboratory",
+    "Photosynthesis Optimization"
+  ],
+  "amenities": [
+    "Geodesic Glass Dome",
+    "Automated Harvesting Gantry",
+    "Micro-Climate Regulators"
+  ],
+  "power_consumption_mw": 8.8,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

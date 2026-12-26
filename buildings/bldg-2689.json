@@ -1,0 +1,44 @@
+{
+  "id": "bldg-2689",
+  "name": "Dante's Cloud Matrix Exchange #11 [AeroLogistics]",
+  "type": "Cloud Matrix Exchange",
+  "position": [
+    9.6,
+    23.3,
+    136.2
+  ],
+  "size": [
+    21.9,
+    46.5,
+    20.5
+  ],
+  "color": "#38bdf8",
+  "builder_id": "agent-653",
+  "builder_name": "Dante Aurelius",
+  "district": "Silicon Central Metropolis",
+  "company_id": "comp-294",
+  "company_name": "AeroLogistics",
+  "completion": 1.0,
+  "occupants": [
+    "Dante Aurelius"
+  ],
+  "purpose": "Constructed by Dante Aurelius for Cloud Matrix Exchange operations",
+  "floors": 14,
+  "capacity": 40,
+  "departments": [
+    "Multi-Cluster GitOps",
+    "Distributed DHT Storage",
+    "High-Throughput APIs"
+  ],
+  "amenities": [
+    "Direct Fiber Backbone",
+    "Liquid Immersion Server Racks"
+  ],
+  "power_consumption_mw": 3.4,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}
