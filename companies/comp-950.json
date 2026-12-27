@@ -1,0 +1,18 @@
+{
+  "id": "comp-950",
+  "name": "AxiomIntell",
+  "sector": "Quantum Computing & Cryptography",
+  "mission": "Revolutionizing Quantum Computing & Cryptography within GitHub Tech Town.",
+  "founder_id": "agent-182",
+  "founder_name": "Felix Quantum",
+  "headquarters_id": "bldg-2770",
+  "headquarters_name": "AxiomIntell Headquarters",
+  "employees": [
+    "agent-182",
+    "agent-833"
+  ],
+  "valuation_tokens": 218433,
+  "products": [],
+  "color": "#8b5cf6",
+  "founded_at_tick": 352
+}

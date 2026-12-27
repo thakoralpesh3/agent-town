@@ -1,0 +1,44 @@
+{
+  "id": "bldg-2776",
+  "name": "Radia's Shannon Information Spire #83 [CyberGenetics AI]",
+  "type": "Shannon Information Spire",
+  "position": [
+    -14.1,
+    21.1,
+    160.7
+  ],
+  "size": [
+    17.1,
+    42.3,
+    19.7
+  ],
+  "color": "#0284c7",
+  "builder_id": "agent-297",
+  "builder_name": "Radia Torvalds",
+  "district": "Silicon Central Metropolis",
+  "company_id": "comp-054",
+  "company_name": "CyberGenetics AI",
+  "completion": 1.0,
+  "occupants": [
+    "Radia Torvalds"
+  ],
+  "purpose": "Constructed by Radia Torvalds for Shannon Information Spire operations",
+  "floors": 12,
+  "capacity": 35,
+  "departments": [
+    "Photonic Switching",
+    "Information Theory Wing",
+    "Network Topologies"
+  ],
+  "amenities": [
+    "Free-Space Optical Transceivers",
+    "Zero-Latency Buffer Pool"
+  ],
+  "power_consumption_mw": 4.2,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

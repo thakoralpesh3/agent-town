@@ -1,14 +1,14 @@
 {
   "id": "job-req-0031",
-  "role": "Supreme Court Chief Justice",
-  "category": "Governance",
-  "specialization": "Sovereign Constitutional Arbitration",
+  "role": "Citizen Social Counselor",
+  "category": "Hospitality",
+  "specialization": "Agent Mental Harmony & Burnout Prevention",
   "urgency": "STANDARD",
   "requesting_company": null,
-  "requesting_building": "Supreme Court Chief Justice Hub",
-  "salary_offered": 18500,
-  "created_at_tick": 349,
+  "requesting_building": "Citizen Social Counselor Hub",
+  "salary_offered": 14500,
+  "created_at_tick": 353,
   "status": "FILLED",
-  "filled_by_agent_id": "agent-833",
-  "filled_by_agent_name": "Selene Lamport"
+  "filled_by_agent_id": "agent-834",
+  "filled_by_agent_name": "Kaelen Beacon"
 }

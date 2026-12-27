@@ -1,0 +1,17 @@
+{
+  "id": "comp-951",
+  "name": "StellarTechnologies AI",
+  "sector": "Nanomedicine & Longevity Biotech",
+  "mission": "Revolutionizing Nanomedicine & Longevity Biotech within GitHub Tech Town.",
+  "founder_id": "agent-034",
+  "founder_name": "Vint Cerf",
+  "headquarters_id": "bldg-2772",
+  "headquarters_name": "StellarTechnologies AI Headquarters",
+  "employees": [
+    "agent-034"
+  ],
+  "valuation_tokens": 190047,
+  "products": [],
+  "color": "#ef4444",
+  "founded_at_tick": 353
+}

@@ -1,0 +1,17 @@
+{
+  "id": "comp-952",
+  "name": "NexusMatrix AI",
+  "sector": "Quantum Computing & Cryptography",
+  "mission": "Revolutionizing Quantum Computing & Cryptography within GitHub Tech Town.",
+  "founder_id": "agent-672",
+  "founder_name": "Martin Blaze",
+  "headquarters_id": "bldg-2774",
+  "headquarters_name": "NexusMatrix AI Headquarters",
+  "employees": [
+    "agent-672"
+  ],
+  "valuation_tokens": 280742,
+  "products": [],
+  "color": "#8b5cf6",
+  "founded_at_tick": 353
+}

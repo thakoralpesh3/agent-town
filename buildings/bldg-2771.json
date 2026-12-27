@@ -1,0 +1,45 @@
+{
+  "id": "bldg-2771",
+  "name": "Edsger's The Agora Civic Forum #80 [OmniFoundry AI]",
+  "type": "The Agora Civic Forum",
+  "position": [
+    -96.6,
+    9.9,
+    -34.9
+  ],
+  "size": [
+    29.2,
+    19.9,
+    33.4
+  ],
+  "color": "#eab308",
+  "builder_id": "agent-386",
+  "builder_name": "Edsger Dahl",
+  "district": "Cyber Living Townships",
+  "company_id": "comp-825",
+  "company_name": "OmniFoundry AI",
+  "completion": 1.0,
+  "occupants": [
+    "Edsger Dahl"
+  ],
+  "purpose": "Constructed by Edsger Dahl for The Agora Civic Forum operations",
+  "floors": 4,
+  "capacity": 50,
+  "departments": [
+    "Town Council Chamber",
+    "Public Archive",
+    "Smart Contract Arbitration"
+  ],
+  "amenities": [
+    "Immutable Hologram Voting Rig",
+    "Grand Assembly Hall",
+    "Open Discussion Terrace"
+  ],
+  "power_consumption_mw": 6.3,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}
