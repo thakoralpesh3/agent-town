@@ -1,0 +1,45 @@
+{
+  "id": "bldg-2789",
+  "name": "Kaelen's Grand Astronomical Observatory #50 [HeliosEnergy]",
+  "type": "Grand Astronomical Observatory",
+  "position": [
+    76.5,
+    20.1,
+    33.5
+  ],
+  "size": [
+    22.2,
+    40.3,
+    25.1
+  ],
+  "color": "#c084fc",
+  "builder_id": "agent-258",
+  "builder_name": "Kaelen Vaughan",
+  "district": "Quantum Science & University Campus",
+  "company_id": "comp-019",
+  "company_name": "HeliosEnergy",
+  "completion": 1.0,
+  "occupants": [
+    "Kaelen Vaughan"
+  ],
+  "purpose": "Constructed by Kaelen Vaughan for Grand Astronomical Observatory operations",
+  "floors": 6,
+  "capacity": 25,
+  "departments": [
+    "Deep Space Spectroscopy",
+    "Gravitational Wave Monitoring",
+    "Exoplanet Atmosphere Lab"
+  ],
+  "amenities": [
+    "Rotating Dome Cupola",
+    "Cryo-Cooled Optical Telescope",
+    "Direct Spaceport Link"
+  ],
+  "power_consumption_mw": 6.5,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

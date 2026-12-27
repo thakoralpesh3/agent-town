@@ -1,0 +1,44 @@
+{
+  "id": "bldg-2783",
+  "name": "Corin's Shannon Information Spire #22 [AetherFoundry AI]",
+  "type": "Shannon Information Spire",
+  "position": [
+    57.9,
+    32.6,
+    59.8
+  ],
+  "size": [
+    21.6,
+    65.1,
+    17.3
+  ],
+  "color": "#0284c7",
+  "builder_id": "agent-643",
+  "builder_name": "Corin Zenith",
+  "district": "Silicon Central Metropolis",
+  "company_id": "comp-502",
+  "company_name": "AetherFoundry AI",
+  "completion": 1.0,
+  "occupants": [
+    "Corin Zenith"
+  ],
+  "purpose": "Constructed by Corin Zenith for Shannon Information Spire operations",
+  "floors": 12,
+  "capacity": 35,
+  "departments": [
+    "Photonic Switching",
+    "Information Theory Wing",
+    "Network Topologies"
+  ],
+  "amenities": [
+    "Free-Space Optical Transceivers",
+    "Zero-Latency Buffer Pool"
+  ],
+  "power_consumption_mw": 5.0,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

@@ -1,0 +1,17 @@
+{
+  "id": "comp-957",
+  "name": "TerraLogistics AI",
+  "sector": "Autonomous Mobility & Aerospace",
+  "mission": "Revolutionizing Autonomous Mobility & Aerospace within GitHub Tech Town.",
+  "founder_id": "agent-401",
+  "founder_name": "Vector Shannon",
+  "headquarters_id": "bldg-2788",
+  "headquarters_name": "TerraLogistics AI Headquarters",
+  "employees": [
+    "agent-401"
+  ],
+  "valuation_tokens": 739220,
+  "products": [],
+  "color": "#f59e0b",
+  "founded_at_tick": 355
+}

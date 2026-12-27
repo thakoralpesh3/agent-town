@@ -1,0 +1,17 @@
+{
+  "id": "comp-955",
+  "name": "OmniSystems AI",
+  "sector": "Autonomous Mobility & Aerospace",
+  "mission": "Revolutionizing Autonomous Mobility & Aerospace within GitHub Tech Town.",
+  "founder_id": "agent-217",
+  "founder_name": "Mira Vanguard",
+  "headquarters_id": "bldg-2781",
+  "headquarters_name": "OmniSystems AI Headquarters",
+  "employees": [
+    "agent-217"
+  ],
+  "valuation_tokens": 630059,
+  "products": [],
+  "color": "#f59e0b",
+  "founded_at_tick": 354
+}

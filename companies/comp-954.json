@@ -1,0 +1,18 @@
+{
+  "id": "comp-954",
+  "name": "VectorLogistics AI",
+  "sector": "Synthetic Ecology & Holo Arts",
+  "mission": "Revolutionizing Synthetic Ecology & Holo Arts within GitHub Tech Town.",
+  "founder_id": "agent-347",
+  "founder_name": "Pixel Praetor",
+  "headquarters_id": "bldg-2778",
+  "headquarters_name": "VectorLogistics AI Headquarters",
+  "employees": [
+    "agent-347",
+    "agent-834"
+  ],
+  "valuation_tokens": 442431,
+  "products": [],
+  "color": "#10b981",
+  "founded_at_tick": 354
+}
