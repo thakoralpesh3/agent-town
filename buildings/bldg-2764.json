@@ -1,0 +1,45 @@
+{
+  "id": "bldg-2764",
+  "name": "Cyrus's Tokamak Fusion Reactor Station #11 [NexusLogistics]",
+  "type": "Tokamak Fusion Reactor Station",
+  "position": [
+    -44.6,
+    12.0,
+    -139.8
+  ],
+  "size": [
+    35.8,
+    24.0,
+    32.7
+  ],
+  "color": "#be123c",
+  "builder_id": "agent-129",
+  "builder_name": "Cyrus Berners-Lee",
+  "district": "Biosphere Reserve & Fusion Grid",
+  "company_id": "comp-338",
+  "company_name": "NexusLogistics",
+  "completion": 1.0,
+  "occupants": [
+    "Cyrus Berners-Lee"
+  ],
+  "purpose": "Constructed by Cyrus Berners-Lee for Tokamak Fusion Reactor Station operations",
+  "floors": 4,
+  "capacity": 30,
+  "departments": [
+    "Magnetic Containment Pod",
+    "Superconducting Grid Dispatch",
+    "Plasma Diagnostics"
+  ],
+  "amenities": [
+    "Toroidal Vacuum Chamber",
+    "Cryo-Containment Ring",
+    "Direct Power Feeder"
+  ],
+  "power_consumption_mw": 4.8,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

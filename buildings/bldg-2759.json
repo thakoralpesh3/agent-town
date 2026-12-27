@@ -1,0 +1,44 @@
+{
+  "id": "bldg-2759",
+  "name": "Bjarne's Cloud Matrix Exchange #75 [NeuroNetworks AI]",
+  "type": "Cloud Matrix Exchange",
+  "position": [
+    45.8,
+    22.5,
+    151.3
+  ],
+  "size": [
+    20.3,
+    45.0,
+    19.8
+  ],
+  "color": "#38bdf8",
+  "builder_id": "agent-829",
+  "builder_name": "Bjarne Dusk",
+  "district": "Silicon Central Metropolis",
+  "company_id": "comp-908",
+  "company_name": "NeuroNetworks AI",
+  "completion": 1.0,
+  "occupants": [
+    "Bjarne Dusk"
+  ],
+  "purpose": "Constructed by Bjarne Dusk for Cloud Matrix Exchange operations",
+  "floors": 14,
+  "capacity": 40,
+  "departments": [
+    "Multi-Cluster GitOps",
+    "Distributed DHT Storage",
+    "High-Throughput APIs"
+  ],
+  "amenities": [
+    "Direct Fiber Backbone",
+    "Liquid Immersion Server Racks"
+  ],
+  "power_consumption_mw": 7.5,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}
