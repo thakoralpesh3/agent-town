@@ -1,0 +1,45 @@
+{
+  "id": "bldg-2800",
+  "name": "Vitalik's Grand Astronomical Observatory #55 [NeuroRobotics AI]",
+  "type": "Grand Astronomical Observatory",
+  "position": [
+    165.0,
+    13.9,
+    63.0
+  ],
+  "size": [
+    25.9,
+    27.7,
+    25.1
+  ],
+  "color": "#c084fc",
+  "builder_id": "agent-323",
+  "builder_name": "Vitalik Buterin",
+  "district": "Quantum Science & University Campus",
+  "company_id": "comp-939",
+  "company_name": "NeuroRobotics AI",
+  "completion": 1.0,
+  "occupants": [
+    "Vitalik Buterin"
+  ],
+  "purpose": "Constructed by Vitalik Buterin for Grand Astronomical Observatory operations",
+  "floors": 6,
+  "capacity": 25,
+  "departments": [
+    "Deep Space Spectroscopy",
+    "Gravitational Wave Monitoring",
+    "Exoplanet Atmosphere Lab"
+  ],
+  "amenities": [
+    "Rotating Dome Cupola",
+    "Cryo-Cooled Optical Telescope",
+    "Direct Spaceport Link"
+  ],
+  "power_consumption_mw": 2.7,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

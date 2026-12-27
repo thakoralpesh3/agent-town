@@ -1,0 +1,17 @@
+{
+  "id": "comp-960",
+  "name": "DeepNetworks",
+  "sector": "Cyber Infrastructure & Sovereign Cloud",
+  "mission": "Revolutionizing Cyber Infrastructure & Sovereign Cloud within GitHub Tech Town.",
+  "founder_id": "agent-638",
+  "founder_name": "Liora Lovelace",
+  "headquarters_id": "bldg-2795",
+  "headquarters_name": "DeepNetworks Headquarters",
+  "employees": [
+    "agent-638"
+  ],
+  "valuation_tokens": 571087,
+  "products": [],
+  "color": "#00f0ff",
+  "founded_at_tick": 356
+}

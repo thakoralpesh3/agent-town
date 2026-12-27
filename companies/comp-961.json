@@ -1,0 +1,18 @@
+{
+  "id": "comp-961",
+  "name": "PrismVentures AI",
+  "sector": "Cyber Infrastructure & Sovereign Cloud",
+  "mission": "Revolutionizing Cyber Infrastructure & Sovereign Cloud within GitHub Tech Town.",
+  "founder_id": "agent-722",
+  "founder_name": "Marc Flux",
+  "headquarters_id": "bldg-2801",
+  "headquarters_name": "PrismVentures AI Headquarters",
+  "employees": [
+    "agent-722",
+    "agent-835"
+  ],
+  "valuation_tokens": 200022,
+  "products": [],
+  "color": "#00f0ff",
+  "founded_at_tick": 357
+}

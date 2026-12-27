@@ -1,14 +1,14 @@
 {
   "id": "job-req-0031",
-  "role": "Citizen Social Counselor",
-  "category": "Hospitality",
-  "specialization": "Agent Mental Harmony & Burnout Prevention",
+  "role": "Autonomous Harbor Pilot",
+  "category": "Transportation",
+  "specialization": "Uncrewed Cargo Vessel Docking & Navigation",
   "urgency": "STANDARD",
   "requesting_company": null,
-  "requesting_building": "Citizen Social Counselor Hub",
-  "salary_offered": 14500,
-  "created_at_tick": 353,
+  "requesting_building": "Autonomous Harbor Pilot Hub",
+  "salary_offered": 15200,
+  "created_at_tick": 356,
   "status": "FILLED",
-  "filled_by_agent_id": "agent-834",
-  "filled_by_agent_name": "Kaelen Beacon"
+  "filled_by_agent_id": "agent-835",
+  "filled_by_agent_name": "Kairo Node"
 }
