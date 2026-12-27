@@ -1,0 +1,17 @@
+{
+  "id": "comp-947",
+  "name": "TerraLabs AI",
+  "sector": "Cyber Infrastructure & Sovereign Cloud",
+  "mission": "Revolutionizing Cyber Infrastructure & Sovereign Cloud within GitHub Tech Town.",
+  "founder_id": "agent-279",
+  "founder_name": "Guido Archon",
+  "headquarters_id": "bldg-2746",
+  "headquarters_name": "TerraLabs AI Headquarters",
+  "employees": [
+    "agent-279"
+  ],
+  "valuation_tokens": 300736,
+  "products": [],
+  "color": "#00f0ff",
+  "founded_at_tick": 348
+}

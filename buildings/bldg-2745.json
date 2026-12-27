@@ -1,0 +1,44 @@
+{
+  "id": "bldg-2745",
+  "name": "Florence's Cloud Matrix Exchange #10 [BioLabs]",
+  "type": "Cloud Matrix Exchange",
+  "position": [
+    13.0,
+    28.1,
+    67.3
+  ],
+  "size": [
+    20.0,
+    56.1,
+    21.4
+  ],
+  "color": "#38bdf8",
+  "builder_id": "agent-029",
+  "builder_name": "Florence Nightingale",
+  "district": "Silicon Central Metropolis",
+  "company_id": "comp-047",
+  "company_name": "BioLabs",
+  "completion": 1.0,
+  "occupants": [
+    "Florence Nightingale"
+  ],
+  "purpose": "Constructed by Florence Nightingale for Cloud Matrix Exchange operations",
+  "floors": 14,
+  "capacity": 40,
+  "departments": [
+    "Multi-Cluster GitOps",
+    "Distributed DHT Storage",
+    "High-Throughput APIs"
+  ],
+  "amenities": [
+    "Direct Fiber Backbone",
+    "Liquid Immersion Server Racks"
+  ],
+  "power_consumption_mw": 2.7,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

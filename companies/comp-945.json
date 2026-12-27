@@ -1,0 +1,17 @@
+{
+  "id": "comp-945",
+  "name": "HyperMatrix AI",
+  "sector": "Synthetic Ecology & Holo Arts",
+  "mission": "Revolutionizing Synthetic Ecology & Holo Arts within GitHub Tech Town.",
+  "founder_id": "agent-250",
+  "founder_name": "Marc Johnson",
+  "headquarters_id": "bldg-2741",
+  "headquarters_name": "HyperMatrix AI Headquarters",
+  "employees": [
+    "agent-250"
+  ],
+  "valuation_tokens": 398253,
+  "products": [],
+  "color": "#10b981",
+  "founded_at_tick": 348
+}
