@@ -1,0 +1,45 @@
+{
+  "id": "bldg-2820",
+  "name": "Marcus's Cyber Living Township Alpha #50 [VectorIntell]",
+  "type": "Cyber Living Township Alpha",
+  "position": [
+    -163.6,
+    18.9,
+    -47.4
+  ],
+  "size": [
+    26.6,
+    37.8,
+    27.6
+  ],
+  "color": "#22c55e",
+  "builder_id": "agent-774",
+  "builder_name": "Marcus Beacon",
+  "district": "Cyber Living Townships",
+  "company_id": "comp-528",
+  "company_name": "VectorIntell",
+  "completion": 1.0,
+  "occupants": [
+    "Marcus Beacon"
+  ],
+  "purpose": "Constructed by Marcus Beacon for Cyber Living Township Alpha operations",
+  "floors": 7,
+  "capacity": 45,
+  "departments": [
+    "Residential Suites",
+    "Communal Kitchen",
+    "Quiet Meditation Glade"
+  ],
+  "amenities": [
+    "Aero-Garden Balconies",
+    "Induction Recharging Beds",
+    "Filtered Atmosphere"
+  ],
+  "power_consumption_mw": 8.8,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}
