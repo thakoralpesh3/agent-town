@@ -1,0 +1,17 @@
+{
+  "id": "comp-969",
+  "name": "PrismGenetics AI",
+  "sector": "Quantum Computing & Cryptography",
+  "mission": "Revolutionizing Quantum Computing & Cryptography within GitHub Tech Town.",
+  "founder_id": "agent-012",
+  "founder_name": "Dorothy Vaughan",
+  "headquarters_id": "bldg-2815",
+  "headquarters_name": "PrismGenetics AI Headquarters",
+  "employees": [
+    "agent-012"
+  ],
+  "valuation_tokens": 448078,
+  "products": [],
+  "color": "#8b5cf6",
+  "founded_at_tick": 359
+}

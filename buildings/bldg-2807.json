@@ -1,0 +1,44 @@
+{
+  "id": "bldg-2807",
+  "name": "Donald's Drone Logistics Freight Port #79 [AeroVentures AI]",
+  "type": "Drone Logistics Freight Port",
+  "position": [
+    73.3,
+    13.0,
+    -70.3
+  ],
+  "size": [
+    29.6,
+    26.1,
+    24.8
+  ],
+  "color": "#ea580c",
+  "builder_id": "agent-521",
+  "builder_name": "Donald Vanguard",
+  "district": "Industrial Harbor & Transit Hub",
+  "company_id": "comp-799",
+  "company_name": "AeroVentures AI",
+  "completion": 1.0,
+  "occupants": [
+    "Donald Vanguard"
+  ],
+  "purpose": "Constructed by Donald Vanguard for Drone Logistics Freight Port operations",
+  "floors": 6,
+  "capacity": 30,
+  "departments": [
+    "High-Bay Parcel Storage",
+    "VTOL Drone Launchpads",
+    "Airspace Radar Control"
+  ],
+  "amenities": [
+    "Multi-Tier Rooftop Launch Grids",
+    "Inductive Rapid Charging Docks"
+  ],
+  "power_consumption_mw": 6.8,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

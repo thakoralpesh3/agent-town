@@ -1,0 +1,17 @@
+{
+  "id": "comp-964",
+  "name": "TerraSynthetics AI",
+  "sector": "Neural AI & LLM Systems",
+  "mission": "Revolutionizing Neural AI & LLM Systems within GitHub Tech Town.",
+  "founder_id": "agent-126",
+  "founder_name": "Dante Beacon",
+  "headquarters_id": "bldg-2808",
+  "headquarters_name": "TerraSynthetics AI Headquarters",
+  "employees": [
+    "agent-126"
+  ],
+  "valuation_tokens": 316011,
+  "products": [],
+  "color": "#ec4899",
+  "founded_at_tick": 358
+}

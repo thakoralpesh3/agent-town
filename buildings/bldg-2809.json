@@ -1,0 +1,44 @@
+{
+  "id": "bldg-2809",
+  "name": "Evander's Shannon Information Spire #42 [TerraSynthetics AI]",
+  "type": "Shannon Information Spire",
+  "position": [
+    47.0,
+    31.1,
+    112.6
+  ],
+  "size": [
+    20.2,
+    62.2,
+    18.7
+  ],
+  "color": "#0284c7",
+  "builder_id": "agent-809",
+  "builder_name": "Evander Jobs",
+  "district": "Silicon Central Metropolis",
+  "company_id": "comp-750",
+  "company_name": "TerraSynthetics AI",
+  "completion": 1.0,
+  "occupants": [
+    "Evander Jobs"
+  ],
+  "purpose": "Constructed by Evander Jobs for Shannon Information Spire operations",
+  "floors": 12,
+  "capacity": 35,
+  "departments": [
+    "Photonic Switching",
+    "Information Theory Wing",
+    "Network Topologies"
+  ],
+  "amenities": [
+    "Free-Space Optical Transceivers",
+    "Zero-Latency Buffer Pool"
+  ],
+  "power_consumption_mw": 4.6,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

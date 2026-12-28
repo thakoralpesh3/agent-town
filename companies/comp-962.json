@@ -1,0 +1,17 @@
+{
+  "id": "comp-962",
+  "name": "CyberEnergy AI",
+  "sector": "Neural AI & LLM Systems",
+  "mission": "Revolutionizing Neural AI & LLM Systems within GitHub Tech Town.",
+  "founder_id": "agent-423",
+  "founder_name": "Katherine Kahn",
+  "headquarters_id": "bldg-2805",
+  "headquarters_name": "CyberEnergy AI Headquarters",
+  "employees": [
+    "agent-423"
+  ],
+  "valuation_tokens": 172321,
+  "products": [],
+  "color": "#ec4899",
+  "founded_at_tick": 358
+}

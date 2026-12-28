@@ -1,0 +1,17 @@
+{
+  "id": "comp-963",
+  "name": "PrismRobotics AI",
+  "sector": "Synthetic Ecology & Holo Arts",
+  "mission": "Revolutionizing Synthetic Ecology & Holo Arts within GitHub Tech Town.",
+  "founder_id": "agent-264",
+  "founder_name": "Vint Praetor",
+  "headquarters_id": "bldg-2806",
+  "headquarters_name": "PrismRobotics AI Headquarters",
+  "employees": [
+    "agent-264"
+  ],
+  "valuation_tokens": 748777,
+  "products": [],
+  "color": "#10b981",
+  "founded_at_tick": 358
+}

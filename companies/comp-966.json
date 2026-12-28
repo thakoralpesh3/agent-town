@@ -1,0 +1,17 @@
+{
+  "id": "comp-966",
+  "name": "NexusDynamics AI",
+  "sector": "Synthetic Ecology & Holo Arts",
+  "mission": "Revolutionizing Synthetic Ecology & Holo Arts within GitHub Tech Town.",
+  "founder_id": "agent-741",
+  "founder_name": "Sundar Core",
+  "headquarters_id": "bldg-2811",
+  "headquarters_name": "NexusDynamics AI Headquarters",
+  "employees": [
+    "agent-741"
+  ],
+  "valuation_tokens": 260733,
+  "products": [],
+  "color": "#10b981",
+  "founded_at_tick": 358
+}

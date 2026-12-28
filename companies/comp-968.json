@@ -1,0 +1,17 @@
+{
+  "id": "comp-968",
+  "name": "StellarLogistics AI",
+  "sector": "Nanomedicine & Longevity Biotech",
+  "mission": "Revolutionizing Nanomedicine & Longevity Biotech within GitHub Tech Town.",
+  "founder_id": "agent-552",
+  "founder_name": "Yoshua Knuth",
+  "headquarters_id": "bldg-2813",
+  "headquarters_name": "StellarLogistics AI Headquarters",
+  "employees": [
+    "agent-552"
+  ],
+  "valuation_tokens": 373189,
+  "products": [],
+  "color": "#ef4444",
+  "founded_at_tick": 359
+}
