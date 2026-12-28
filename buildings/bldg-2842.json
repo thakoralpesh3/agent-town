@@ -1,0 +1,44 @@
+{
+  "id": "bldg-2842",
+  "name": "Liora's Quantum Logic Foundry #51 [DeepNetworks]",
+  "type": "Quantum Logic Foundry",
+  "position": [
+    127.5,
+    14.7,
+    35.2
+  ],
+  "size": [
+    25.1,
+    29.5,
+    29.0
+  ],
+  "color": "#8b5cf6",
+  "builder_id": "agent-638",
+  "builder_name": "Liora Lovelace",
+  "district": "Quantum Science & University Campus",
+  "company_id": "comp-960",
+  "company_name": "DeepNetworks",
+  "completion": 1.0,
+  "occupants": [
+    "Liora Lovelace"
+  ],
+  "purpose": "Constructed by Liora Lovelace for Quantum Logic Foundry operations",
+  "floors": 6,
+  "capacity": 30,
+  "departments": [
+    "Topological Qubit Design",
+    "Lattice Cryptography",
+    "Quantum Error Correction"
+  ],
+  "amenities": [
+    "Milli-Kelvin Dilution Refrigerators",
+    "Superconducting Shielded Vault"
+  ],
+  "power_consumption_mw": 3.4,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

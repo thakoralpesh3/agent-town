@@ -1,0 +1,17 @@
+{
+  "id": "comp-974",
+  "name": "DeepMatrix AI",
+  "sector": "Clean Fusion & Superconducting Grid",
+  "mission": "Revolutionizing Clean Fusion & Superconducting Grid within GitHub Tech Town.",
+  "founder_id": "agent-450",
+  "founder_name": "Ilya Sutskever",
+  "headquarters_id": "bldg-2829",
+  "headquarters_name": "DeepMatrix AI Headquarters",
+  "employees": [
+    "agent-450"
+  ],
+  "valuation_tokens": 492524,
+  "products": [],
+  "color": "#e11d48",
+  "founded_at_tick": 362
+}

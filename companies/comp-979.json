@@ -1,0 +1,17 @@
+{
+  "id": "comp-979",
+  "name": "SovereignFoundry AI",
+  "sector": "Synthetic Ecology & Holo Arts",
+  "mission": "Revolutionizing Synthetic Ecology & Holo Arts within GitHub Tech Town.",
+  "founder_id": "agent-296",
+  "founder_name": "Ada Cartographer",
+  "headquarters_id": "bldg-2841",
+  "headquarters_name": "SovereignFoundry AI Headquarters",
+  "employees": [
+    "agent-296"
+  ],
+  "valuation_tokens": 414190,
+  "products": [],
+  "color": "#10b981",
+  "founded_at_tick": 363
+}

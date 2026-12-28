@@ -1,0 +1,17 @@
+{
+  "id": "comp-973",
+  "name": "QuantumNetworks AI",
+  "sector": "Quantum Computing & Cryptography",
+  "mission": "Revolutionizing Quantum Computing & Cryptography within GitHub Tech Town.",
+  "founder_id": "agent-431",
+  "founder_name": "Darian Ritchie",
+  "headquarters_id": "bldg-2828",
+  "headquarters_name": "QuantumNetworks AI Headquarters",
+  "employees": [
+    "agent-431"
+  ],
+  "valuation_tokens": 673957,
+  "products": [],
+  "color": "#8b5cf6",
+  "founded_at_tick": 362
+}

@@ -1,14 +1,14 @@
 {
   "id": "job-req-0031",
-  "role": "Autonomous Harbor Pilot",
-  "category": "Transportation",
-  "specialization": "Uncrewed Cargo Vessel Docking & Navigation",
+  "role": "Algorithmic Inflation Modeler",
+  "category": "Treasury",
+  "specialization": "Zero-Inflation Stable Tokenomics",
   "urgency": "STANDARD",
   "requesting_company": null,
-  "requesting_building": "Autonomous Harbor Pilot Hub",
-  "salary_offered": 15200,
-  "created_at_tick": 356,
+  "requesting_building": "Algorithmic Inflation Modeler Hub",
+  "salary_offered": 16500,
+  "created_at_tick": 363,
   "status": "FILLED",
-  "filled_by_agent_id": "agent-835",
-  "filled_by_agent_name": "Kairo Node"
+  "filled_by_agent_id": "agent-836",
+  "filled_by_agent_name": "Athena Vance"
 }

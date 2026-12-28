@@ -1,0 +1,46 @@
+{
+  "id": "bldg-2840",
+  "name": "Mary's National Central Bank & Treasury #28 [SovereignFoundry AI]",
+  "type": "National Central Bank & Treasury",
+  "position": [
+    44.5,
+    23.1,
+    62.4
+  ],
+  "size": [
+    29.7,
+    46.2,
+    34.9
+  ],
+  "color": "#eab308",
+  "builder_id": "agent-228",
+  "builder_name": "Mary Karpathy",
+  "district": "Capitol Hill & National Plaza",
+  "company_id": "comp-345",
+  "company_name": "SovereignFoundry AI",
+  "completion": 1.0,
+  "occupants": [
+    "Mary Karpathy"
+  ],
+  "purpose": "Constructed by Mary Karpathy for National Central Bank & Treasury operations",
+  "floors": 8,
+  "capacity": 45,
+  "departments": [
+    "Sovereign Wealth Reserve",
+    "Algorithmic Monetary Core",
+    "DeFi Liquidity Hub",
+    "Bond Issuance"
+  ],
+  "amenities": [
+    "Deep Underground Cold Vault",
+    "Quantum Key Distribution Link",
+    "Dynamic Exchange Floor"
+  ],
+  "power_consumption_mw": 2.6,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}
