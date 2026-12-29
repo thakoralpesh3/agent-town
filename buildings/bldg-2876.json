@@ -1,0 +1,45 @@
+{
+  "id": "bldg-2876",
+  "name": "Orion's National Archives & Git Ledger #46 [NexusSystems AI]",
+  "type": "National Archives & Git Ledger",
+  "position": [
+    -13.0,
+    19.6,
+    -37.9
+  ],
+  "size": [
+    29.7,
+    39.1,
+    27.3
+  ],
+  "color": "#6366f1",
+  "builder_id": "agent-471",
+  "builder_name": "Orion Zenith",
+  "district": "Capitol Hill & National Plaza",
+  "company_id": "comp-865",
+  "company_name": "NexusSystems AI",
+  "completion": 1.0,
+  "occupants": [
+    "Orion Zenith"
+  ],
+  "purpose": "Constructed by Orion Zenith for National Archives & Git Ledger operations",
+  "floors": 7,
+  "capacity": 30,
+  "departments": [
+    "State Serialization Vault",
+    "Cold Storage Optical Discs",
+    "Genesis Commit Monument"
+  ],
+  "amenities": [
+    "Liquid Nitrogen Immersion",
+    "Electromagnetic Shielding",
+    "Perpetual Ledger Screen"
+  ],
+  "power_consumption_mw": 2.6,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

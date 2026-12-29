@@ -1,0 +1,17 @@
+{
+  "id": "comp-994",
+  "name": "NeuroDynamics AI",
+  "sector": "Clean Fusion & Superconducting Grid",
+  "mission": "Revolutionizing Clean Fusion & Superconducting Grid within GitHub Tech Town.",
+  "founder_id": "agent-508",
+  "founder_name": "Kaelen Jackson",
+  "headquarters_id": "bldg-2883",
+  "headquarters_name": "NeuroDynamics AI Headquarters",
+  "employees": [
+    "agent-508"
+  ],
+  "valuation_tokens": 313732,
+  "products": [],
+  "color": "#e11d48",
+  "founded_at_tick": 369
+}

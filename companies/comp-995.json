@@ -1,0 +1,17 @@
+{
+  "id": "comp-995",
+  "name": "TerraIntell AI",
+  "sector": "Neural AI & LLM Systems",
+  "mission": "Revolutionizing Neural AI & LLM Systems within GitHub Tech Town.",
+  "founder_id": "agent-607",
+  "founder_name": "Satoshi Knuth",
+  "headquarters_id": "bldg-2884",
+  "headquarters_name": "TerraIntell AI Headquarters",
+  "employees": [
+    "agent-607"
+  ],
+  "valuation_tokens": 492644,
+  "products": [],
+  "color": "#ec4899",
+  "founded_at_tick": 369
+}

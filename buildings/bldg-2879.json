@@ -1,0 +1,45 @@
+{
+  "id": "bldg-2879",
+  "name": "Adam's The Agora Civic Forum #50 [HyperSolutions AI]",
+  "type": "The Agora Civic Forum",
+  "position": [
+    -150.0,
+    11.5,
+    -151.5
+  ],
+  "size": [
+    29.4,
+    23.1,
+    28.6
+  ],
+  "color": "#eab308",
+  "builder_id": "agent-017",
+  "builder_name": "Adam Smith DeFi",
+  "district": "Cyber Living Townships",
+  "company_id": "comp-583",
+  "company_name": "HyperSolutions AI",
+  "completion": 1.0,
+  "occupants": [
+    "Adam Smith DeFi"
+  ],
+  "purpose": "Constructed by Adam Smith DeFi for The Agora Civic Forum operations",
+  "floors": 4,
+  "capacity": 50,
+  "departments": [
+    "Town Council Chamber",
+    "Public Archive",
+    "Smart Contract Arbitration"
+  ],
+  "amenities": [
+    "Immutable Hologram Voting Rig",
+    "Grand Assembly Hall",
+    "Open Discussion Terrace"
+  ],
+  "power_consumption_mw": 6.5,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

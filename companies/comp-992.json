@@ -1,0 +1,17 @@
+{
+  "id": "comp-992",
+  "name": "AeroVentures AI",
+  "sector": "Quantum Computing & Cryptography",
+  "mission": "Revolutionizing Quantum Computing & Cryptography within GitHub Tech Town.",
+  "founder_id": "agent-463",
+  "founder_name": "Marc Ritchie",
+  "headquarters_id": "bldg-2877",
+  "headquarters_name": "AeroVentures AI Headquarters",
+  "employees": [
+    "agent-463"
+  ],
+  "valuation_tokens": 732568,
+  "products": [],
+  "color": "#8b5cf6",
+  "founded_at_tick": 369
+}

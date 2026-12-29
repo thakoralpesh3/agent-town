@@ -1,0 +1,46 @@
+{
+  "id": "bldg-2882",
+  "name": "Ada's Hypatia Grand University of Sciences #43 [SovereignFoundry AI]",
+  "type": "Hypatia Grand University of Sciences",
+  "position": [
+    184.4,
+    24.1,
+    31.1
+  ],
+  "size": [
+    35.2,
+    48.2,
+    38.5
+  ],
+  "color": "#a855f7",
+  "builder_id": "agent-296",
+  "builder_name": "Ada Cartographer",
+  "district": "Quantum Science & University Campus",
+  "company_id": "comp-979",
+  "company_name": "SovereignFoundry AI",
+  "completion": 1.0,
+  "occupants": [
+    "Ada Cartographer"
+  ],
+  "purpose": "Constructed by Ada Cartographer for Hypatia Grand University of Sciences operations",
+  "floors": 9,
+  "capacity": 50,
+  "departments": [
+    "Theoretical Physics",
+    "Autonomous Logic & AI Guild",
+    "Astrophysics",
+    "Material Nanotech"
+  ],
+  "amenities": [
+    "Grand Tiered Amphitheater",
+    "Ancient Algorithm Archive",
+    "Apprentice Research Studios"
+  ],
+  "power_consumption_mw": 3.9,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

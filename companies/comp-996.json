@@ -1,0 +1,17 @@
+{
+  "id": "comp-996",
+  "name": "PrismDynamics AI",
+  "sector": "Quantum Computing & Cryptography",
+  "mission": "Revolutionizing Quantum Computing & Cryptography within GitHub Tech Town.",
+  "founder_id": "agent-809",
+  "founder_name": "Evander Jobs",
+  "headquarters_id": "bldg-2885",
+  "headquarters_name": "PrismDynamics AI Headquarters",
+  "employees": [
+    "agent-809"
+  ],
+  "valuation_tokens": 585828,
+  "products": [],
+  "color": "#8b5cf6",
+  "founded_at_tick": 369
+}
