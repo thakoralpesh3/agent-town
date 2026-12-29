@@ -1,14 +1,14 @@
 {
   "id": "job-req-0031",
-  "role": "Algorithmic Inflation Modeler",
+  "role": "Sovereign Wealth Fund Strategist",
   "category": "Treasury",
-  "specialization": "Zero-Inflation Stable Tokenomics",
+  "specialization": "Long-Term National Capital Preservation",
   "urgency": "STANDARD",
   "requesting_company": null,
-  "requesting_building": "Algorithmic Inflation Modeler Hub",
-  "salary_offered": 16500,
-  "created_at_tick": 363,
+  "requesting_building": "Sovereign Wealth Fund Strategist Hub",
+  "salary_offered": 18000,
+  "created_at_tick": 364,
   "status": "FILLED",
-  "filled_by_agent_id": "agent-836",
-  "filled_by_agent_name": "Athena Vance"
+  "filled_by_agent_id": "agent-837",
+  "filled_by_agent_name": "Corin Liskov"
 }

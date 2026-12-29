@@ -1,0 +1,17 @@
+{
+  "id": "comp-981",
+  "name": "SynapseIntell AI",
+  "sector": "Synthetic Ecology & Holo Arts",
+  "mission": "Revolutionizing Synthetic Ecology & Holo Arts within GitHub Tech Town.",
+  "founder_id": "agent-493",
+  "founder_name": "Athena Lamport",
+  "headquarters_id": "bldg-2845",
+  "headquarters_name": "SynapseIntell AI Headquarters",
+  "employees": [
+    "agent-493"
+  ],
+  "valuation_tokens": 663700,
+  "products": [],
+  "color": "#10b981",
+  "founded_at_tick": 364
+}

@@ -1,0 +1,44 @@
+{
+  "id": "bldg-2857",
+  "name": "Guido's Shannon Information Spire #88 [HeliosTechnologies]",
+  "type": "Shannon Information Spire",
+  "position": [
+    -28.3,
+    31.5,
+    174.6
+  ],
+  "size": [
+    17.3,
+    63.0,
+    20.8
+  ],
+  "color": "#0284c7",
+  "builder_id": "agent-435",
+  "builder_name": "Guido Hickey",
+  "district": "Silicon Central Metropolis",
+  "company_id": "comp-111",
+  "company_name": "HeliosTechnologies",
+  "completion": 1.0,
+  "occupants": [
+    "Guido Hickey"
+  ],
+  "purpose": "Constructed by Guido Hickey for Shannon Information Spire operations",
+  "floors": 12,
+  "capacity": 35,
+  "departments": [
+    "Photonic Switching",
+    "Information Theory Wing",
+    "Network Topologies"
+  ],
+  "amenities": [
+    "Free-Space Optical Transceivers",
+    "Zero-Latency Buffer Pool"
+  ],
+  "power_consumption_mw": 4.1,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

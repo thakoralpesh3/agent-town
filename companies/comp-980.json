@@ -1,0 +1,18 @@
+{
+  "id": "comp-980",
+  "name": "AeroSystems AI",
+  "sector": "Clean Fusion & Superconducting Grid",
+  "mission": "Revolutionizing Clean Fusion & Superconducting Grid within GitHub Tech Town.",
+  "founder_id": "agent-596",
+  "founder_name": "Barbara Johnson",
+  "headquarters_id": "bldg-2843",
+  "headquarters_name": "AeroSystems AI Headquarters",
+  "employees": [
+    "agent-596",
+    "agent-836"
+  ],
+  "valuation_tokens": 524215,
+  "products": [],
+  "color": "#e11d48",
+  "founded_at_tick": 364
+}

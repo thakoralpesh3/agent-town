@@ -1,0 +1,44 @@
+{
+  "id": "bldg-2858",
+  "name": "Maeve's Biosphere Atmospheric Scrubber #44 [QuantumVentures AI]",
+  "type": "Biosphere Atmospheric Scrubber",
+  "position": [
+    8.6,
+    10.4,
+    -110.5
+  ],
+  "size": [
+    21.2,
+    20.8,
+    22.0
+  ],
+  "color": "#10b981",
+  "builder_id": "agent-439",
+  "builder_name": "Maeve Feynman",
+  "district": "Biosphere Reserve & Fusion Grid",
+  "company_id": "comp-915",
+  "company_name": "QuantumVentures AI",
+  "completion": 1.0,
+  "occupants": [
+    "Maeve Feynman"
+  ],
+  "purpose": "Constructed by Maeve Feynman for Biosphere Atmospheric Scrubber operations",
+  "floors": 5,
+  "capacity": 20,
+  "departments": [
+    "Direct Air Carbon Extraction",
+    "Electrostatic Particle Filtration",
+    "Ozone Layer Balancing"
+  ],
+  "amenities": [
+    "Solid Sorbent Absorption Towers",
+    "Clean Air Exhaust Jets"
+  ],
+  "power_consumption_mw": 2.9,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

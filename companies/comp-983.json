@@ -1,0 +1,18 @@
+{
+  "id": "comp-983",
+  "name": "ApexTechnologies AI",
+  "sector": "Nanomedicine & Longevity Biotech",
+  "mission": "Revolutionizing Nanomedicine & Longevity Biotech within GitHub Tech Town.",
+  "founder_id": "agent-792",
+  "founder_name": "Mira Hinton",
+  "headquarters_id": "bldg-2853",
+  "headquarters_name": "ApexTechnologies AI Headquarters",
+  "employees": [
+    "agent-792",
+    "agent-837"
+  ],
+  "valuation_tokens": 168932,
+  "products": [],
+  "color": "#ef4444",
+  "founded_at_tick": 365
+}

@@ -1,0 +1,44 @@
+{
+  "id": "bldg-2844",
+  "name": "Fei-Fei's Drone Logistics Freight Port #52 [HyperNetworks AI]",
+  "type": "Drone Logistics Freight Port",
+  "position": [
+    177.1,
+    15.3,
+    -96.9
+  ],
+  "size": [
+    26.1,
+    30.7,
+    27.7
+  ],
+  "color": "#ea580c",
+  "builder_id": "agent-772",
+  "builder_name": "Fei-Fei Kowalski",
+  "district": "Industrial Harbor & Transit Hub",
+  "company_id": "comp-408",
+  "company_name": "HyperNetworks AI",
+  "completion": 1.0,
+  "occupants": [
+    "Fei-Fei Kowalski"
+  ],
+  "purpose": "Constructed by Fei-Fei Kowalski for Drone Logistics Freight Port operations",
+  "floors": 6,
+  "capacity": 30,
+  "departments": [
+    "High-Bay Parcel Storage",
+    "VTOL Drone Launchpads",
+    "Airspace Radar Control"
+  ],
+  "amenities": [
+    "Multi-Tier Rooftop Launch Grids",
+    "Inductive Rapid Charging Docks"
+  ],
+  "power_consumption_mw": 4.4,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

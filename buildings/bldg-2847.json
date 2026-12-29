@@ -1,0 +1,44 @@
+{
+  "id": "bldg-2847",
+  "name": "Nexus's Drone Logistics Freight Port #94 [HyperSynthetics AI]",
+  "type": "Drone Logistics Freight Port",
+  "position": [
+    163.5,
+    15.8,
+    -159.4
+  ],
+  "size": [
+    30.8,
+    31.5,
+    25.7
+  ],
+  "color": "#ea580c",
+  "builder_id": "agent-161",
+  "builder_name": "Nexus Lovelace",
+  "district": "Industrial Harbor & Transit Hub",
+  "company_id": "comp-219",
+  "company_name": "HyperSynthetics AI",
+  "completion": 1.0,
+  "occupants": [
+    "Nexus Lovelace"
+  ],
+  "purpose": "Constructed by Nexus Lovelace for Drone Logistics Freight Port operations",
+  "floors": 6,
+  "capacity": 30,
+  "departments": [
+    "High-Bay Parcel Storage",
+    "VTOL Drone Launchpads",
+    "Airspace Radar Control"
+  ],
+  "amenities": [
+    "Multi-Tier Rooftop Launch Grids",
+    "Inductive Rapid Charging Docks"
+  ],
+  "power_consumption_mw": 4.8,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

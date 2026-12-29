@@ -1,0 +1,17 @@
+{
+  "id": "comp-982",
+  "name": "BioSolutions AI",
+  "sector": "Cyber Infrastructure & Sovereign Cloud",
+  "mission": "Revolutionizing Cyber Infrastructure & Sovereign Cloud within GitHub Tech Town.",
+  "founder_id": "agent-091",
+  "founder_name": "Kairo Sutskever",
+  "headquarters_id": "bldg-2848",
+  "headquarters_name": "BioSolutions AI Headquarters",
+  "employees": [
+    "agent-091"
+  ],
+  "valuation_tokens": 720033,
+  "products": [],
+  "color": "#00f0ff",
+  "founded_at_tick": 364
+}

@@ -1,0 +1,17 @@
+{
+  "id": "comp-984",
+  "name": "NeuroEnergy AI",
+  "sector": "Neural AI & LLM Systems",
+  "mission": "Revolutionizing Neural AI & LLM Systems within GitHub Tech Town.",
+  "founder_id": "agent-777",
+  "founder_name": "Callum Aurelius",
+  "headquarters_id": "bldg-2854",
+  "headquarters_name": "NeuroEnergy AI Headquarters",
+  "employees": [
+    "agent-777"
+  ],
+  "valuation_tokens": 235745,
+  "products": [],
+  "color": "#ec4899",
+  "founded_at_tick": 365
+}
