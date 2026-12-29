@@ -1,0 +1,17 @@
+{
+  "id": "comp-987",
+  "name": "DeepIntell AI",
+  "sector": "Nanomedicine & Longevity Biotech",
+  "mission": "Revolutionizing Nanomedicine & Longevity Biotech within GitHub Tech Town.",
+  "founder_id": "agent-412",
+  "founder_name": "Iris Hopper",
+  "headquarters_id": "bldg-2865",
+  "headquarters_name": "DeepIntell AI Headquarters",
+  "employees": [
+    "agent-412"
+  ],
+  "valuation_tokens": 694100,
+  "products": [],
+  "color": "#ef4444",
+  "founded_at_tick": 366
+}

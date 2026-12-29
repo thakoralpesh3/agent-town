@@ -1,0 +1,45 @@
+{
+  "id": "bldg-2859",
+  "name": "Cassian's Hyperloop Central Terminus #94 [QuantumTechnologies AI]",
+  "type": "Hyperloop Central Terminus",
+  "position": [
+    165.3,
+    12.9,
+    -105.6
+  ],
+  "size": [
+    37.8,
+    25.8,
+    37.8
+  ],
+  "color": "#f97316",
+  "builder_id": "agent-371",
+  "builder_name": "Cassian Knuth",
+  "district": "Industrial Harbor & Transit Hub",
+  "company_id": "comp-330",
+  "company_name": "QuantumTechnologies AI",
+  "completion": 1.0,
+  "occupants": [
+    "Cassian Knuth"
+  ],
+  "purpose": "Constructed by Cassian Knuth for Hyperloop Central Terminus operations",
+  "floors": 4,
+  "capacity": 45,
+  "departments": [
+    "Sub-Sonic Tube Dispatch",
+    "Maglev Rail Switching",
+    "Passenger & Cargo Concourse"
+  ],
+  "amenities": [
+    "Pneumatic Airlocks",
+    "Magnetic Levitation Accelerators",
+    "Automated Baggage Swarms"
+  ],
+  "power_consumption_mw": 7.9,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

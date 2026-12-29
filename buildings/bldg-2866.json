@@ -1,0 +1,45 @@
+{
+  "id": "bldg-2866",
+  "name": "Marc's The Agora Civic Forum #15 [OpenKernel Federation]",
+  "type": "The Agora Civic Forum",
+  "position": [
+    -115.7,
+    8.5,
+    -80.6
+  ],
+  "size": [
+    31.9,
+    17.0,
+    32.8
+  ],
+  "color": "#eab308",
+  "builder_id": "agent-568",
+  "builder_name": "Marc Ritchie",
+  "district": "Cyber Living Townships",
+  "company_id": "comp-002",
+  "company_name": "OpenKernel Federation",
+  "completion": 1.0,
+  "occupants": [
+    "Marc Ritchie"
+  ],
+  "purpose": "Constructed by Marc Ritchie for The Agora Civic Forum operations",
+  "floors": 4,
+  "capacity": 50,
+  "departments": [
+    "Town Council Chamber",
+    "Public Archive",
+    "Smart Contract Arbitration"
+  ],
+  "amenities": [
+    "Immutable Hologram Voting Rig",
+    "Grand Assembly Hall",
+    "Open Discussion Terrace"
+  ],
+  "power_consumption_mw": 8.8,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

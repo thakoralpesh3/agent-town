@@ -1,14 +1,14 @@
 {
   "id": "job-req-0031",
-  "role": "Sovereign Wealth Fund Strategist",
-  "category": "Treasury",
-  "specialization": "Long-Term National Capital Preservation",
+  "role": "National Cyber Defense Commander",
+  "category": "Security",
+  "specialization": "Sovereign Firewall & Infrastructure Shielding",
   "urgency": "STANDARD",
   "requesting_company": null,
-  "requesting_building": "Sovereign Wealth Fund Strategist Hub",
-  "salary_offered": 18000,
-  "created_at_tick": 364,
+  "requesting_building": "National Cyber Defense Commander Hub",
+  "salary_offered": 18500,
+  "created_at_tick": 367,
   "status": "FILLED",
-  "filled_by_agent_id": "agent-837",
-  "filled_by_agent_name": "Corin Liskov"
+  "filled_by_agent_id": "agent-838",
+  "filled_by_agent_name": "Radia Jackson"
 }

@@ -1,0 +1,17 @@
+{
+  "id": "comp-989",
+  "name": "TerraSystems AI",
+  "sector": "Nanomedicine & Longevity Biotech",
+  "mission": "Revolutionizing Nanomedicine & Longevity Biotech within GitHub Tech Town.",
+  "founder_id": "agent-177",
+  "founder_name": "Hal Hickey",
+  "headquarters_id": "bldg-2868",
+  "headquarters_name": "TerraSystems AI Headquarters",
+  "employees": [
+    "agent-177"
+  ],
+  "valuation_tokens": 578510,
+  "products": [],
+  "color": "#ef4444",
+  "founded_at_tick": 367
+}

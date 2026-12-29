@@ -1,0 +1,17 @@
+{
+  "id": "comp-985",
+  "name": "AeroLogistics AI",
+  "sector": "Synthetic Ecology & Holo Arts",
+  "mission": "Revolutionizing Synthetic Ecology & Holo Arts within GitHub Tech Town.",
+  "founder_id": "agent-586",
+  "founder_name": "Valen Flux",
+  "headquarters_id": "bldg-2862",
+  "headquarters_name": "AeroLogistics AI Headquarters",
+  "employees": [
+    "agent-586"
+  ],
+  "valuation_tokens": 258907,
+  "products": [],
+  "color": "#10b981",
+  "founded_at_tick": 366
+}

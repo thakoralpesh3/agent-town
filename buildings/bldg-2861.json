@@ -1,0 +1,45 @@
+{
+  "id": "bldg-2861",
+  "name": "Rich's Grand Astronomical Observatory #15 [SynapseGenetics AI]",
+  "type": "Grand Astronomical Observatory",
+  "position": [
+    150.9,
+    17.0,
+    -10.0
+  ],
+  "size": [
+    26.3,
+    34.0,
+    27.7
+  ],
+  "color": "#c084fc",
+  "builder_id": "agent-420",
+  "builder_name": "Rich Brockman",
+  "district": "Quantum Science & University Campus",
+  "company_id": "comp-692",
+  "company_name": "SynapseGenetics AI",
+  "completion": 1.0,
+  "occupants": [
+    "Rich Brockman"
+  ],
+  "purpose": "Constructed by Rich Brockman for Grand Astronomical Observatory operations",
+  "floors": 6,
+  "capacity": 25,
+  "departments": [
+    "Deep Space Spectroscopy",
+    "Gravitational Wave Monitoring",
+    "Exoplanet Atmosphere Lab"
+  ],
+  "amenities": [
+    "Rotating Dome Cupola",
+    "Cryo-Cooled Optical Telescope",
+    "Direct Spaceport Link"
+  ],
+  "power_consumption_mw": 6.7,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

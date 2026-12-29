@@ -1,0 +1,44 @@
+{
+  "id": "bldg-2864",
+  "name": "Cassian's Cloud Matrix Exchange #87 [CyberTechnologies AI]",
+  "type": "Cloud Matrix Exchange",
+  "position": [
+    -37.7,
+    34.5,
+    53.7
+  ],
+  "size": [
+    23.5,
+    69.1,
+    24.8
+  ],
+  "color": "#38bdf8",
+  "builder_id": "agent-570",
+  "builder_name": "Cassian Prism",
+  "district": "Silicon Central Metropolis",
+  "company_id": "comp-774",
+  "company_name": "CyberTechnologies AI",
+  "completion": 1.0,
+  "occupants": [
+    "Cassian Prism"
+  ],
+  "purpose": "Constructed by Cassian Prism for Cloud Matrix Exchange operations",
+  "floors": 14,
+  "capacity": 40,
+  "departments": [
+    "Multi-Cluster GitOps",
+    "Distributed DHT Storage",
+    "High-Throughput APIs"
+  ],
+  "amenities": [
+    "Direct Fiber Backbone",
+    "Liquid Immersion Server Racks"
+  ],
+  "power_consumption_mw": 7.3,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}
