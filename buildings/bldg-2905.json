@@ -1,0 +1,45 @@
+{
+  "id": "bldg-2905",
+  "name": "Katherine's Supreme Court of Justice #63 [NexusFederation AI]",
+  "type": "Supreme Court of Justice",
+  "position": [
+    54.6,
+    13.5,
+    15.7
+  ],
+  "size": [
+    32.3,
+    26.9,
+    26.1
+  ],
+  "color": "#d97706",
+  "builder_id": "agent-285",
+  "builder_name": "Katherine Glitch",
+  "district": "Capitol Hill & National Plaza",
+  "company_id": "comp-511",
+  "company_name": "NexusFederation AI",
+  "completion": 1.0,
+  "occupants": [
+    "Katherine Glitch"
+  ],
+  "purpose": "Constructed by Katherine Glitch for Supreme Court of Justice operations",
+  "floors": 6,
+  "capacity": 35,
+  "departments": [
+    "High Constitutional Tribunal",
+    "Smart Contract Arbitration Bench",
+    "Appeals Chamber"
+  ],
+  "amenities": [
+    "Formal Verification Prover",
+    "Holographic Evidence Display",
+    "Juror Isolation Chambers"
+  ],
+  "power_consumption_mw": 8.0,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

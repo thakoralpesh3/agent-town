@@ -1,0 +1,45 @@
+{
+  "id": "bldg-2903",
+  "name": "Lyra's The Agora Civic Forum #68 [CyberMatrix AI]",
+  "type": "The Agora Civic Forum",
+  "position": [
+    -89.1,
+    13.2,
+    -49.9
+  ],
+  "size": [
+    30.9,
+    26.4,
+    26.5
+  ],
+  "color": "#eab308",
+  "builder_id": "agent-442",
+  "builder_name": "Lyra Rayne",
+  "district": "Cyber Living Townships",
+  "company_id": "comp-976",
+  "company_name": "CyberMatrix AI",
+  "completion": 1.0,
+  "occupants": [
+    "Lyra Rayne"
+  ],
+  "purpose": "Constructed by Lyra Rayne for The Agora Civic Forum operations",
+  "floors": 4,
+  "capacity": 50,
+  "departments": [
+    "Town Council Chamber",
+    "Public Archive",
+    "Smart Contract Arbitration"
+  ],
+  "amenities": [
+    "Immutable Hologram Voting Rig",
+    "Grand Assembly Hall",
+    "Open Discussion Terrace"
+  ],
+  "power_consumption_mw": 7.6,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

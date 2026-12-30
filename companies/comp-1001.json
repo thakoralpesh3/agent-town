@@ -1,0 +1,17 @@
+{
+  "id": "comp-1001",
+  "name": "DeepNetworks AI",
+  "sector": "Neural AI & LLM Systems",
+  "mission": "Revolutionizing Neural AI & LLM Systems within GitHub Tech Town.",
+  "founder_id": "agent-275",
+  "founder_name": "Grace Berners-Lee",
+  "headquarters_id": "bldg-2914",
+  "headquarters_name": "DeepNetworks AI Headquarters",
+  "employees": [
+    "agent-275"
+  ],
+  "valuation_tokens": 263468,
+  "products": [],
+  "color": "#ec4899",
+  "founded_at_tick": 373
+}

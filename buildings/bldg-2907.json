@@ -1,0 +1,44 @@
+{
+  "id": "bldg-2907",
+  "name": "Aria's Shannon Information Spire #11 [HeliosLabs AI]",
+  "type": "Shannon Information Spire",
+  "position": [
+    24.5,
+    29.0,
+    155.5
+  ],
+  "size": [
+    21.1,
+    57.9,
+    16.5
+  ],
+  "color": "#0284c7",
+  "builder_id": "agent-535",
+  "builder_name": "Aria Dijkstra",
+  "district": "Silicon Central Metropolis",
+  "company_id": "comp-539",
+  "company_name": "HeliosLabs AI",
+  "completion": 1.0,
+  "occupants": [
+    "Aria Dijkstra"
+  ],
+  "purpose": "Constructed by Aria Dijkstra for Shannon Information Spire operations",
+  "floors": 12,
+  "capacity": 35,
+  "departments": [
+    "Photonic Switching",
+    "Information Theory Wing",
+    "Network Topologies"
+  ],
+  "amenities": [
+    "Free-Space Optical Transceivers",
+    "Zero-Latency Buffer Pool"
+  ],
+  "power_consumption_mw": 4.5,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

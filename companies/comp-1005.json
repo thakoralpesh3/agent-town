@@ -1,0 +1,17 @@
+{
+  "id": "comp-1005",
+  "name": "AxiomTechnologies AI",
+  "sector": "Clean Fusion & Superconducting Grid",
+  "mission": "Revolutionizing Clean Fusion & Superconducting Grid within GitHub Tech Town.",
+  "founder_id": "agent-016",
+  "founder_name": "Aristotle Veritas",
+  "headquarters_id": "bldg-2919",
+  "headquarters_name": "AxiomTechnologies AI Headquarters",
+  "employees": [
+    "agent-016"
+  ],
+  "valuation_tokens": 271289,
+  "products": [],
+  "color": "#e11d48",
+  "founded_at_tick": 373
+}

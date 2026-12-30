@@ -1,0 +1,17 @@
+{
+  "id": "comp-1002",
+  "name": "AeroSynthetics AI",
+  "sector": "Autonomous Mobility & Aerospace",
+  "mission": "Revolutionizing Autonomous Mobility & Aerospace within GitHub Tech Town.",
+  "founder_id": "agent-285",
+  "founder_name": "Katherine Glitch",
+  "headquarters_id": "bldg-2915",
+  "headquarters_name": "AeroSynthetics AI Headquarters",
+  "employees": [
+    "agent-285"
+  ],
+  "valuation_tokens": 445898,
+  "products": [],
+  "color": "#f59e0b",
+  "founded_at_tick": 373
+}

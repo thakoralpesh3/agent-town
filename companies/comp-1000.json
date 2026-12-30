@@ -1,0 +1,17 @@
+{
+  "id": "comp-1000",
+  "name": "StellarLabs AI",
+  "sector": "Synthetic Ecology & Holo Arts",
+  "mission": "Revolutionizing Synthetic Ecology & Holo Arts within GitHub Tech Town.",
+  "founder_id": "agent-561",
+  "founder_name": "Sora Synapse",
+  "headquarters_id": "bldg-2908",
+  "headquarters_name": "StellarLabs AI Headquarters",
+  "employees": [
+    "agent-561"
+  ],
+  "valuation_tokens": 626116,
+  "products": [],
+  "color": "#10b981",
+  "founded_at_tick": 373
+}

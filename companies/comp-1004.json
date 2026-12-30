@@ -1,0 +1,17 @@
+{
+  "id": "comp-1004",
+  "name": "AetherFoundry AI",
+  "sector": "Autonomous Mobility & Aerospace",
+  "mission": "Revolutionizing Autonomous Mobility & Aerospace within GitHub Tech Town.",
+  "founder_id": "agent-305",
+  "founder_name": "Felix Praetor",
+  "headquarters_id": "bldg-2917",
+  "headquarters_name": "AetherFoundry AI Headquarters",
+  "employees": [
+    "agent-305"
+  ],
+  "valuation_tokens": 602897,
+  "products": [],
+  "color": "#f59e0b",
+  "founded_at_tick": 373
+}

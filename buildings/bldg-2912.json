@@ -1,0 +1,45 @@
+{
+  "id": "bldg-2912",
+  "name": "Thorne's Supreme Court of Justice #16 [ChronoNetworks AI]",
+  "type": "Supreme Court of Justice",
+  "position": [
+    1.5,
+    17.2,
+    -19.4
+  ],
+  "size": [
+    30.0,
+    34.3,
+    28.1
+  ],
+  "color": "#d97706",
+  "builder_id": "agent-776",
+  "builder_name": "Thorne Zenith",
+  "district": "Capitol Hill & National Plaza",
+  "company_id": "comp-172",
+  "company_name": "ChronoNetworks AI",
+  "completion": 1.0,
+  "occupants": [
+    "Thorne Zenith"
+  ],
+  "purpose": "Constructed by Thorne Zenith for Supreme Court of Justice operations",
+  "floors": 6,
+  "capacity": 35,
+  "departments": [
+    "High Constitutional Tribunal",
+    "Smart Contract Arbitration Bench",
+    "Appeals Chamber"
+  ],
+  "amenities": [
+    "Formal Verification Prover",
+    "Holographic Evidence Display",
+    "Juror Isolation Chambers"
+  ],
+  "power_consumption_mw": 6.2,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}
