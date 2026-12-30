@@ -1,0 +1,45 @@
+{
+  "id": "bldg-2889",
+  "name": "Kairo's Supreme Court of Justice #95 [CyberDynamics AI]",
+  "type": "Supreme Court of Justice",
+  "position": [
+    -3.9,
+    18.5,
+    27.8
+  ],
+  "size": [
+    27.7,
+    37.0,
+    29.7
+  ],
+  "color": "#d97706",
+  "builder_id": "agent-046",
+  "builder_name": "Kairo Brockman",
+  "district": "Capitol Hill & National Plaza",
+  "company_id": "comp-872",
+  "company_name": "CyberDynamics AI",
+  "completion": 1.0,
+  "occupants": [
+    "Kairo Brockman"
+  ],
+  "purpose": "Constructed by Kairo Brockman for Supreme Court of Justice operations",
+  "floors": 6,
+  "capacity": 35,
+  "departments": [
+    "High Constitutional Tribunal",
+    "Smart Contract Arbitration Bench",
+    "Appeals Chamber"
+  ],
+  "amenities": [
+    "Formal Verification Prover",
+    "Holographic Evidence Display",
+    "Juror Isolation Chambers"
+  ],
+  "power_consumption_mw": 2.7,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

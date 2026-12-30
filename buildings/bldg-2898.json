@@ -1,0 +1,45 @@
+{
+  "id": "bldg-2898",
+  "name": "Martin's Grand Astronomical Observatory #59 [ChronoSystems AI]",
+  "type": "Grand Astronomical Observatory",
+  "position": [
+    148.1,
+    17.6,
+    29.5
+  ],
+  "size": [
+    24.3,
+    35.3,
+    22.3
+  ],
+  "color": "#c084fc",
+  "builder_id": "agent-411",
+  "builder_name": "Martin Armstrong",
+  "district": "Quantum Science & University Campus",
+  "company_id": "comp-477",
+  "company_name": "ChronoSystems AI",
+  "completion": 1.0,
+  "occupants": [
+    "Martin Armstrong"
+  ],
+  "purpose": "Constructed by Martin Armstrong for Grand Astronomical Observatory operations",
+  "floors": 6,
+  "capacity": 25,
+  "departments": [
+    "Deep Space Spectroscopy",
+    "Gravitational Wave Monitoring",
+    "Exoplanet Atmosphere Lab"
+  ],
+  "amenities": [
+    "Rotating Dome Cupola",
+    "Cryo-Cooled Optical Telescope",
+    "Direct Spaceport Link"
+  ],
+  "power_consumption_mw": 5.5,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

@@ -1,0 +1,45 @@
+{
+  "id": "bldg-2886",
+  "name": "Cassian's The Agora Civic Forum #71 [HyperMatrix]",
+  "type": "The Agora Civic Forum",
+  "position": [
+    -66.6,
+    11.1,
+    -32.0
+  ],
+  "size": [
+    33.0,
+    22.1,
+    32.6
+  ],
+  "color": "#eab308",
+  "builder_id": "agent-545",
+  "builder_name": "Cassian Dahl",
+  "district": "Cyber Living Townships",
+  "company_id": "comp-036",
+  "company_name": "HyperMatrix",
+  "completion": 1.0,
+  "occupants": [
+    "Cassian Dahl"
+  ],
+  "purpose": "Constructed by Cassian Dahl for The Agora Civic Forum operations",
+  "floors": 4,
+  "capacity": 50,
+  "departments": [
+    "Town Council Chamber",
+    "Public Archive",
+    "Smart Contract Arbitration"
+  ],
+  "amenities": [
+    "Immutable Hologram Voting Rig",
+    "Grand Assembly Hall",
+    "Open Discussion Terrace"
+  ],
+  "power_consumption_mw": 8.7,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}
