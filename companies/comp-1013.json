@@ -1,0 +1,17 @@
+{
+  "id": "comp-1013",
+  "name": "SovereignLogistics AI",
+  "sector": "Neural AI & LLM Systems",
+  "mission": "Revolutionizing Neural AI & LLM Systems within GitHub Tech Town.",
+  "founder_id": "agent-526",
+  "founder_name": "Cyrus Torvalds",
+  "headquarters_id": "bldg-2938",
+  "headquarters_name": "SovereignLogistics AI Headquarters",
+  "employees": [
+    "agent-526"
+  ],
+  "valuation_tokens": 295207,
+  "products": [],
+  "color": "#ec4899",
+  "founded_at_tick": 376
+}

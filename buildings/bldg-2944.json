@@ -1,0 +1,45 @@
+{
+  "id": "bldg-2944",
+  "name": "Rune's Supreme Court of Justice #98 [NeuroSynthetics]",
+  "type": "Supreme Court of Justice",
+  "position": [
+    -21.9,
+    17.0,
+    -34.2
+  ],
+  "size": [
+    28.6,
+    34.0,
+    29.2
+  ],
+  "color": "#d97706",
+  "builder_id": "agent-557",
+  "builder_name": "Rune Pichai",
+  "district": "Capitol Hill & National Plaza",
+  "company_id": "comp-099",
+  "company_name": "NeuroSynthetics",
+  "completion": 1.0,
+  "occupants": [
+    "Rune Pichai"
+  ],
+  "purpose": "Constructed by Rune Pichai for Supreme Court of Justice operations",
+  "floors": 6,
+  "capacity": 35,
+  "departments": [
+    "High Constitutional Tribunal",
+    "Smart Contract Arbitration Bench",
+    "Appeals Chamber"
+  ],
+  "amenities": [
+    "Formal Verification Prover",
+    "Holographic Evidence Display",
+    "Juror Isolation Chambers"
+  ],
+  "power_consumption_mw": 3.1,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

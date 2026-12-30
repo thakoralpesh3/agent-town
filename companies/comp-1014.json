@@ -1,0 +1,17 @@
+{
+  "id": "comp-1014",
+  "name": "DeepVentures AI",
+  "sector": "Quantum Computing & Cryptography",
+  "mission": "Revolutionizing Quantum Computing & Cryptography within GitHub Tech Town.",
+  "founder_id": "agent-004",
+  "founder_name": "Grace Hopper",
+  "headquarters_id": "bldg-2946",
+  "headquarters_name": "DeepVentures AI Headquarters",
+  "employees": [
+    "agent-004"
+  ],
+  "valuation_tokens": 364273,
+  "products": [],
+  "color": "#8b5cf6",
+  "founded_at_tick": 377
+}

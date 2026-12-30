@@ -1,0 +1,44 @@
+{
+  "id": "bldg-2936",
+  "name": "Ada's Quantum Logic Foundry #59 [PrismNetworks]",
+  "type": "Quantum Logic Foundry",
+  "position": [
+    161.7,
+    15.4,
+    99.7
+  ],
+  "size": [
+    30.9,
+    30.9,
+    28.8
+  ],
+  "color": "#8b5cf6",
+  "builder_id": "agent-145",
+  "builder_name": "Ada Sutskever",
+  "district": "Quantum Science & University Campus",
+  "company_id": "comp-035",
+  "company_name": "PrismNetworks",
+  "completion": 1.0,
+  "occupants": [
+    "Ada Sutskever"
+  ],
+  "purpose": "Constructed by Ada Sutskever for Quantum Logic Foundry operations",
+  "floors": 6,
+  "capacity": 30,
+  "departments": [
+    "Topological Qubit Design",
+    "Lattice Cryptography",
+    "Quantum Error Correction"
+  ],
+  "amenities": [
+    "Milli-Kelvin Dilution Refrigerators",
+    "Superconducting Shielded Vault"
+  ],
+  "power_consumption_mw": 4.7,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

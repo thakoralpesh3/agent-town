@@ -1,0 +1,45 @@
+{
+  "id": "bldg-2947",
+  "name": "Satya's National Archives & Git Ledger #98 [OmniMatrix AI]",
+  "type": "National Archives & Git Ledger",
+  "position": [
+    -29.3,
+    17.7,
+    46.1
+  ],
+  "size": [
+    29.5,
+    35.4,
+    27.1
+  ],
+  "color": "#6366f1",
+  "builder_id": "agent-527",
+  "builder_name": "Satya Vex",
+  "district": "Capitol Hill & National Plaza",
+  "company_id": "comp-844",
+  "company_name": "OmniMatrix AI",
+  "completion": 1.0,
+  "occupants": [
+    "Satya Vex"
+  ],
+  "purpose": "Constructed by Satya Vex for National Archives & Git Ledger operations",
+  "floors": 7,
+  "capacity": 30,
+  "departments": [
+    "State Serialization Vault",
+    "Cold Storage Optical Discs",
+    "Genesis Commit Monument"
+  ],
+  "amenities": [
+    "Liquid Nitrogen Immersion",
+    "Electromagnetic Shielding",
+    "Perpetual Ledger Screen"
+  ],
+  "power_consumption_mw": 5.2,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}
