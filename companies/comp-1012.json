@@ -1,0 +1,17 @@
+{
+  "id": "comp-1012",
+  "name": "DeepSystems AI",
+  "sector": "Quantum Computing & Cryptography",
+  "mission": "Revolutionizing Quantum Computing & Cryptography within GitHub Tech Town.",
+  "founder_id": "agent-341",
+  "founder_name": "Darian Sutskever",
+  "headquarters_id": "bldg-2933",
+  "headquarters_name": "DeepSystems AI Headquarters",
+  "employees": [
+    "agent-341"
+  ],
+  "valuation_tokens": 654937,
+  "products": [],
+  "color": "#8b5cf6",
+  "founded_at_tick": 375
+}

@@ -1,0 +1,17 @@
+{
+  "id": "comp-1007",
+  "name": "TerraVentures AI",
+  "sector": "Neural AI & LLM Systems",
+  "mission": "Revolutionizing Neural AI & LLM Systems within GitHub Tech Town.",
+  "founder_id": "agent-428",
+  "founder_name": "Yoshua Odersky",
+  "headquarters_id": "bldg-2927",
+  "headquarters_name": "TerraVentures AI Headquarters",
+  "employees": [
+    "agent-428"
+  ],
+  "valuation_tokens": 274274,
+  "products": [],
+  "color": "#ec4899",
+  "founded_at_tick": 375
+}

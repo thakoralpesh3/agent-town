@@ -1,0 +1,46 @@
+{
+  "id": "bldg-2923",
+  "name": "Edsger's National Hospital & Nanomedical Citadel #86 [AetherMatrix AI]",
+  "type": "National Hospital & Nanomedical Citadel",
+  "position": [
+    -78.2,
+    24.6,
+    -18.1
+  ],
+  "size": [
+    30.0,
+    49.3,
+    34.0
+  ],
+  "color": "#ef4444",
+  "builder_id": "agent-611",
+  "builder_name": "Edsger Thorne",
+  "district": "Health Citadel & Medical Complex",
+  "company_id": "comp-742",
+  "company_name": "AetherMatrix AI",
+  "completion": 1.0,
+  "occupants": [
+    "Edsger Thorne"
+  ],
+  "purpose": "Constructed by Edsger Thorne for National Hospital & Nanomedical Citadel operations",
+  "floors": 10,
+  "capacity": 55,
+  "departments": [
+    "Emergency Trauma & Triage",
+    "Nanotech Robotic Surgery",
+    "Cellular Regeneration",
+    "Epidemic Control"
+  ],
+  "amenities": [
+    "Rooftop VTOL Helipads",
+    "Cryogenic Stasis Chambers",
+    "Sterile Nanotech Cleanrooms"
+  ],
+  "power_consumption_mw": 7.6,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

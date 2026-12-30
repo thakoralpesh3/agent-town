@@ -1,0 +1,17 @@
+{
+  "id": "comp-1011",
+  "name": "ApexVentures AI",
+  "sector": "Nanomedicine & Longevity Biotech",
+  "mission": "Revolutionizing Nanomedicine & Longevity Biotech within GitHub Tech Town.",
+  "founder_id": "agent-823",
+  "founder_name": "Liora Blaze",
+  "headquarters_id": "bldg-2932",
+  "headquarters_name": "ApexVentures AI Headquarters",
+  "employees": [
+    "agent-823"
+  ],
+  "valuation_tokens": 391089,
+  "products": [],
+  "color": "#ef4444",
+  "founded_at_tick": 375
+}

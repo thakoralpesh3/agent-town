@@ -1,0 +1,17 @@
+{
+  "id": "comp-1006",
+  "name": "HyperNetworks AI",
+  "sector": "Synthetic Ecology & Holo Arts",
+  "mission": "Revolutionizing Synthetic Ecology & Holo Arts within GitHub Tech Town.",
+  "founder_id": "agent-310",
+  "founder_name": "Nova Chomsky",
+  "headquarters_id": "bldg-2920",
+  "headquarters_name": "HyperNetworks AI Headquarters",
+  "employees": [
+    "agent-310"
+  ],
+  "valuation_tokens": 591570,
+  "products": [],
+  "color": "#10b981",
+  "founded_at_tick": 374
+}

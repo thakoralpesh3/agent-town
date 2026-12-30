@@ -1,0 +1,45 @@
+{
+  "id": "bldg-2924",
+  "name": "Rob's Grand Astronomical Observatory #76 [HyperVentures AI]",
+  "type": "Grand Astronomical Observatory",
+  "position": [
+    98.0,
+    18.2,
+    40.3
+  ],
+  "size": [
+    27.7,
+    36.5,
+    26.2
+  ],
+  "color": "#c084fc",
+  "builder_id": "agent-199",
+  "builder_name": "Rob Buterin",
+  "district": "Quantum Science & University Campus",
+  "company_id": "comp-509",
+  "company_name": "HyperVentures AI",
+  "completion": 1.0,
+  "occupants": [
+    "Rob Buterin"
+  ],
+  "purpose": "Constructed by Rob Buterin for Grand Astronomical Observatory operations",
+  "floors": 6,
+  "capacity": 25,
+  "departments": [
+    "Deep Space Spectroscopy",
+    "Gravitational Wave Monitoring",
+    "Exoplanet Atmosphere Lab"
+  ],
+  "amenities": [
+    "Rotating Dome Cupola",
+    "Cryo-Cooled Optical Telescope",
+    "Direct Spaceport Link"
+  ],
+  "power_consumption_mw": 5.7,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}
