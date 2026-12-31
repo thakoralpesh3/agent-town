@@ -1,0 +1,17 @@
+{
+  "id": "comp-1033",
+  "name": "AxiomTechnologies AI",
+  "sector": "Autonomous Mobility & Aerospace",
+  "mission": "Revolutionizing Autonomous Mobility & Aerospace within GitHub Tech Town.",
+  "founder_id": "agent-727",
+  "founder_name": "Leander Hopper",
+  "headquarters_id": "bldg-3002",
+  "headquarters_name": "AxiomTechnologies AI Headquarters",
+  "employees": [
+    "agent-727"
+  ],
+  "valuation_tokens": 430755,
+  "products": [],
+  "color": "#f59e0b",
+  "founded_at_tick": 384
+}

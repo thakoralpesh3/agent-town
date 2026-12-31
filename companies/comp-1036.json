@@ -1,0 +1,17 @@
+{
+  "id": "comp-1036",
+  "name": "DeepSynthetics AI",
+  "sector": "Synthetic Ecology & Holo Arts",
+  "mission": "Revolutionizing Synthetic Ecology & Holo Arts within GitHub Tech Town.",
+  "founder_id": "agent-331",
+  "founder_name": "Greg Knuth",
+  "headquarters_id": "bldg-3010",
+  "headquarters_name": "DeepSynthetics AI Headquarters",
+  "employees": [
+    "agent-331"
+  ],
+  "valuation_tokens": 284711,
+  "products": [],
+  "color": "#10b981",
+  "founded_at_tick": 385
+}

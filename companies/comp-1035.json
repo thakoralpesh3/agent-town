@@ -1,0 +1,17 @@
+{
+  "id": "comp-1035",
+  "name": "AxiomLogistics AI",
+  "sector": "Clean Fusion & Superconducting Grid",
+  "mission": "Revolutionizing Clean Fusion & Superconducting Grid within GitHub Tech Town.",
+  "founder_id": "agent-290",
+  "founder_name": "Noam Core",
+  "headquarters_id": "bldg-3006",
+  "headquarters_name": "AxiomLogistics AI Headquarters",
+  "employees": [
+    "agent-290"
+  ],
+  "valuation_tokens": 249021,
+  "products": [],
+  "color": "#e11d48",
+  "founded_at_tick": 385
+}

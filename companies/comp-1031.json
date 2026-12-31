@@ -1,0 +1,18 @@
+{
+  "id": "comp-1031",
+  "name": "NexusFederation AI",
+  "sector": "Clean Fusion & Superconducting Grid",
+  "mission": "Revolutionizing Clean Fusion & Superconducting Grid within GitHub Tech Town.",
+  "founder_id": "agent-632",
+  "founder_name": "Mary Stroustrup",
+  "headquarters_id": "bldg-3000",
+  "headquarters_name": "NexusFederation AI Headquarters",
+  "employees": [
+    "agent-632",
+    "agent-839"
+  ],
+  "valuation_tokens": 225487,
+  "products": [],
+  "color": "#e11d48",
+  "founded_at_tick": 384
+}

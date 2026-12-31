@@ -1,0 +1,17 @@
+{
+  "id": "comp-1034",
+  "name": "NeuroLogistics AI",
+  "sector": "Clean Fusion & Superconducting Grid",
+  "mission": "Revolutionizing Clean Fusion & Superconducting Grid within GitHub Tech Town.",
+  "founder_id": "agent-372",
+  "founder_name": "Donald Sovereign",
+  "headquarters_id": "bldg-3004",
+  "headquarters_name": "NeuroLogistics AI Headquarters",
+  "employees": [
+    "agent-372"
+  ],
+  "valuation_tokens": 660127,
+  "products": [],
+  "color": "#e11d48",
+  "founded_at_tick": 384
+}
