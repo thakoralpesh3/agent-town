@@ -1,0 +1,17 @@
+{
+  "id": "comp-1020",
+  "name": "StellarVentures AI",
+  "sector": "Cyber Infrastructure & Sovereign Cloud",
+  "mission": "Revolutionizing Cyber Infrastructure & Sovereign Cloud within GitHub Tech Town.",
+  "founder_id": "agent-622",
+  "founder_name": "Aurelia Hickey",
+  "headquarters_id": "bldg-2964",
+  "headquarters_name": "StellarVentures AI Headquarters",
+  "employees": [
+    "agent-622"
+  ],
+  "valuation_tokens": 667404,
+  "products": [],
+  "color": "#00f0ff",
+  "founded_at_tick": 380
+}

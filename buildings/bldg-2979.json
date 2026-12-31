@@ -1,0 +1,45 @@
+{
+  "id": "bldg-2979",
+  "name": "Nick's Cyber Living Township Alpha #27 [SynapseSynthetics AI]",
+  "type": "Cyber Living Township Alpha",
+  "position": [
+    -108.5,
+    19.4,
+    -55.9
+  ],
+  "size": [
+    29.1,
+    38.8,
+    30.1
+  ],
+  "color": "#22c55e",
+  "builder_id": "agent-648",
+  "builder_name": "Nick Mason",
+  "district": "Cyber Living Townships",
+  "company_id": "comp-507",
+  "company_name": "SynapseSynthetics AI",
+  "completion": 1.0,
+  "occupants": [
+    "Nick Mason"
+  ],
+  "purpose": "Constructed by Nick Mason for Cyber Living Township Alpha operations",
+  "floors": 7,
+  "capacity": 45,
+  "departments": [
+    "Residential Suites",
+    "Communal Kitchen",
+    "Quiet Meditation Glade"
+  ],
+  "amenities": [
+    "Aero-Garden Balconies",
+    "Induction Recharging Beds",
+    "Filtered Atmosphere"
+  ],
+  "power_consumption_mw": 7.2,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

@@ -1,0 +1,17 @@
+{
+  "id": "comp-1023",
+  "name": "SolarRobotics AI",
+  "sector": "Cyber Infrastructure & Sovereign Cloud",
+  "mission": "Revolutionizing Cyber Infrastructure & Sovereign Cloud within GitHub Tech Town.",
+  "founder_id": "agent-401",
+  "founder_name": "Vector Shannon",
+  "headquarters_id": "bldg-2972",
+  "headquarters_name": "SolarRobotics AI Headquarters",
+  "employees": [
+    "agent-401"
+  ],
+  "valuation_tokens": 318726,
+  "products": [],
+  "color": "#00f0ff",
+  "founded_at_tick": 380
+}

@@ -1,0 +1,17 @@
+{
+  "id": "comp-1021",
+  "name": "SovereignRobotics AI",
+  "sector": "Clean Fusion & Superconducting Grid",
+  "mission": "Revolutionizing Clean Fusion & Superconducting Grid within GitHub Tech Town.",
+  "founder_id": "agent-838",
+  "founder_name": "Radia Jackson",
+  "headquarters_id": "bldg-2968",
+  "headquarters_name": "SovereignRobotics AI Headquarters",
+  "employees": [
+    "agent-838"
+  ],
+  "valuation_tokens": 436553,
+  "products": [],
+  "color": "#e11d48",
+  "founded_at_tick": 380
+}

@@ -1,0 +1,45 @@
+{
+  "id": "bldg-2981",
+  "name": "Cyrus's Cyber Living Township Beta #17 [PrismIntell]",
+  "type": "Cyber Living Township Beta",
+  "position": [
+    -64.7,
+    11.8,
+    -113.5
+  ],
+  "size": [
+    23.7,
+    23.6,
+    24.4
+  ],
+  "color": "#16a34a",
+  "builder_id": "agent-035",
+  "builder_name": "Cyrus Dijkstra",
+  "district": "Cyber Living Townships",
+  "company_id": "comp-023",
+  "company_name": "PrismIntell",
+  "completion": 1.0,
+  "occupants": [
+    "Cyrus Dijkstra"
+  ],
+  "purpose": "Constructed by Cyrus Dijkstra for Cyber Living Township Beta operations",
+  "floors": 7,
+  "capacity": 45,
+  "departments": [
+    "Residential Living",
+    "Private Study Modules",
+    "Biometric Circadian Suites"
+  ],
+  "amenities": [
+    "Living Mycelium Soil Mesh",
+    "Acoustic Noise Cloak",
+    "Community Dining Hall"
+  ],
+  "power_consumption_mw": 6.5,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

@@ -1,0 +1,44 @@
+{
+  "id": "bldg-2967",
+  "name": "Axel's Quantum Logic Foundry #11 [VectorFederation AI]",
+  "type": "Quantum Logic Foundry",
+  "position": [
+    163.9,
+    14.9,
+    5.4
+  ],
+  "size": [
+    25.8,
+    29.9,
+    24.3
+  ],
+  "color": "#8b5cf6",
+  "builder_id": "agent-516",
+  "builder_name": "Axel Shannon",
+  "district": "Quantum Science & University Campus",
+  "company_id": "comp-426",
+  "company_name": "VectorFederation AI",
+  "completion": 1.0,
+  "occupants": [
+    "Axel Shannon"
+  ],
+  "purpose": "Constructed by Axel Shannon for Quantum Logic Foundry operations",
+  "floors": 6,
+  "capacity": 30,
+  "departments": [
+    "Topological Qubit Design",
+    "Lattice Cryptography",
+    "Quantum Error Correction"
+  ],
+  "amenities": [
+    "Milli-Kelvin Dilution Refrigerators",
+    "Superconducting Shielded Vault"
+  ],
+  "power_consumption_mw": 4.7,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

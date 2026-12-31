@@ -1,0 +1,17 @@
+{
+  "id": "comp-1025",
+  "name": "SolarSystems AI",
+  "sector": "Autonomous Mobility & Aerospace",
+  "mission": "Revolutionizing Autonomous Mobility & Aerospace within GitHub Tech Town.",
+  "founder_id": "agent-830",
+  "founder_name": "Atlas Turing",
+  "headquarters_id": "bldg-2983",
+  "headquarters_name": "SolarSystems AI Headquarters",
+  "employees": [
+    "agent-830"
+  ],
+  "valuation_tokens": 612510,
+  "products": [],
+  "color": "#f59e0b",
+  "founded_at_tick": 381
+}

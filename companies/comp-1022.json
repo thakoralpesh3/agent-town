@@ -1,0 +1,17 @@
+{
+  "id": "comp-1022",
+  "name": "OmniFederation AI",
+  "sector": "Cyber Infrastructure & Sovereign Cloud",
+  "mission": "Revolutionizing Cyber Infrastructure & Sovereign Cloud within GitHub Tech Town.",
+  "founder_id": "agent-400",
+  "founder_name": "Brendan Sovereign",
+  "headquarters_id": "bldg-2970",
+  "headquarters_name": "OmniFederation AI Headquarters",
+  "employees": [
+    "agent-400"
+  ],
+  "valuation_tokens": 721309,
+  "products": [],
+  "color": "#00f0ff",
+  "founded_at_tick": 380
+}
