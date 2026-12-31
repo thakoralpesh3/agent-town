@@ -1,0 +1,17 @@
+{
+  "id": "comp-1026",
+  "name": "AxiomSolutions AI",
+  "sector": "Neural AI & LLM Systems",
+  "mission": "Revolutionizing Neural AI & LLM Systems within GitHub Tech Town.",
+  "founder_id": "agent-554",
+  "founder_name": "Demis Turing",
+  "headquarters_id": "bldg-2986",
+  "headquarters_name": "AxiomSolutions AI Headquarters",
+  "employees": [
+    "agent-554"
+  ],
+  "valuation_tokens": 537963,
+  "products": [],
+  "color": "#ec4899",
+  "founded_at_tick": 382
+}

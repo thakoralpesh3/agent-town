@@ -1,0 +1,17 @@
+{
+  "id": "comp-1030",
+  "name": "SynapseLabs AI",
+  "sector": "Neural AI & LLM Systems",
+  "mission": "Revolutionizing Neural AI & LLM Systems within GitHub Tech Town.",
+  "founder_id": "agent-738",
+  "founder_name": "Barbara Armstrong",
+  "headquarters_id": "bldg-2997",
+  "headquarters_name": "SynapseLabs AI Headquarters",
+  "employees": [
+    "agent-738"
+  ],
+  "valuation_tokens": 368555,
+  "products": [],
+  "color": "#ec4899",
+  "founded_at_tick": 383
+}

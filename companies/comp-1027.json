@@ -1,0 +1,17 @@
+{
+  "id": "comp-1027",
+  "name": "ApexMatrix AI",
+  "sector": "Autonomous Mobility & Aerospace",
+  "mission": "Revolutionizing Autonomous Mobility & Aerospace within GitHub Tech Town.",
+  "founder_id": "agent-820",
+  "founder_name": "Linus Frost",
+  "headquarters_id": "bldg-2987",
+  "headquarters_name": "ApexMatrix AI Headquarters",
+  "employees": [
+    "agent-820"
+  ],
+  "valuation_tokens": 190200,
+  "products": [],
+  "color": "#f59e0b",
+  "founded_at_tick": 382
+}

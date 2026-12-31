@@ -1,0 +1,45 @@
+{
+  "id": "bldg-2998",
+  "name": "Helios's Hydroponic Agricultural Biodome #92 [BioSynthetics]",
+  "type": "Hydroponic Agricultural Biodome",
+  "position": [
+    1.3,
+    10.5,
+    -161.6
+  ],
+  "size": [
+    36.0,
+    20.9,
+    37.8
+  ],
+  "color": "#16a34a",
+  "builder_id": "agent-220",
+  "builder_name": "Helios Blaze",
+  "district": "Biosphere Reserve & Fusion Grid",
+  "company_id": "comp-375",
+  "company_name": "BioSynthetics",
+  "completion": 1.0,
+  "occupants": [
+    "Helios Blaze"
+  ],
+  "purpose": "Constructed by Helios Blaze for Hydroponic Agricultural Biodome operations",
+  "floors": 3,
+  "capacity": 35,
+  "departments": [
+    "Vertical Aeroponics Towers",
+    "Nutrient Mist Laboratory",
+    "Photosynthesis Optimization"
+  ],
+  "amenities": [
+    "Geodesic Glass Dome",
+    "Automated Harvesting Gantry",
+    "Micro-Climate Regulators"
+  ],
+  "power_consumption_mw": 6.3,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

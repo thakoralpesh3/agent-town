@@ -1,0 +1,17 @@
+{
+  "id": "comp-1028",
+  "name": "SolarEnergy AI",
+  "sector": "Nanomedicine & Longevity Biotech",
+  "mission": "Revolutionizing Nanomedicine & Longevity Biotech within GitHub Tech Town.",
+  "founder_id": "agent-157",
+  "founder_name": "Ilya Thompson",
+  "headquarters_id": "bldg-2989",
+  "headquarters_name": "SolarEnergy AI Headquarters",
+  "employees": [
+    "agent-157"
+  ],
+  "valuation_tokens": 181512,
+  "products": [],
+  "color": "#ef4444",
+  "founded_at_tick": 382
+}

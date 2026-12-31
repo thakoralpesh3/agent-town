@@ -1,0 +1,45 @@
+{
+  "id": "bldg-2991",
+  "name": "Edsger's Hyperloop Central Terminus #91 [HeliosDynamics AI]",
+  "type": "Hyperloop Central Terminus",
+  "position": [
+    78.9,
+    10.1,
+    -140.5
+  ],
+  "size": [
+    33.1,
+    20.2,
+    32.6
+  ],
+  "color": "#f97316",
+  "builder_id": "agent-301",
+  "builder_name": "Edsger Prism",
+  "district": "Industrial Harbor & Transit Hub",
+  "company_id": "comp-801",
+  "company_name": "HeliosDynamics AI",
+  "completion": 1.0,
+  "occupants": [
+    "Edsger Prism"
+  ],
+  "purpose": "Constructed by Edsger Prism for Hyperloop Central Terminus operations",
+  "floors": 4,
+  "capacity": 45,
+  "departments": [
+    "Sub-Sonic Tube Dispatch",
+    "Maglev Rail Switching",
+    "Passenger & Cargo Concourse"
+  ],
+  "amenities": [
+    "Pneumatic Airlocks",
+    "Magnetic Levitation Accelerators",
+    "Automated Baggage Swarms"
+  ],
+  "power_consumption_mw": 7.4,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}
