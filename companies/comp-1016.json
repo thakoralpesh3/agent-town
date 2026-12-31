@@ -1,0 +1,17 @@
+{
+  "id": "comp-1016",
+  "name": "AxiomLabs AI",
+  "sector": "Autonomous Mobility & Aerospace",
+  "mission": "Revolutionizing Autonomous Mobility & Aerospace within GitHub Tech Town.",
+  "founder_id": "agent-550",
+  "founder_name": "Leslie Chronos",
+  "headquarters_id": "bldg-2950",
+  "headquarters_name": "AxiomLabs AI Headquarters",
+  "employees": [
+    "agent-550"
+  ],
+  "valuation_tokens": 594528,
+  "products": [],
+  "color": "#f59e0b",
+  "founded_at_tick": 378
+}

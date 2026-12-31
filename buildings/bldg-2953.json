@@ -1,0 +1,46 @@
+{
+  "id": "bldg-2953",
+  "name": "Ilya's National Hospital & Nanomedical Citadel #49 [NeuroDynamics AI]",
+  "type": "National Hospital & Nanomedical Citadel",
+  "position": [
+    -66.8,
+    17.6,
+    30.7
+  ],
+  "size": [
+    31.9,
+    35.3,
+    34.8
+  ],
+  "color": "#ef4444",
+  "builder_id": "agent-157",
+  "builder_name": "Ilya Thompson",
+  "district": "Health Citadel & Medical Complex",
+  "company_id": "comp-108",
+  "company_name": "NeuroDynamics AI",
+  "completion": 1.0,
+  "occupants": [
+    "Ilya Thompson"
+  ],
+  "purpose": "Constructed by Ilya Thompson for National Hospital & Nanomedical Citadel operations",
+  "floors": 10,
+  "capacity": 55,
+  "departments": [
+    "Emergency Trauma & Triage",
+    "Nanotech Robotic Surgery",
+    "Cellular Regeneration",
+    "Epidemic Control"
+  ],
+  "amenities": [
+    "Rooftop VTOL Helipads",
+    "Cryogenic Stasis Chambers",
+    "Sterile Nanotech Cleanrooms"
+  ],
+  "power_consumption_mw": 6.9,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}
