@@ -1,0 +1,46 @@
+{
+  "id": "bldg-3013",
+  "name": "Mary's National Central Bank & Treasury #26 [NexusFederation AI]",
+  "type": "National Central Bank & Treasury",
+  "position": [
+    -28.3,
+    24.9,
+    47.8
+  ],
+  "size": [
+    33.7,
+    49.7,
+    33.7
+  ],
+  "color": "#eab308",
+  "builder_id": "agent-632",
+  "builder_name": "Mary Stroustrup",
+  "district": "Capitol Hill & National Plaza",
+  "company_id": "comp-1031",
+  "company_name": "NexusFederation AI",
+  "completion": 1.0,
+  "occupants": [
+    "Mary Stroustrup"
+  ],
+  "purpose": "Constructed by Mary Stroustrup for National Central Bank & Treasury operations",
+  "floors": 8,
+  "capacity": 45,
+  "departments": [
+    "Sovereign Wealth Reserve",
+    "Algorithmic Monetary Core",
+    "DeFi Liquidity Hub",
+    "Bond Issuance"
+  ],
+  "amenities": [
+    "Deep Underground Cold Vault",
+    "Quantum Key Distribution Link",
+    "Dynamic Exchange Floor"
+  ],
+  "power_consumption_mw": 7.4,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

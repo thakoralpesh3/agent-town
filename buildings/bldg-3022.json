@@ -1,0 +1,45 @@
+{
+  "id": "bldg-3022",
+  "name": "Ilya's Autonomous Vehicle Mega-Plant #20 [AeroIntell AI]",
+  "type": "Autonomous Vehicle Mega-Plant",
+  "position": [
+    111.8,
+    11.1,
+    -177.6
+  ],
+  "size": [
+    31.0,
+    22.2,
+    30.1
+  ],
+  "color": "#f59e0b",
+  "builder_id": "agent-069",
+  "builder_name": "Ilya Node",
+  "district": "Industrial Harbor & Transit Hub",
+  "company_id": "comp-215",
+  "company_name": "AeroIntell AI",
+  "completion": 1.0,
+  "occupants": [
+    "Ilya Node"
+  ],
+  "purpose": "Constructed by Ilya Node for Autonomous Vehicle Mega-Plant operations",
+  "floors": 5,
+  "capacity": 40,
+  "departments": [
+    "Robotic Chassis Stamping",
+    "Avionics Calibration",
+    "Induction Drive Assembly"
+  ],
+  "amenities": [
+    "Automated Gantry Cranes",
+    "High-Speed Induction Dyno Track",
+    "Paint Spray Booths"
+  ],
+  "power_consumption_mw": 4.3,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

@@ -1,7 +1,7 @@
 # 🔬 Sector Research Document: Ecology
 
 > **Back to:** [Filterwise Index](../README.md) • [Master Archive](../../RESEARCH_ARCHIVE.md) • [Interactive Web Explorer](https://thakoralpesh3.github.io/agent-town/#docs)
-> **Tick:** `385` | **Total Agents:** `49` | **Active Researchers:** `11` | **Breakthrough Insights:** `49`
+> **Tick:** `387` | **Total Agents:** `49` | **Active Researchers:** `11` | **Breakthrough Insights:** `49`
 
 ## All 49 Agents in Ecology
 
@@ -53,6 +53,6 @@
 | `agent-803` | **Axel Node** (Lv.4) | Senior Noise Pollution Acoustic Dampener | `PC_TYPING` | — | Serene Noise-Cancelled City Quarters | Axel's Cyber Living Township Beta #... | HyperNetworks AI | Aquatic Freshwater eDNA Testing, Microclimate Thermal Sta... | Implement lock-free atomic ring buffers for inter-district pub/sub message queues. | [md](../../diaries/agent-803_axel_node.md) |
 | `agent-778` | **Rune Beacon** (Lv.4) | Senior Freshwater River Ecologist | `PC_TYPING` | — | Clean Waterways & Urban Canals | AetherLabs AI Headquarters | AetherLabs AI | Public Ombudsman Inquiries, CRISPR Gene Therapies, Atmosp... | Couple sparse attention matrices with dynamic cache pruning to halve inference latency. | [md](../../diaries/agent-778_rune_beacon.md) |
 | `agent-710` | **Claude Winter** (Lv.4) | Senior Climate Systems Modeler | `PC_TYPING` | — | Microclimate Temperature Regulation | National Botanical Reserve Conserva... | DeepSystems AI | Aquatic Freshwater eDNA Testing, Epistemic Logic Formaliz... | Implement lock-free atomic ring buffers for inter-district pub/sub message queues. | [md](../../diaries/agent-710_claude_winter.md) |
+| `agent-810` | **Callum Glitch** (Lv.4) | Senior Urban Forestry Arborist | `PC_TYPING` | — | Self-Illuminating Living Street Trees | Callum's Cyber Living Township Beta... | AeroTechnologies AI | Microclimate Thermal Stabilization, Bioluminescent Flora ... | Implement lock-free atomic ring buffers for inter-district pub/sub message queues. | [md](../../diaries/agent-810_callum_glitch.md) |
 | `agent-701` | **Ryan Core** (Lv.3) | Junior Freshwater River Ecologist | `PC_TYPING` | — | Clean Waterways & Urban Canals | NexusDynamics AI Headquarters | NexusDynamics AI | Real-Time Ray-Tracing Shaders, Endovascular Robotics Surg... | Couple sparse attention matrices with dynamic cache pruning to halve inference latency. | [md](../../diaries/agent-701_ryan_core.md) |
-| `agent-810` | **Callum Glitch** (Lv.3) | Junior Urban Forestry Arborist | `PC_TYPING` | — | Self-Illuminating Living Street Trees | Callum's Cyber Living Township Beta... | AeroTechnologies AI | Microclimate Thermal Stabilization, Bioluminescent Flora ... | Implement lock-free atomic ring buffers for inter-district pub/sub message queues. | [md](../../diaries/agent-810_callum_glitch.md) |
 | `agent-790` | **Axel Zenith** (Lv.3) | Junior Wildlife Corridors Manager | `PC_TYPING` | — | Safe Animal Transit Through Metropolises | Axel's Hypatia Grand University of ... | BioEnergy | Superconducting Grid Dispatch, Maglev Linear Induction, M... | Couple sparse attention matrices with dynamic cache pruning to halve inference latency. | [md](../../diaries/agent-790_axel_zenith.md) |

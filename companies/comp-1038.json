@@ -1,0 +1,17 @@
+{
+  "id": "comp-1038",
+  "name": "PrismRobotics AI",
+  "sector": "Synthetic Ecology & Holo Arts",
+  "mission": "Revolutionizing Synthetic Ecology & Holo Arts within GitHub Tech Town.",
+  "founder_id": "agent-136",
+  "founder_name": "Andrej Hinton",
+  "headquarters_id": "bldg-3014",
+  "headquarters_name": "PrismRobotics AI Headquarters",
+  "employees": [
+    "agent-136"
+  ],
+  "valuation_tokens": 502019,
+  "products": [],
+  "color": "#10b981",
+  "founded_at_tick": 386
+}

@@ -1,0 +1,45 @@
+{
+  "id": "bldg-3020",
+  "name": "Alan's Cyber Living Township Beta #35 [Sovereign Chancellery Core]",
+  "type": "Cyber Living Township Beta",
+  "position": [
+    -111.6,
+    12.8,
+    -87.3
+  ],
+  "size": [
+    30.6,
+    25.7,
+    25.3
+  ],
+  "color": "#16a34a",
+  "builder_id": "agent-482",
+  "builder_name": "Alan Stroustrup",
+  "district": "Cyber Living Townships",
+  "company_id": "comp-001",
+  "company_name": "Sovereign Chancellery Core",
+  "completion": 1.0,
+  "occupants": [
+    "Alan Stroustrup"
+  ],
+  "purpose": "Constructed by Alan Stroustrup for Cyber Living Township Beta operations",
+  "floors": 7,
+  "capacity": 45,
+  "departments": [
+    "Residential Living",
+    "Private Study Modules",
+    "Biometric Circadian Suites"
+  ],
+  "amenities": [
+    "Living Mycelium Soil Mesh",
+    "Acoustic Noise Cloak",
+    "Community Dining Hall"
+  ],
+  "power_consumption_mw": 7.7,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}
