@@ -1,0 +1,45 @@
+{
+  "id": "bldg-3039",
+  "name": "Callum's Grand Astronomical Observatory #17 [ChronoLogistics AI]",
+  "type": "Grand Astronomical Observatory",
+  "position": [
+    159.8,
+    20.6,
+    78.5
+  ],
+  "size": [
+    27.6,
+    41.3,
+    24.0
+  ],
+  "color": "#c084fc",
+  "builder_id": "agent-766",
+  "builder_name": "Callum Buterin",
+  "district": "Quantum Science & University Campus",
+  "company_id": "comp-475",
+  "company_name": "ChronoLogistics AI",
+  "completion": 1.0,
+  "occupants": [
+    "Callum Buterin"
+  ],
+  "purpose": "Constructed by Callum Buterin for Grand Astronomical Observatory operations",
+  "floors": 6,
+  "capacity": 25,
+  "departments": [
+    "Deep Space Spectroscopy",
+    "Gravitational Wave Monitoring",
+    "Exoplanet Atmosphere Lab"
+  ],
+  "amenities": [
+    "Rotating Dome Cupola",
+    "Cryo-Cooled Optical Telescope",
+    "Direct Spaceport Link"
+  ],
+  "power_consumption_mw": 2.8,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

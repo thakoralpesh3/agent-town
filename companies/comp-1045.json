@@ -1,0 +1,17 @@
+{
+  "id": "comp-1045",
+  "name": "DeepRobotics AI",
+  "sector": "Nanomedicine & Longevity Biotech",
+  "mission": "Revolutionizing Nanomedicine & Longevity Biotech within GitHub Tech Town.",
+  "founder_id": "agent-691",
+  "founder_name": "Vector Beacon",
+  "headquarters_id": "bldg-3036",
+  "headquarters_name": "DeepRobotics AI Headquarters",
+  "employees": [
+    "agent-691"
+  ],
+  "valuation_tokens": 559400,
+  "products": [],
+  "color": "#ef4444",
+  "founded_at_tick": 389
+}

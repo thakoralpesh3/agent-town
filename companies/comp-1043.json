@@ -1,0 +1,17 @@
+{
+  "id": "comp-1043",
+  "name": "NexusLogistics AI",
+  "sector": "Nanomedicine & Longevity Biotech",
+  "mission": "Revolutionizing Nanomedicine & Longevity Biotech within GitHub Tech Town.",
+  "founder_id": "agent-837",
+  "founder_name": "Corin Liskov",
+  "headquarters_id": "bldg-3032",
+  "headquarters_name": "NexusLogistics AI Headquarters",
+  "employees": [
+    "agent-837"
+  ],
+  "valuation_tokens": 419317,
+  "products": [],
+  "color": "#ef4444",
+  "founded_at_tick": 388
+}

@@ -1,0 +1,17 @@
+{
+  "id": "comp-1047",
+  "name": "ApexRobotics AI",
+  "sector": "Nanomedicine & Longevity Biotech",
+  "mission": "Revolutionizing Nanomedicine & Longevity Biotech within GitHub Tech Town.",
+  "founder_id": "agent-498",
+  "founder_name": "Gavin Zenith",
+  "headquarters_id": "bldg-3040",
+  "headquarters_name": "ApexRobotics AI Headquarters",
+  "employees": [
+    "agent-498"
+  ],
+  "valuation_tokens": 586611,
+  "products": [],
+  "color": "#ef4444",
+  "founded_at_tick": 389
+}
