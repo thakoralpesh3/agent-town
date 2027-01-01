@@ -1,0 +1,18 @@
+{
+  "id": "comp-1048",
+  "name": "NeuroNetworks AI",
+  "sector": "Cyber Infrastructure & Sovereign Cloud",
+  "mission": "Revolutionizing Cyber Infrastructure & Sovereign Cloud within GitHub Tech Town.",
+  "founder_id": "agent-463",
+  "founder_name": "Marc Ritchie",
+  "headquarters_id": "bldg-3041",
+  "headquarters_name": "NeuroNetworks AI Headquarters",
+  "employees": [
+    "agent-463",
+    "agent-840"
+  ],
+  "valuation_tokens": 588732,
+  "products": [],
+  "color": "#00f0ff",
+  "founded_at_tick": 390
+}

@@ -1,0 +1,44 @@
+{
+  "id": "bldg-3044",
+  "name": "Theron's Cloud Matrix Exchange #60 [ApexLabs AI]",
+  "type": "Cloud Matrix Exchange",
+  "position": [
+    -3.6,
+    35.6,
+    145.0
+  ],
+  "size": [
+    24.1,
+    71.3,
+    21.8
+  ],
+  "color": "#38bdf8",
+  "builder_id": "agent-257",
+  "builder_name": "Theron Valerius",
+  "district": "Silicon Central Metropolis",
+  "company_id": "comp-234",
+  "company_name": "ApexLabs AI",
+  "completion": 1.0,
+  "occupants": [
+    "Theron Valerius"
+  ],
+  "purpose": "Constructed by Theron Valerius for Cloud Matrix Exchange operations",
+  "floors": 14,
+  "capacity": 40,
+  "departments": [
+    "Multi-Cluster GitOps",
+    "Distributed DHT Storage",
+    "High-Throughput APIs"
+  ],
+  "amenities": [
+    "Direct Fiber Backbone",
+    "Liquid Immersion Server Racks"
+  ],
+  "power_consumption_mw": 4.3,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

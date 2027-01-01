@@ -1,0 +1,17 @@
+{
+  "id": "comp-1052",
+  "name": "HeliosFederation AI",
+  "sector": "Autonomous Mobility & Aerospace",
+  "mission": "Revolutionizing Autonomous Mobility & Aerospace within GitHub Tech Town.",
+  "founder_id": "agent-458",
+  "founder_name": "Leon Rayne",
+  "headquarters_id": "bldg-3047",
+  "headquarters_name": "HeliosFederation AI Headquarters",
+  "employees": [
+    "agent-458"
+  ],
+  "valuation_tokens": 446922,
+  "products": [],
+  "color": "#f59e0b",
+  "founded_at_tick": 390
+}

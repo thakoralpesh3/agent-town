@@ -1,0 +1,45 @@
+{
+  "id": "bldg-3046",
+  "name": "Vitalik's Hydroponic Agricultural Biodome #80 [StellarRobotics AI]",
+  "type": "Hydroponic Agricultural Biodome",
+  "position": [
+    0.9,
+    7.4,
+    -140.1
+  ],
+  "size": [
+    36.9,
+    14.8,
+    33.8
+  ],
+  "color": "#16a34a",
+  "builder_id": "agent-117",
+  "builder_name": "Vitalik Kowalski",
+  "district": "Biosphere Reserve & Fusion Grid",
+  "company_id": "comp-425",
+  "company_name": "StellarRobotics AI",
+  "completion": 1.0,
+  "occupants": [
+    "Vitalik Kowalski"
+  ],
+  "purpose": "Constructed by Vitalik Kowalski for Hydroponic Agricultural Biodome operations",
+  "floors": 3,
+  "capacity": 35,
+  "departments": [
+    "Vertical Aeroponics Towers",
+    "Nutrient Mist Laboratory",
+    "Photosynthesis Optimization"
+  ],
+  "amenities": [
+    "Geodesic Glass Dome",
+    "Automated Harvesting Gantry",
+    "Micro-Climate Regulators"
+  ],
+  "power_consumption_mw": 8.3,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

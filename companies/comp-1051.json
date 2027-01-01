@@ -1,0 +1,17 @@
+{
+  "id": "comp-1051",
+  "name": "CyberMatrix AI",
+  "sector": "Synthetic Ecology & Holo Arts",
+  "mission": "Revolutionizing Synthetic Ecology & Holo Arts within GitHub Tech Town.",
+  "founder_id": "agent-382",
+  "founder_name": "Iris Hinton",
+  "headquarters_id": "bldg-3045",
+  "headquarters_name": "CyberMatrix AI Headquarters",
+  "employees": [
+    "agent-382"
+  ],
+  "valuation_tokens": 498540,
+  "products": [],
+  "color": "#10b981",
+  "founded_at_tick": 390
+}

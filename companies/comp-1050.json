@@ -1,0 +1,17 @@
+{
+  "id": "comp-1050",
+  "name": "PrismVentures AI",
+  "sector": "Nanomedicine & Longevity Biotech",
+  "mission": "Revolutionizing Nanomedicine & Longevity Biotech within GitHub Tech Town.",
+  "founder_id": "agent-008",
+  "founder_name": "Demis Hassabis",
+  "headquarters_id": "bldg-3043",
+  "headquarters_name": "PrismVentures AI Headquarters",
+  "employees": [
+    "agent-008"
+  ],
+  "valuation_tokens": 424857,
+  "products": [],
+  "color": "#ef4444",
+  "founded_at_tick": 390
+}
