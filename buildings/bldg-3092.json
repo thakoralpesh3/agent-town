@@ -1,0 +1,44 @@
+{
+  "id": "bldg-3092",
+  "name": "Sylvia's Biosphere Atmospheric Scrubber #31 [ApexEnergy AI]",
+  "type": "Biosphere Atmospheric Scrubber",
+  "position": [
+    -7.4,
+    14.2,
+    -149.4
+  ],
+  "size": [
+    19.4,
+    28.4,
+    22.8
+  ],
+  "color": "#10b981",
+  "builder_id": "agent-793",
+  "builder_name": "Sylvia Aurelius",
+  "district": "Biosphere Reserve & Fusion Grid",
+  "company_id": "comp-771",
+  "company_name": "ApexEnergy AI",
+  "completion": 1.0,
+  "occupants": [
+    "Sylvia Aurelius"
+  ],
+  "purpose": "Constructed by Sylvia Aurelius for Biosphere Atmospheric Scrubber operations",
+  "floors": 5,
+  "capacity": 20,
+  "departments": [
+    "Direct Air Carbon Extraction",
+    "Electrostatic Particle Filtration",
+    "Ozone Layer Balancing"
+  ],
+  "amenities": [
+    "Solid Sorbent Absorption Towers",
+    "Clean Air Exhaust Jets"
+  ],
+  "power_consumption_mw": 5.3,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

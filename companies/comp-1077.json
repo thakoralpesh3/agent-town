@@ -1,0 +1,17 @@
+{
+  "id": "comp-1077",
+  "name": "ApexGenetics",
+  "sector": "Quantum Computing & Cryptography",
+  "mission": "Revolutionizing Quantum Computing & Cryptography within GitHub Tech Town.",
+  "founder_id": "agent-837",
+  "founder_name": "Corin Liskov",
+  "headquarters_id": "bldg-3105",
+  "headquarters_name": "ApexGenetics Headquarters",
+  "employees": [
+    "agent-837"
+  ],
+  "valuation_tokens": 597555,
+  "products": [],
+  "color": "#8b5cf6",
+  "founded_at_tick": 397
+}

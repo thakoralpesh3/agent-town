@@ -1,0 +1,17 @@
+{
+  "id": "comp-1073",
+  "name": "QuantumVentures AI",
+  "sector": "Neural AI & LLM Systems",
+  "mission": "Revolutionizing Neural AI & LLM Systems within GitHub Tech Town.",
+  "founder_id": "agent-623",
+  "founder_name": "Vitalik Sterling",
+  "headquarters_id": "bldg-3101",
+  "headquarters_name": "QuantumVentures AI Headquarters",
+  "employees": [
+    "agent-623"
+  ],
+  "valuation_tokens": 364438,
+  "products": [],
+  "color": "#ec4899",
+  "founded_at_tick": 397
+}

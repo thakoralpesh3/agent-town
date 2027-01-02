@@ -1,0 +1,17 @@
+{
+  "id": "comp-1068",
+  "name": "BioFoundry AI",
+  "sector": "Nanomedicine & Longevity Biotech",
+  "mission": "Revolutionizing Nanomedicine & Longevity Biotech within GitHub Tech Town.",
+  "founder_id": "agent-591",
+  "founder_name": "Woz Pichai",
+  "headquarters_id": "bldg-3093",
+  "headquarters_name": "BioFoundry AI Headquarters",
+  "employees": [
+    "agent-591"
+  ],
+  "valuation_tokens": 301662,
+  "products": [],
+  "color": "#ef4444",
+  "founded_at_tick": 396
+}

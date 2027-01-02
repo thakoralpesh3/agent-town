@@ -1,0 +1,44 @@
+{
+  "id": "bldg-3106",
+  "name": "Kira's Drone Logistics Freight Port #97 [StellarIntell AI]",
+  "type": "Drone Logistics Freight Port",
+  "position": [
+    72.1,
+    15.7,
+    -66.5
+  ],
+  "size": [
+    25.1,
+    31.4,
+    24.5
+  ],
+  "color": "#ea580c",
+  "builder_id": "agent-192",
+  "builder_name": "Kira Zenith",
+  "district": "Industrial Harbor & Transit Hub",
+  "company_id": "comp-565",
+  "company_name": "StellarIntell AI",
+  "completion": 1.0,
+  "occupants": [
+    "Kira Zenith"
+  ],
+  "purpose": "Constructed by Kira Zenith for Drone Logistics Freight Port operations",
+  "floors": 6,
+  "capacity": 30,
+  "departments": [
+    "High-Bay Parcel Storage",
+    "VTOL Drone Launchpads",
+    "Airspace Radar Control"
+  ],
+  "amenities": [
+    "Multi-Tier Rooftop Launch Grids",
+    "Inductive Rapid Charging Docks"
+  ],
+  "power_consumption_mw": 4.5,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

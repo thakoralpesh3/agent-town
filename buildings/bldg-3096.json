@@ -1,0 +1,44 @@
+{
+  "id": "bldg-3096",
+  "name": "Marc's Cloud Matrix Exchange #27 [BioDynamics AI]",
+  "type": "Cloud Matrix Exchange",
+  "position": [
+    41.1,
+    32.7,
+    70.7
+  ],
+  "size": [
+    23.8,
+    65.4,
+    21.4
+  ],
+  "color": "#38bdf8",
+  "builder_id": "agent-185",
+  "builder_name": "Marc Finney",
+  "district": "Silicon Central Metropolis",
+  "company_id": "comp-1042",
+  "company_name": "BioDynamics AI",
+  "completion": 1.0,
+  "occupants": [
+    "Marc Finney"
+  ],
+  "purpose": "Constructed by Marc Finney for Cloud Matrix Exchange operations",
+  "floors": 14,
+  "capacity": 40,
+  "departments": [
+    "Multi-Cluster GitOps",
+    "Distributed DHT Storage",
+    "High-Throughput APIs"
+  ],
+  "amenities": [
+    "Direct Fiber Backbone",
+    "Liquid Immersion Server Racks"
+  ],
+  "power_consumption_mw": 9.0,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

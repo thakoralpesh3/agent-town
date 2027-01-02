@@ -1,0 +1,17 @@
+{
+  "id": "comp-1074",
+  "name": "HeliosLabs AI",
+  "sector": "Clean Fusion & Superconducting Grid",
+  "mission": "Revolutionizing Clean Fusion & Superconducting Grid within GitHub Tech Town.",
+  "founder_id": "agent-448",
+  "founder_name": "Diana Hopper",
+  "headquarters_id": "bldg-3102",
+  "headquarters_name": "HeliosLabs AI Headquarters",
+  "employees": [
+    "agent-448"
+  ],
+  "valuation_tokens": 638624,
+  "products": [],
+  "color": "#e11d48",
+  "founded_at_tick": 397
+}

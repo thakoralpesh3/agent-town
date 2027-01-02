@@ -1,0 +1,17 @@
+{
+  "id": "comp-1072",
+  "name": "DeepFoundry",
+  "sector": "Cyber Infrastructure & Sovereign Cloud",
+  "mission": "Revolutionizing Cyber Infrastructure & Sovereign Cloud within GitHub Tech Town.",
+  "founder_id": "agent-788",
+  "founder_name": "Alan Foundry",
+  "headquarters_id": "bldg-3099",
+  "headquarters_name": "DeepFoundry Headquarters",
+  "employees": [
+    "agent-788"
+  ],
+  "valuation_tokens": 446506,
+  "products": [],
+  "color": "#00f0ff",
+  "founded_at_tick": 397
+}

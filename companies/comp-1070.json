@@ -1,0 +1,17 @@
+{
+  "id": "comp-1070",
+  "name": "SolarSolutions AI",
+  "sector": "Nanomedicine & Longevity Biotech",
+  "mission": "Revolutionizing Nanomedicine & Longevity Biotech within GitHub Tech Town.",
+  "founder_id": "agent-494",
+  "founder_name": "Yann Synapse",
+  "headquarters_id": "bldg-3095",
+  "headquarters_name": "SolarSolutions AI Headquarters",
+  "employees": [
+    "agent-494"
+  ],
+  "valuation_tokens": 335867,
+  "products": [],
+  "color": "#ef4444",
+  "founded_at_tick": 396
+}

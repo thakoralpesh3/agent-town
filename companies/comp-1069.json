@@ -1,0 +1,17 @@
+{
+  "id": "comp-1069",
+  "name": "VectorSynthetics AI",
+  "sector": "Neural AI & LLM Systems",
+  "mission": "Revolutionizing Neural AI & LLM Systems within GitHub Tech Town.",
+  "founder_id": "agent-708",
+  "founder_name": "Demis Aurelius",
+  "headquarters_id": "bldg-3094",
+  "headquarters_name": "VectorSynthetics AI Headquarters",
+  "employees": [
+    "agent-708"
+  ],
+  "valuation_tokens": 320347,
+  "products": [],
+  "color": "#ec4899",
+  "founded_at_tick": 396
+}

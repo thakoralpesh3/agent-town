@@ -1,0 +1,45 @@
+{
+  "id": "bldg-3091",
+  "name": "Yann's Hyperloop Central Terminus #33 [SolarFusion Grid]",
+  "type": "Hyperloop Central Terminus",
+  "position": [
+    161.4,
+    9.3,
+    -53.4
+  ],
+  "size": [
+    37.1,
+    18.5,
+    37.3
+  ],
+  "color": "#f97316",
+  "builder_id": "agent-322",
+  "builder_name": "Yann Lamport",
+  "district": "Industrial Harbor & Transit Hub",
+  "company_id": "comp-007",
+  "company_name": "SolarFusion Grid",
+  "completion": 1.0,
+  "occupants": [
+    "Yann Lamport"
+  ],
+  "purpose": "Constructed by Yann Lamport for Hyperloop Central Terminus operations",
+  "floors": 4,
+  "capacity": 45,
+  "departments": [
+    "Sub-Sonic Tube Dispatch",
+    "Maglev Rail Switching",
+    "Passenger & Cargo Concourse"
+  ],
+  "amenities": [
+    "Pneumatic Airlocks",
+    "Magnetic Levitation Accelerators",
+    "Automated Baggage Swarms"
+  ],
+  "power_consumption_mw": 6.1,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}
