@@ -1,0 +1,46 @@
+{
+  "id": "bldg-3077",
+  "name": "Cassian's National Central Bank & Treasury #79 [SynapseTechnologies]",
+  "type": "National Central Bank & Treasury",
+  "position": [
+    32.9,
+    23.0,
+    -39.8
+  ],
+  "size": [
+    35.4,
+    46.0,
+    35.6
+  ],
+  "color": "#eab308",
+  "builder_id": "agent-536",
+  "builder_name": "Cassian Stroustrup",
+  "district": "Capitol Hill & National Plaza",
+  "company_id": "comp-045",
+  "company_name": "SynapseTechnologies",
+  "completion": 1.0,
+  "occupants": [
+    "Cassian Stroustrup"
+  ],
+  "purpose": "Constructed by Cassian Stroustrup for National Central Bank & Treasury operations",
+  "floors": 8,
+  "capacity": 45,
+  "departments": [
+    "Sovereign Wealth Reserve",
+    "Algorithmic Monetary Core",
+    "DeFi Liquidity Hub",
+    "Bond Issuance"
+  ],
+  "amenities": [
+    "Deep Underground Cold Vault",
+    "Quantum Key Distribution Link",
+    "Dynamic Exchange Floor"
+  ],
+  "power_consumption_mw": 4.8,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

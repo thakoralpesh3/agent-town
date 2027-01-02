@@ -1,0 +1,45 @@
+{
+  "id": "bldg-3075",
+  "name": "Linus's Grand Astronomical Observatory #57 [OmniNetworks AI]",
+  "type": "Grand Astronomical Observatory",
+  "position": [
+    123.2,
+    16.4,
+    -13.4
+  ],
+  "size": [
+    22.6,
+    32.8,
+    23.9
+  ],
+  "color": "#c084fc",
+  "builder_id": "agent-156",
+  "builder_name": "Linus Odersky",
+  "district": "Quantum Science & University Campus",
+  "company_id": "comp-827",
+  "company_name": "OmniNetworks AI",
+  "completion": 1.0,
+  "occupants": [
+    "Linus Odersky"
+  ],
+  "purpose": "Constructed by Linus Odersky for Grand Astronomical Observatory operations",
+  "floors": 6,
+  "capacity": 25,
+  "departments": [
+    "Deep Space Spectroscopy",
+    "Gravitational Wave Monitoring",
+    "Exoplanet Atmosphere Lab"
+  ],
+  "amenities": [
+    "Rotating Dome Cupola",
+    "Cryo-Cooled Optical Telescope",
+    "Direct Spaceport Link"
+  ],
+  "power_consumption_mw": 3.2,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

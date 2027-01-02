@@ -1,0 +1,44 @@
+{
+  "id": "bldg-3065",
+  "name": "Grace's Quantum Logic Foundry #18 [DeepVentures AI]",
+  "type": "Quantum Logic Foundry",
+  "position": [
+    155.2,
+    15.7,
+    98.6
+  ],
+  "size": [
+    26.8,
+    31.5,
+    30.5
+  ],
+  "color": "#8b5cf6",
+  "builder_id": "agent-004",
+  "builder_name": "Grace Hopper",
+  "district": "Quantum Science & University Campus",
+  "company_id": "comp-1014",
+  "company_name": "DeepVentures AI",
+  "completion": 1.0,
+  "occupants": [
+    "Grace Hopper"
+  ],
+  "purpose": "Constructed by Grace Hopper for Quantum Logic Foundry operations",
+  "floors": 6,
+  "capacity": 30,
+  "departments": [
+    "Topological Qubit Design",
+    "Lattice Cryptography",
+    "Quantum Error Correction"
+  ],
+  "amenities": [
+    "Milli-Kelvin Dilution Refrigerators",
+    "Superconducting Shielded Vault"
+  ],
+  "power_consumption_mw": 4.5,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}

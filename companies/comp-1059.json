@@ -1,0 +1,17 @@
+{
+  "id": "comp-1059",
+  "name": "BioLogistics AI",
+  "sector": "Clean Fusion & Superconducting Grid",
+  "mission": "Revolutionizing Clean Fusion & Superconducting Grid within GitHub Tech Town.",
+  "founder_id": "agent-577",
+  "founder_name": "Cassian Blaze",
+  "headquarters_id": "bldg-3061",
+  "headquarters_name": "BioLogistics AI Headquarters",
+  "employees": [
+    "agent-577"
+  ],
+  "valuation_tokens": 180287,
+  "products": [],
+  "color": "#e11d48",
+  "founded_at_tick": 392
+}

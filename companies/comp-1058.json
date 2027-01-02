@@ -1,0 +1,17 @@
+{
+  "id": "comp-1058",
+  "name": "NeuroFederation AI",
+  "sector": "Cyber Infrastructure & Sovereign Cloud",
+  "mission": "Revolutionizing Cyber Infrastructure & Sovereign Cloud within GitHub Tech Town.",
+  "founder_id": "agent-044",
+  "founder_name": "Barbara van Rossum",
+  "headquarters_id": "bldg-3060",
+  "headquarters_name": "NeuroFederation AI Headquarters",
+  "employees": [
+    "agent-044"
+  ],
+  "valuation_tokens": 390298,
+  "products": [],
+  "color": "#00f0ff",
+  "founded_at_tick": 392
+}

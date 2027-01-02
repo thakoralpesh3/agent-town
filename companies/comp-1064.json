@@ -1,0 +1,17 @@
+{
+  "id": "comp-1064",
+  "name": "QuantumFoundry AI",
+  "sector": "Clean Fusion & Superconducting Grid",
+  "mission": "Revolutionizing Clean Fusion & Superconducting Grid within GitHub Tech Town.",
+  "founder_id": "agent-641",
+  "founder_name": "Vector Buterin",
+  "headquarters_id": "bldg-3074",
+  "headquarters_name": "QuantumFoundry AI Headquarters",
+  "employees": [
+    "agent-641"
+  ],
+  "valuation_tokens": 427703,
+  "products": [],
+  "color": "#e11d48",
+  "founded_at_tick": 393
+}

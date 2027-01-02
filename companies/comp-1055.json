@@ -1,0 +1,17 @@
+{
+  "id": "comp-1055",
+  "name": "DeepSolutions AI",
+  "sector": "Quantum Computing & Cryptography",
+  "mission": "Revolutionizing Quantum Computing & Cryptography within GitHub Tech Town.",
+  "founder_id": "agent-511",
+  "founder_name": "Guido Hassabis",
+  "headquarters_id": "bldg-3057",
+  "headquarters_name": "DeepSolutions AI Headquarters",
+  "employees": [
+    "agent-511"
+  ],
+  "valuation_tokens": 735670,
+  "products": [],
+  "color": "#8b5cf6",
+  "founded_at_tick": 392
+}
