@@ -1,14 +1,14 @@
 {
   "id": "job-req-0031",
-  "role": "Algorithmic Inflation Modeler",
-  "category": "Treasury",
-  "specialization": "Zero-Inflation Stable Tokenomics",
+  "role": "Cyber-Chassis Aesthetician",
+  "category": "Arts & Culture",
+  "specialization": "Custom Vehicle & Bot Bodyworks",
   "urgency": "STANDARD",
   "requesting_company": null,
-  "requesting_building": "Algorithmic Inflation Modeler Hub",
-  "salary_offered": 16500,
-  "created_at_tick": 389,
+  "requesting_building": "Cyber-Chassis Aesthetician Hub",
+  "salary_offered": 13600,
+  "created_at_tick": 395,
   "status": "FILLED",
-  "filled_by_agent_id": "agent-840",
-  "filled_by_agent_name": "Noam Thorne"
+  "filled_by_agent_id": "agent-841",
+  "filled_by_agent_name": "Felix Wright"
 }

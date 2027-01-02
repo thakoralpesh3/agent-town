@@ -1,0 +1,17 @@
+{
+  "id": "comp-1065",
+  "name": "NeuroSynthetics AI",
+  "sector": "Synthetic Ecology & Holo Arts",
+  "mission": "Revolutionizing Synthetic Ecology & Holo Arts within GitHub Tech Town.",
+  "founder_id": "agent-747",
+  "founder_name": "Kassandra Thorne",
+  "headquarters_id": "bldg-3085",
+  "headquarters_name": "NeuroSynthetics AI Headquarters",
+  "employees": [
+    "agent-747"
+  ],
+  "valuation_tokens": 418278,
+  "products": [],
+  "color": "#10b981",
+  "founded_at_tick": 395
+}

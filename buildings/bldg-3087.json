@@ -1,0 +1,45 @@
+{
+  "id": "bldg-3087",
+  "name": "Vesper's Cyber Living Township Alpha #35 [NeuroSolutions AI]",
+  "type": "Cyber Living Township Alpha",
+  "position": [
+    -79.6,
+    19.5,
+    -57.4
+  ],
+  "size": [
+    24.2,
+    39.0,
+    24.8
+  ],
+  "color": "#22c55e",
+  "builder_id": "agent-661",
+  "builder_name": "Vesper Glitch",
+  "district": "Cyber Living Townships",
+  "company_id": "comp-820",
+  "company_name": "NeuroSolutions AI",
+  "completion": 1.0,
+  "occupants": [
+    "Vesper Glitch"
+  ],
+  "purpose": "Constructed by Vesper Glitch for Cyber Living Township Alpha operations",
+  "floors": 7,
+  "capacity": 45,
+  "departments": [
+    "Residential Suites",
+    "Communal Kitchen",
+    "Quiet Meditation Glade"
+  ],
+  "amenities": [
+    "Aero-Garden Balconies",
+    "Induction Recharging Beds",
+    "Filtered Atmosphere"
+  ],
+  "power_consumption_mw": 5.8,
+  "active_projects": [],
+  "security_level": "Level 3 - Monitored",
+  "maintenance_status": "Optimal",
+  "interior_type": "OFFICE_TECH",
+  "workstations_count": 20,
+  "beds_count": 0
+}
